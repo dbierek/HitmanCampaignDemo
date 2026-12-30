@@ -3,26 +3,16 @@
 	"id": "HitmanModder.HitmanCampaignDemo",
 	"name": "Hitman Campaign Demo",
 	"description": "This mod is a Hitman Campaign Demo mod.",
-	"authors": [
-		"Hitman Modder"
-	],
-	"version": "0.8.0",
-	"frameworkVersion": "3.0.1",
+	"authors": ["Hitman Modder"],
+	"version": "0.9.0",
+	"frameworkVersion": "3.0.11",
 	"url": "https://github.com/dbierek/HitmanCampaignDemo",
 	"conditions": {
-		"supportedGames": [
-			"h3"
-		]
+		"supportedGames": ["h3"]
 	},
 	"data": {
-		"contentFolders": [
-			"content",
-			"bank",
-			"modland"
-		],
-		"blobFolders": [
-			"blobs"
-		],
+		"contentFolders": ["content", "bank", "modland"],
+		"blobFolders": ["blobs"],
 		"localisation": {
 			"UI_HITMAN_CAMPAIGN_DEMO": {
 				"english": "Hitman Campaign Demo"
@@ -82,8 +72,6 @@
 				"english": "Super Targetman is the villian of Modlandia."
 			}
 		},
-		"peacockPlugins": [
-			"HitmanCampaignDemo.plugin.js"
-		]
+		"peacockPlugins": ["HitmanCampaignDemo.plugin.js"]
 	}
 }
