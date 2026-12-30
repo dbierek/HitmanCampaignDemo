@@ -47,7 +47,7 @@
 				"Texture2D_03": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/_pro/environment/textures/custom/metal/metal_brushed_green_a.texture?/specular_a.tex](ascolormap).pc_tex",
+						"id": "[assembly:/_pro/environment/textures/generic/metal/metal_brushed_a.texture?/specular_a.tex](ascolormap).pc_tex",
 						"type": "normal"
 					}
 				},
