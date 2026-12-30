@@ -4,7 +4,7 @@
 	"name": "Hitman Campaign Demo",
 	"description": "This mod is a Hitman Campaign Demo mod.",
 	"authors": ["Hitman Modder"],
-	"version": "0.9.0",
+	"version": "0.9.1",
 	"frameworkVersion": "3.0.11",
 	"url": "https://github.com/dbierek/HitmanCampaignDemo",
 	"conditions": {
