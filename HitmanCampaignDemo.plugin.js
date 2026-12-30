@@ -170,8 +170,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					DisplayAsKillObjective: true,
 					ForceShowOnLoadingScreen: true,
 					IsHidden: false,
-					BriefingName:
-						"$($repository 3ad08b0b-5338-4455-9d02-5a5ac08a2276).Name",
+					BriefingName: "$($repository 3ad08b0b-5338-4455-9d02-5a5ac08a2276).Name",
 					Image: "images/campaign_demo/modtown/super_targetman.jpg",
 					HUDTemplate: {
 						display: "Eliminate Super Targetman"
@@ -180,8 +179,109 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					SuccessEvent: {
 						EventName: "Kill",
 						EventValues: {
-							RepositoryId:
-								"3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+							RepositoryId: "3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+						}
+					}
+				},
+				{
+					Id: "96625251-9964-4ebb-b8af-821631adaaa8",
+					Category: "primary",
+					ObjectiveType: "custom",
+					ForceShowOnLoadingScreen: true,
+					Image: "images/unlockables/item_perspective_c50f7a57-9e72-4029-b6f5-5ca125ee44ed_0.jpg",
+					BriefingName: "Get the Kill List",
+					BriefingText: "Super Targetman carries a USB stick with a kill list on it. Take it from him.",
+					HUDTemplate: {
+						display: "Get the kill list from Super Targetman",
+						iconType: 17
+					},
+					Type: "statemachine",
+					Definition: {
+						Scope: "session",
+						Context: {
+							Targets: ["44f8a6bd-453d-450c-8c93-33e079abfbf6"]
+						},
+						States: {
+							Start: {
+								ItemPickedUp: {
+									Condition: {
+										"$inarray": {
+											in: "$.Targets",
+											"?": {
+												"$eq": [
+													"$.#",
+													"$Value.RepositoryId"
+												]
+											}
+										}
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					}
+				},
+				{
+					Id: "54f91b1a-6b5b-4a6f-b4b2-99881101c80a",
+					Category: "secondary",
+					ObjectiveType: "kill",
+					DisplayAsKillObjective: true,
+					ExcludeFromScoring: true,
+					Image: "images/campaign_demo/modtown/super_sidekick.jpg",
+					BriefingName: "$($repository fcf37465-1e5b-461f-8929-7b9467512bee).Name",
+					BriefingText: "Eliminate Super Sidekick",
+					HUDTemplate: {
+						optional: true,
+						display: "Eliminate Super Sidekick"
+					},
+					Type: "statemachine",
+					Definition: {
+						Scope: "session",
+						Context: {
+							Targets: ["fcf37465-1e5b-461f-8929-7b9467512bee"]
+						},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$inarray": {
+											in: "$.Targets",
+											"?": {
+												"$eq": [
+													"$.#",
+													"$Value.RepositoryId"
+												]
+											}
+										}
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					}
+				},
+				{
+					Id: "67629c19-84ec-404f-8649-6a73afd4dbf1",
+					Category: "secondary",
+					ObjectiveType: "custom",
+					ExcludeFromScoring: true,
+					Image: "images/campaign_demo/modtown/rubber_duck.jpg",
+					BriefingName: "Destroy the Rubber Duck",
+					BriefingText: "Super Targetman loves the rubber duck on the desk. Destroy it.",
+					HUDTemplate: {
+						optional: true,
+						display: "Destroy the rubber duck",
+						iconType: 17
+					},
+					Type: "statemachine",
+					Definition: {
+						Scope: "session",
+						States: {
+							Start: {
+								RubberDuckDestroyed: {
+									Transition: "Success"
+								}
+							}
 						}
 					}
 				}

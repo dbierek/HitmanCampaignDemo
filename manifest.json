@@ -59,6 +59,12 @@
 			"UI_MODTOWN_TITLE": {
 				"english": "Modtown Throwdown mission"
 			},
+			"UI_MODTOWN_KILL_LIST_NAME": {
+				"english": "Kill List"
+			},
+			"UI_MODTOWN_KILL_LIST_DESC": {
+				"english": "A USB stick with the names of everybody that Super Targetman wants gone."
+			},
 			"UI_STARTING_LOCATION_MODTOWN_OUTSIDE_DEFAULT_NAME": {
 				"english": "Outside"
 			},

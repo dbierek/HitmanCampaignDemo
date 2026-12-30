@@ -52,5 +52,47 @@
 		"Outfit": "ac24fc2f-8e34-4173-ba65-e6e267d4f973",
 		"OutfitVariationIndex": 0.0,
 		"Tile": "images/campaign_demo/bank/target_mc_targetface.jpg"
+	},
+	"fcf37465-1e5b-461f-8929-7b9467512bee": {
+		"CharacterSetIndex": 0.0,
+		"Description": "Super Sidekick",
+		"Description_LOC": "actor_description",
+		"Image": "images/campaign_demo/modtown/super_sidekick.jpg",
+		"Name": "Super Sidekick",
+		"Outfit": "3c06f6f8-e682-42bb-b1fc-768d25f9eb4d",
+		"OutfitVariationIndex": 0.0,
+		"Tile": "images/campaign_demo/modtown/super_sidekick.jpg"
+	},
+	"3c06f6f8-e682-42bb-b1fc-768d25f9eb4d": {
+		"CommonName": "Outfit Super Sidekick",
+		"Description": "Outfit Super Sidekick",
+		"Name": "Outfit Super Sidekick",
+		"Category": "",
+		"HeroDisguiseAvailable": false,
+		"Image": "",
+		"ImageTransparent": "",
+		"IsHitmanSuit": false,
+		"TokenID": ""
+	},
+	"44f8a6bd-453d-450c-8c93-33e079abfbf6": {
+		"CarryAnimSetType": "EAST_SMALLOBJ",
+		"CommonName": "Kill List",
+		"Description": "UI_MODTOWN_KILL_LIST_DESC",
+		"EnablePickUpOnRelease": true,
+		"EquipAbility": "EA_CANNOT_BE_EQUIPPED",
+		"HolsterAbility": "eHolsterQuestStorage",
+		"HudIcon": "30672555722460639",
+		"Image": "images/unlockables/item_perspective_c50f7a57-9e72-4029-b6f5-5ca125ee44ed_0.jpg",
+		"InventoryCategoryIcon": "QuestItem",
+		"InventoryCategoryName": "USBStick",
+		"IsCheckedWhenFrisked": true,
+		"ItemHandsCoverAnimLayer": "IH_ONEHANDED",
+		"ItemHandsIdle": "IH_ONEHANDED",
+		"ItemHandsUse": "IH_ONEHANDED",
+		"ItemType": "eOther_GenericPickup",
+		"Name_LOC": "UI_MODTOWN_KILL_LIST_NAME",
+		"OnlineTraits": ["NONE"],
+		"Runtime": "9110179256062930",
+		"Title": "Kill List"
 	}
 }
