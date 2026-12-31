@@ -38,7 +38,9 @@
 				"Definition": {
 					"Scope": "session",
 					"Context": {
-						"Targets": ["44f8a6bd-453d-450c-8c93-33e079abfbf6"]
+						"Targets": [
+							"44f8a6bd-453d-450c-8c93-33e079abfbf6"
+						]
 					},
 					"States": {
 						"Start": {
@@ -77,7 +79,9 @@
 				"Definition": {
 					"Scope": "session",
 					"Context": {
-						"Targets": ["fcf37465-1e5b-461f-8929-7b9467512bee"]
+						"Targets": [
+							"fcf37465-1e5b-461f-8929-7b9467512bee"
+						]
 					},
 					"States": {
 						"Start": {
@@ -141,7 +145,11 @@
 		],
 		"Bricks": [],
 		"DevOnlyBricks": [],
-		"Entrances": ["0cd9e0da-774d-4dd5-adb2-a45d31416cad"],
+		"Entrances": [
+			"0cd9e0da-774d-4dd5-adb2-a45d31416cad",
+			"a8a37fb5-9c42-4181-ab1e-034eade2e583",
+			"dbdc4087-4c09-4e32-b6f5-571c875f3900"
+		],
 		"GameChangers": [],
 		"GameChangerReferences": []
 	},
@@ -159,7 +167,9 @@
 		"CreatorUserId": "a38f1dce-a7af-4a3c-a47a-5a94db8c0ed9",
 		"Type": "mission",
 		"Release": "3.0.0",
-		"Entitlements": ["H2_LEGACY_EXPANSION"]
+		"Entitlements": [
+			"H2_LEGACY_EXPANSION"
+		]
 	},
 	"UserData": {},
 	"SMF": {}

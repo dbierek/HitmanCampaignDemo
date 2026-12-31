@@ -7,6 +7,18 @@
 			"isDefaultSpawn": true,
 			"isPreferredSpawn": true,
 			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0"
+		},
+		{
+			"id": "a8a37fb5-9c42-4181-ab1e-034eade2e583",
+			"isDefaultSpawn": false,
+			"isPreferredSpawn": false,
+			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 17.3, 1.5, 0"
+		},
+		{
+			"id": "dbdc4087-4c09-4e32-b6f5-571c875f3900",
+			"isDefaultSpawn": false,
+			"isPreferredSpawn": false,
+			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 33, -55, 0"
 		}
 	],
 	"Exits": [
@@ -14,7 +26,20 @@
 			"id": "19f5659b-aafc-435f-96d6-6e66e418d4b2",
 			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0",
 			"RequireKey": false
+		},
+		{
+			"id": "651168a0-7f7e-4135-8ebe-97b6ebe3f894",
+			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, -6, 22, 0",
+			"RequireKey": true
 		}
 	],
-	"AgencyPickups": []
+	"AgencyPickups": [
+		{
+			"id": "788279a8-bd71-4c9c-b257-ffd7ecbf2b19",
+			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 27, 22, 0",
+			"AllowOutfits": false,
+			"AllowLargerItems": false,
+			"UnlockedByDefault": false
+		}
+	]
 }

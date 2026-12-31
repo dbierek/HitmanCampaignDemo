@@ -809,6 +809,234 @@
 			"name": "CHARSET_Gecko_Guard_PenthouseGuards_M",
 			"factory": "[assembly:/_pro/characters/templates/gecko/char_gecko_guards.template?/charset_gecko_guard_penthouseguards_m.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/templates/gecko/char_gecko_guards.template?/charset_gecko_guard_penthouseguards_m.entitytemplate].pc_entityblueprint"
+		},
+		"d90a58c531cb4783": {
+			"parent": "fffffffffffffffe",
+			"name": "Golden_Worker_PenthouseStaff_M_PRO",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_fHitPoints": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3,
+						"m_fFaceDamageMultiplier": 3,
+						"m_fArmDamageMultiplier": 1,
+						"m_fLArmDamageScalar": 0,
+						"m_fRArmDamageScalar": 0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0,
+						"m_fRHandDamageScalar": 0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0,
+						"m_fRLegDamageScalar": 0,
+						"m_fTorsoDamageMultiplier": 1,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianeMale"
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_LEATHER"
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["f8a5749f20096679"]
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "a745ca17-3a7e-4c15-8219-6a5d6245ac7f"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "6736fcbbd3e73209",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Gecko_Worker_PenthouseStaff_M_PRO"
+				},
+				"m_sTitle": {
+					"type": "ZString",
+					"value": "Penthouse Staff"
+				},
+				"m_aAllowedWeaponKeys": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["e34ad32cba2954cd"]
+				},
+				"m_eOutfitAICategory": {
+					"type": "EOutfitAICategory",
+					"value": "OAC_Waiter"
+				},
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_golden.sweetmenutext?/golden_worker_penthousestaff_m_name_a745ca17-3a7e-4c15-8219-6a5d6245ac7f.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_golden.sweetmenutext?/golden_worker_penthousestaff_m_description_a745ca17-3a7e-4c15-8219-6a5d6245ac7f.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": [
+						"eAVV_GECKO_WAITER_M07",
+						"eAVV_GECKO_WAITER_M08",
+						"eAVV_GECKO_WAITER_M09",
+						"eAVV_GECKO_WAITER_M11",
+						"eAVV_GECKO_WAITER_MHI03"
+					]
+				},
+				"m_aAnimationSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["188806a0cd47c9b6"]
+				},
+				"m_eOutfitType": {
+					"type": "EOutfitType",
+					"value": "eOT_Worker"
+				}
+			}
+		},
+		"188806a0cd47c9b6": {
+			"parent": "d90a58c531cb4783",
+			"name": "AnimSet_S03_L01_Civ_Male_Staff_Stressed",
+			"factory": "[assembly:/_pro/design/actor/animvariation.template?/animset_s03_l01_civ_male_staff_stressed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/animvariation.template?/animset_s03_l01_civ_male_staff_stressed.entitytemplate].pc_entityblueprint"
+		},
+		"f8a5749f20096679": {
+			"parent": "d90a58c531cb4783",
+			"name": "CHARSET_Gecko_Worker_PenthouseStaff_M",
+			"factory": "[assembly:/_pro/characters/templates/gecko/char_gecko_workers.template?/charset_gecko_worker_penthousestaff_m.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/gecko/char_gecko_workers.template?/charset_gecko_worker_penthousestaff_m.entitytemplate].pc_entityblueprint"
+		},
+		"7b56adb8ca21edd6": {
+			"parent": "d90a58c531cb4783",
+			"name": "Keyword_Prof_Class_Worker_Service",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_worker_service.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_worker_service.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d90a58c531cb4783"],
+					"postInit": true
+				}
+			}
+		},
+		"4e84969831c0e79d": {
+			"parent": "d90a58c531cb4783",
+			"name": "Keyword_FOLEY_OUTFIT_ROBE_LIGHT",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_robe_light.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keyword_foley_outfit_robe_light.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d90a58c531cb4783"],
+					"postInit": true
+				}
+			}
+		},
+		"e34ad32cba2954cd": {
+			"parent": "d90a58c531cb4783",
+			"name": "ItemKey_Melee_KitchenKnife",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "c5613c75-aa4c-4c3b-9ac1-cd97167da28d"
+				}
+			}
+		},
+		"94072f9633a7dee4": {
+			"parent": "d90a58c531cb4783",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d90a58c531cb4783"],
+					"postInit": true
+				}
+			}
+		},
+		"15c2a329e4c4783b": {
+			"parent": "d90a58c531cb4783",
+			"name": "Prof_Golden_Worker_PenthouseStaff",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_worker_penthousestaff.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_worker_penthousestaff.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d90a58c531cb4783"],
+					"postInit": true
+				}
+			}
+		},
+		"929f4aa1fbcdd56f": {
+			"parent": "d90a58c531cb4783",
+			"name": "Keyword_Can_Mix_Drink",
+			"factory": "[modules:/zkeywordentity.class].pc_entitytype",
+			"blueprint": "[modules:/zkeywordentity.class].pc_entityblueprint",
+			"properties": {
+				"m_sKeyword": {
+					"type": "ZString",
+					"value": "CAN_MIX_DRINK"
+				},
+				"m_rHolder": {
+					"type": "SEntityTemplateReference",
+					"value": "d90a58c531cb4783",
+					"postInit": true
+				}
+			}
+		},
+		"8df3b87d016c2289": {
+			"parent": "d90a58c531cb4783",
+			"name": "Prof_Golden_Worker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_worker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_worker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d90a58c531cb4783"],
+					"postInit": true
+				}
+			}
+		},
+		"4b8cc73cd0bd522d": {
+			"parent": "d90a58c531cb4783",
+			"name": "Prof_Golden",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d90a58c531cb4783"],
+					"postInit": true
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

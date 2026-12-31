@@ -302,7 +302,11 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 			],
 			Bricks: [],
 			DevOnlyBricks: [],
-			Entrances: ["0cd9e0da-774d-4dd5-adb2-a45d31416cad"],
+			Entrances: [
+				"0cd9e0da-774d-4dd5-adb2-a45d31416cad",
+				"a8a37fb5-9c42-4181-ab1e-034eade2e583",
+				"dbdc4087-4c09-4e32-b6f5-571c875f3900"
+			],
 			GameChangers: [],
 			GameChangerReferences: []
 		},
@@ -328,7 +332,996 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 	})
 	controller.configManager.configs["Entrances"][
 		"assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity"
-	] = ["0cd9e0da-774d-4dd5-adb2-a45d31416cad"]
+	] = [
+		"0cd9e0da-774d-4dd5-adb2-a45d31416cad",
+		"a8a37fb5-9c42-4181-ab1e-034eade2e583",
+		"dbdc4087-4c09-4e32-b6f5-571c875f3900"
+	]
+	controller.configManager.configs["AgencyPickups"][
+		"assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity"
+	] = ["788279a8-bd71-4c9c-b257-ffd7ecbf2b19"]
+
+	const modtownChallenges = [
+		{
+			group: {
+				Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+				Image: "images/challenges/categories/assassination/tile.jpg",
+				Icon: "challenge_category_assassination",
+				CategoryId: "assassination",
+				Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_SIGNATUREKILL",
+				OrderIndex: 0,
+				Challenges: []
+			},
+			challenges: [
+				{
+					Id: "ba334901-1089-402c-8dfe-98faad31962e",
+					Name: "UI_CHALLENGES_MODTOWN_SIDEKICK_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/sidekick.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_SIDEKICK_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$eq": ["$Value.RepositoryId", "fcf37465-1e5b-461f-8929-7b9467512bee"]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"easy",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "e9b4ad69-32ad-487a-9ee5-0639b9b2a181",
+					Name: "UI_CHALLENGES_MODTOWN_DUCK_ROOM_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/duck_room.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_DUCK_ROOM_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								TargetEnteredDuckRoom: {
+									Transition: "InTheRoom"
+								}
+							},
+							InTheRoom: {
+								TargetLeftDuckRoom: {
+									Transition: "Start"
+								},
+								Kill: {
+									Condition: {
+										"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				}
+			]
+		},
+		{
+			group: {
+				Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+				Image: "images/challenges/categories/feats/tile.jpg",
+				Icon: "challenge_category_feats",
+				CategoryId: "feats",
+				Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_COMMUNITY",
+				OrderIndex: 2,
+				Challenges: []
+			},
+			challenges: [
+				{
+					Id: "73689b4d-29fb-499b-a1f9-16cf1253ae45",
+					Name: "UI_CHALLENGES_MODTOWN_DUCK_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/duck.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_DUCK_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					Icon: "challenge_category_feats",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								RubberDuckDestroyed: {
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: ["story", "easy"],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "da77b1c8-2847-41d1-8d5e-774e0f795c9b",
+					Name: "UI_CHALLENGES_MODTOWN_PHONE_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/phone.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_PHONE_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					Icon: "challenge_category_feats",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								PhoneMeetingStarted: {
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: ["story", "easy"],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "8ce20c4e-cc04-4182-b88a-1183d4894d72",
+					Name: "UI_CHALLENGES_MODTOWN_HAMMER_TIME_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/hammer_box.jpg",
+					Description: "UI_UNLOCKABLE_REDACTED_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					Icon: "challenge_category_feats",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Pacify: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "fcf37465-1e5b-461f-8929-7b9467512bee"]
+											},
+											{
+												"$eq": ["$Value.KillItemRepositoryId", "3c24c96a-557c-472a-9d71-1a235d7383a7"]
+											}
+										]
+									},
+									Transition: "KnockedOut"
+								}
+							},
+							KnockedOut: {
+								BodyHidden: {
+									Condition: {
+										"$eq": ["$Value.RepositoryId", "fcf37465-1e5b-461f-8929-7b9467512bee"]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: ["story", "medium"],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				}
+			]
+		},
+		{
+			group: {
+				Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+				Image: "images/challenges/categories/classic/tile.jpg",
+				Icon: "profile",
+				CategoryId: "classic",
+				Description: "",
+				OrderIndex: 4,
+				Challenges: []
+			},
+			challenges: [
+				{
+					Id: "6d87e25e-2161-4f3f-a046-06c4b27945bb",
+					Name: "UI_CHALLENGES_MODTOWN_SNIPER_ASSASSIN_NAME",
+					ImageName: "images/challenges/profile_challenges/classics_normal_47_sniper_assassin.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_SNIPER_ASSASSIN_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					Icon: "profile",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Context: {
+							Witnesses: [],
+							Targets: [],
+							RecordingDestroyed: true
+						},
+						Scope: "session",
+						States: {
+							Start: {
+								ContractEnd: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": [true, "$.RecordingDestroyed"]
+											},
+											{
+												"$all": {
+													in: "$.Witnesses",
+													"?": {
+														"$any": {
+															in: "$.Targets",
+															"?": {
+																"$eq": ["$.#", "$.##"]
+															}
+														}
+													}
+												}
+											}
+										]
+									},
+									Transition: "Success"
+								},
+								Witnesses: {
+									Condition: {
+										"$any": {
+											in: "$Value",
+											"?": {
+												"$pushunique": ["Witnesses", "$.#"]
+											}
+										}
+									}
+								},
+								Spotted: {
+									Condition: {
+										"$any": {
+											in: "$Value",
+											"?": {
+												"$pushunique": ["Witnesses", "$.#"]
+											}
+										}
+									}
+								},
+								Kill: [
+									{
+										Condition: {
+											"$or": [
+												{
+													"$and": [
+														{
+															"$not": {
+																"$contains": ["$Value.KillItemCategory", "sniperrifle"]
+															}
+														},
+														{
+															"$eq": ["$Value.IsTarget", true]
+														}
+													]
+												},
+												{
+													"$and": [
+														{
+															"$eq": ["$Value.IsTarget", false]
+														},
+														{
+															"$not": {
+																"$eq": ["$Value.KillContext", 1]
+															}
+														}
+													]
+												}
+											]
+										},
+										Transition: "Failure"
+									},
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsTarget", false]
+												},
+												{
+													"$eq": ["$Value.KillContext", 1]
+												}
+											]
+										},
+										Actions: {
+											"$pushunique": ["Targets", "$Value.RepositoryId"]
+										}
+									},
+									{
+										Condition: {
+											"$eq": ["$Value.IsTarget", true]
+										},
+										Actions: {
+											"$pushunique": ["Targets", "$Value.RepositoryId"]
+										}
+									}
+								],
+								CrowdNPC_Died: {
+									Transition: "Failure"
+								},
+								SecuritySystemRecorder: [
+									{
+										Actions: {
+											"$set": ["RecordingDestroyed", false]
+										},
+										Condition: {
+											"$eq": ["$Value.event", "spotted"]
+										}
+									},
+									{
+										Actions: {
+											"$set": ["RecordingDestroyed", true]
+										},
+										Condition: {
+											"$or": [
+												{
+													"$eq": ["$Value.event", "erased"]
+												},
+												{
+													"$eq": ["$Value.event", "destroyed"]
+												}
+											]
+										}
+									}
+								]
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"sniper",
+						"classic"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "64292d66-6174-49c8-a634-03b9f69b367a",
+					Name: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_NAME",
+					ImageName: "images/challenges/profile_challenges/classics_normal_47_silent_assassin.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					Icon: "profile",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Context: {
+							Witnesses: [],
+							KilledTargets: [],
+							RecordingDestroyed: true,
+							LastAccidentTime: 0
+						},
+						Scope: "session",
+						States: {
+							Start: {
+								ContractEnd: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": [true, "$.RecordingDestroyed"]
+											},
+											{
+												"$all": {
+													in: "$.Witnesses",
+													"?": {
+														"$any": {
+															in: "$.KilledTargets",
+															"?": {
+																"$eq": ["$.#", "$.##"]
+															}
+														}
+													}
+												}
+											}
+										]
+									},
+									Transition: "Success"
+								},
+								AccidentBodyFound: {
+									"$set": ["LastAccidentTime", "$Timestamp"]
+								},
+								Witnesses: {
+									Condition: {
+										"$any": {
+											in: "$Value",
+											"?": {
+												"$pushunique": ["Witnesses", "$.#"]
+											}
+										}
+									}
+								},
+								Spotted: {
+									Condition: {
+										"$any": {
+											in: "$Value",
+											"?": {
+												"$pushunique": ["Witnesses", "$.#"]
+											}
+										}
+									}
+								},
+								Kill: [
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsTarget", false]
+												},
+												{
+													"$not": {
+														"$eq": ["$Value.KillContext", 1]
+													}
+												}
+											]
+										},
+										Transition: "Failure"
+									},
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsTarget", false]
+												},
+												{
+													"$eq": ["$Value.KillContext", 1]
+												}
+											]
+										},
+										Actions: {
+											"$pushunique": ["KilledTargets", "$Value.RepositoryId"]
+										}
+									},
+									{
+										Condition: {
+											"$eq": ["$Value.IsTarget", true]
+										},
+										Actions: {
+											"$pushunique": ["KilledTargets", "$Value.RepositoryId"]
+										}
+									}
+								],
+								CrowdNPC_Died: {
+									Transition: "Failure"
+								},
+								MurderedBodySeen: [
+									{
+										Condition: {
+											"$eq": ["$Value.IsWitnessTarget", true]
+										},
+										Actions: {
+											"$pushunique": ["Witnesses", "$Value.Witness"]
+										}
+									},
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsWitnessTarget", false]
+												},
+												{
+													"$not": {
+														"$eq": ["$.LastAccidentTime", "$Timestamp"]
+													}
+												}
+											]
+										},
+										Transition: "Failure"
+									}
+								],
+								SecuritySystemRecorder: [
+									{
+										Actions: {
+											"$set": ["RecordingDestroyed", false]
+										},
+										Condition: {
+											"$eq": ["$Value.event", "spotted"]
+										}
+									},
+									{
+										Actions: {
+											"$set": ["RecordingDestroyed", true]
+										},
+										Condition: {
+											"$or": [
+												{
+													"$eq": ["$Value.event", "erased"]
+												},
+												{
+													"$eq": ["$Value.event", "destroyed"]
+												}
+											]
+										}
+									}
+								]
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"classic"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "7b27e8b6-c4d3-48a9-b288-0005244240f4",
+					Name: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_SUIT_NAME",
+					ImageName: "images/challenges/profile_challenges/classics_normal_47_sa_suit.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_SUIT_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					Icon: "profile",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Context: {
+							Witnesses: [],
+							Targets: [],
+							RecordingDestroyed: true,
+							LastAccidentTime: 0
+						},
+						Scope: "session",
+						States: {
+							Start: {
+								ContractEnd: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": [true, "$.RecordingDestroyed"]
+											},
+											{
+												"$all": {
+													in: "$.Witnesses",
+													"?": {
+														"$any": {
+															in: "$.Targets",
+															"?": {
+																"$eq": ["$.#", "$.##"]
+															}
+														}
+													}
+												}
+											}
+										]
+									},
+									Transition: "Success"
+								},
+								AccidentBodyFound: {
+									"$set": ["LastAccidentTime", "$Timestamp"]
+								},
+								Witnesses: {
+									Condition: {
+										"$any": {
+											in: "$Value",
+											"?": {
+												"$pushunique": ["Witnesses", "$.#"]
+											}
+										}
+									}
+								},
+								Spotted: {
+									Condition: {
+										"$any": {
+											in: "$Value",
+											"?": {
+												"$pushunique": ["Witnesses", "$.#"]
+											}
+										}
+									}
+								},
+								ContractStart: [
+									{
+										Condition: {
+											"$eq": ["$Value.IsHitmanSuit", false]
+										},
+										Transition: "Failure"
+									}
+								],
+								Kill: [
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsTarget", false]
+												},
+												{
+													"$not": {
+														"$eq": ["$Value.KillContext", 1]
+													}
+												}
+											]
+										},
+										Transition: "Failure"
+									},
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsTarget", false]
+												},
+												{
+													"$eq": ["$Value.KillContext", 1]
+												}
+											]
+										},
+										Actions: {
+											"$pushunique": ["Targets", "$Value.RepositoryId"]
+										}
+									},
+									{
+										Condition: {
+											"$eq": ["$Value.IsTarget", true]
+										},
+										Actions: {
+											"$pushunique": ["Targets", "$Value.RepositoryId"]
+										}
+									}
+								],
+								CrowdNPC_Died: {
+									Transition: "Failure"
+								},
+								MurderedBodySeen: [
+									{
+										Condition: {
+											"$eq": ["$Value.IsWitnessTarget", true]
+										},
+										Actions: {
+											"$pushunique": ["Witnesses", "$Value.Witness"]
+										}
+									},
+									{
+										Condition: {
+											"$and": [
+												{
+													"$eq": ["$Value.IsWitnessTarget", false]
+												},
+												{
+													"$not": {
+														"$eq": ["$.LastAccidentTime", "$Timestamp"]
+													}
+												}
+											]
+										},
+										Transition: "Failure"
+									}
+								],
+								SecuritySystemRecorder: [
+									{
+										Actions: {
+											"$set": ["RecordingDestroyed", false]
+										},
+										Condition: {
+											"$eq": ["$Value.event", "spotted"]
+										}
+									},
+									{
+										Actions: {
+											"$set": ["RecordingDestroyed", true]
+										},
+										Condition: {
+											"$or": [
+												{
+													"$eq": ["$Value.event", "erased"]
+												},
+												{
+													"$eq": ["$Value.event", "destroyed"]
+												}
+											]
+										}
+									}
+								],
+								Disguise: {
+									Transition: "Failure"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"suitonly",
+						"classic"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "2bc7565d-a171-463a-8461-a4bd7f2803fa",
+					Name: "UI_CHALLENGES_MODTOWN_SUIT_ONLY_NAME",
+					ImageName: "images/challenges/profile_challenges/classics_normal_47_suit_only.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_SUIT_ONLY_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					Icon: "profile",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								ContractStart: [
+									{
+										Condition: {
+											"$eq": ["$Value.IsHitmanSuit", false]
+										},
+										Transition: "Failure"
+									}
+								],
+								Disguise: {
+									Transition: "Failure"
+								},
+								ContractEnd: {
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"classic"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "8d29f6cf-9779-4092-b9aa-d52793dd90f7",
+					Name: "UI_CHALLENGES_MODTOWN_BIG4_NAME",
+					ImageName: "Images/Challenges/profile_challenges/classics_location_normal.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_BIG4_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					Icon: "profile",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Constants: {
+							RequiredChallenges: [
+								"6d87e25e-2161-4f3f-a046-06c4b27945bb",
+								"64292d66-6174-49c8-a634-03b9f69b367a",
+								"7b27e8b6-c4d3-48a9-b288-0005244240f4",
+								"2bc7565d-a171-463a-8461-a4bd7f2803fa"
+							]
+						},
+						Context: {
+							CompletedChallenges: []
+						},
+						ContextListeners: {
+							CompletedChallenges: {
+								comparand: "$.RequiredChallenges",
+								type: "challengetree"
+							}
+						},
+						Scope: "hit",
+						States: {
+							Start: {
+								ChallengeCompleted: [
+									{
+										"$pushunique": ["CompletedChallenges", "$Value.ChallengeId"]
+									},
+									{
+										Condition: {
+											"$all": {
+												"?": {
+													"$any": {
+														"?": {
+															"$eq": ["$.#", "$.##"]
+														},
+														in: "$.CompletedChallenges"
+													}
+												},
+												in: "$.RequiredChallenges"
+											}
+										},
+										Transition: "Success"
+									}
+								]
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"classic"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				}
+			]
+		}
+	]
+
+	for (const { group, challenges } of modtownChallenges) {
+		controller.challengeService.registerGroup(
+			group,
+			"LOCATION_PARENT_MODLANDIA",
+			"h3"
+		)
+		controller.challengeService.registerChallengeList(
+			challenges,
+			group.CategoryId,
+			"LOCATION_PARENT_MODLANDIA",
+			"h3"
+		)
+	}
+
+	controller.masteryService.registerMasteryData({
+		LocationId: "LOCATION_PARENT_MODLANDIA",
+		GameVersions: ["h3"],
+		MaxLevel: 5,
+		XpPerLevel: 4500,
+		HideProgression: false,
+		Drops: [
+			{
+				Id: "STARTING_LOCATION_MODTOWN_HOUSE",
+				Level: 2
+			},
+			{
+				Id: "AGENCYPICKUP_MODTOWN_RECEPTION",
+				Level: 3
+			},
+			{
+				Id: "STARTING_LOCATION_MODTOWN_ALLEY",
+				Level: 4
+			},
+			{
+				Id: "TOKEN_OUTFIT_HERO_SUPER_SIDEKICK",
+				Level: 5
+			}
+		]
+	})
+	controller.masteryService.rebuildDropIndexes("h3")
+
 	controller.hooks.contributeCampaigns.tap(
 		"HitmanCampaignDemoPlugin",
 		(

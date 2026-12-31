@@ -96,5 +96,81 @@
 			"Equip": [],
 			"UnlockOrder": 3
 		}
+	},
+	"STARTING_LOCATION_MODTOWN_HOUSE": {
+		"Guid": "0be23173-2dde-441a-b037-decae25ba228",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "a8a37fb5-9c42-4181-ab1e-034eade2e583",
+			"Equip": [
+				"TOKEN_OUTFIT_GECKO_WORKER_STAFF_PENTHOUSE"
+			],
+			"UnlockOrder": 2
+		}
+	},
+	"STARTING_LOCATION_MODTOWN_ALLEY": {
+		"Guid": "c1174c7f-3b3b-4013-a2b2-6fcd4ff129fe",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "dbdc4087-4c09-4e32-b6f5-571c875f3900",
+			"Equip": [],
+			"UnlockOrder": 4
+		}
+	},
+	"AGENCYPICKUP_MODTOWN_RECEPTION": {
+		"Guid": "0579f857-abcf-4732-9e19-641284a2fcf4",
+		"Type": "agencypickup",
+		"Subtype": "small",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "788279a8-bd71-4c9c-b257-ffd7ecbf2b19",
+			"UnlockOrder": 3
+		}
+	},
+	"TOKEN_OUTFIT_HERO_SUPER_SIDEKICK": {
+		"Guid": "cfa576ea-197c-4dd8-98db-c8f9fe0d4285",
+		"Type": "disguise",
+		"Subtype": "classic",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 4,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"IsConsumable": false,
+			"RepositoryId": "b39a3c77-a41c-4c6a-901f-3df8a77d522f",
+			"OrderIndex": 21
+		},
+		"Rarity": "common"
 	}
 }

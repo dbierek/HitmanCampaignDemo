@@ -94,5 +94,37 @@
 		"OnlineTraits": ["NONE"],
 		"Runtime": "9110179256062930",
 		"Title": "Kill List"
+	},
+	"a8a37fb5-9c42-4181-ab1e-034eade2e583": {
+		"Image": "images/entrances/modtown/modtown_entrance_house.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_HOUSE_NAME",
+		"Name": "Inside the House Starting Location",
+		"Description": "UI_STARTING_LOCATION_MODTOWN_HOUSE_DESC"
+	},
+	"dbdc4087-4c09-4e32-b6f5-571c875f3900": {
+		"Image": "images/entrances/modtown/modtown_entrance_alley.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_ALLEY_NAME",
+		"Name": "Back Alley Starting Location",
+		"Description": "UI_STARTING_LOCATION_MODTOWN_ALLEY_DESC"
+	},
+	"788279a8-bd71-4c9c-b257-ffd7ecbf2b19": {
+		"Image": "images/campaign_demo/modtown/stash.jpg",
+		"Name_LOC": "UI_AGENCYPICKUP_MODTOWN_RECEPTION_NAME",
+		"Name": "CASE_VACATIONHOUSE",
+		"Description": "UI_AGENCYPICKUP_MODTOWN_RECEPTION_DESC",
+		"Contents": [
+			""
+		]
+	},
+	"b39a3c77-a41c-4c6a-901f-3df8a77d522f": {
+		"CommonName": "CHAR_Global_Hero_Super_Sidekick_M",
+		"Description": "UI_TOKEN_OUTFIT_HERO_SUPER_SIDEKICK_DESC",
+		"HeroDisguiseAvailable": true,
+		"Image": "images/campaign_demo/modtown/sidekick_suit.jpg",
+		"IsHitmanSuit": true,
+		"Name": "UI_TOKEN_OUTFIT_HERO_SUPER_SIDEKICK_NAME",
+		"Category": "",
+		"ImageTransparent": "",
+		"TokenID": "TOKEN_OUTFIT_HERO_SUPER_SIDEKICK"
 	}
 }
