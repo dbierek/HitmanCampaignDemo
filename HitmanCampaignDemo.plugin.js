@@ -448,6 +448,57 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					InclusionData: {
 						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
 					}
+				},
+				{
+					Id: "3c63888d-7d1c-49ae-a577-7d749e1f22ff",
+					Name: "UI_CHALLENGES_MODTOWN_DUCK_BOMB_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/duck_bomb.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_DUCK_BOMB_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+											},
+											{
+												"$eq": ["$Value.KillItemRepositoryId", "356b016c-fdb3-47d3-913c-3973e6a5a8cf"]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
 				}
 			]
 		},

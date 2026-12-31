@@ -21647,6 +21647,51 @@
 				}
 			}
 		},
+		"cafe073d96415650": {
+			"parent": "abcd7948a2a6c134",
+			"name": "Explosive Duck Key",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "356b016c-fdb3-47d3-913c-3973e6a5a8cf"
+				}
+			}
+		},
+		"cafe19c948e9de28": {
+			"parent": "abcd7948a2a6c134",
+			"name": "Explosive Duck",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 70
+						},
+						"position": {
+							"x": 56.9,
+							"y": -30.15,
+							"z": 1.02
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe073d96415650",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
 		"cafeb75278e8e2f9": {
 			"parent": "cafe2993b6eb00b0",
 			"name": "Couch",

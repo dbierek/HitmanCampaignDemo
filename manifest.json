@@ -114,7 +114,13 @@
 				"english": "Sitting Duck"
 			},
 			"UI_CHALLENGES_MODTOWN_DUCK_ROOM_DESC": {
-				"english": "Eliminate Super Targetman in the room with his rubber duck."
+				"english": "Eliminate Super Targetman in the guardhouse, where he checks on his rubber duck."
+			},
+			"UI_CHALLENGES_MODTOWN_DUCK_BOMB_NAME": {
+				"english": "Duck and Cover"
+			},
+			"UI_CHALLENGES_MODTOWN_DUCK_BOMB_DESC": {
+				"english": "Eliminate Super Targetman with the explosive rubber duck from the guardhouse."
 			},
 			"UI_CHALLENGES_MODTOWN_DUCK_NAME": {
 				"english": "Duck Season"
