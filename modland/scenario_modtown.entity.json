@@ -2565,874 +2565,6 @@
 				"AudioEmitters": ["fffffffffffffffe"]
 			}
 		},
-		"cafe2993b6eb00b0": {
-			"parent": "abcd85cba5ab5afa",
-			"name": "500_Security Room",
-			"factory": "[modules:/zroomentity.class].pc_entitytype",
-			"blueprint": "[modules:/zroomentity.class].pc_entityblueprint",
-			"properties": {
-				"m_vRoomMin": {
-					"type": "SVector3",
-					"value": {
-						"x": -2,
-						"y": -2,
-						"z": 0
-					}
-				},
-				"m_vRoomMax": {
-					"type": "SVector3",
-					"value": {
-						"x": 2,
-						"y": 2,
-						"z": 6
-					}
-				},
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 65,
-							"y": -30,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_bIsPrivate": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bOutside": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bCSMRoom": {
-					"type": "bool",
-					"value": true
-				},
-				"m_Clients": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe648a8f7c94f3"]
-				}
-			},
-			"subsets": {
-				"Rooms": ["fffffffffffffffe"]
-			}
-		},
-		"cafe97457e39e869": {
-			"parent": "cafe995193f17c36",
-			"name": "Security Room Exterior",
-			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 65,
-							"y": -30,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed3731ff6ee59",
-					"postInit": true
-				}
-			}
-		},
-		"cafeca3e15d10a0f": {
-			"parent": "abcd0cb38b2b24fe",
-			"name": "Gate_000_500",
-			"factory": "[modules:/zgateentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgateentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 63,
-							"y": -30,
-							"z": 1.4
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
-						}
-					}
-				},
-				"m_vPortalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.22,
-						"y": 2,
-						"z": 2.82
-					}
-				},
-				"m_RoomLeft": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed3731ff6ee59"
-				},
-				"m_bFlipLeftNormal": {
-					"type": "bool",
-					"value": false
-				},
-				"m_fLeftFadeLength": {
-					"type": "float32",
-					"value": 1
-				},
-				"m_fRightFadeLength": {
-					"type": "float32",
-					"value": 1
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				},
-				"m_RoomRight": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2993b6eb00b0"
-				}
-			},
-			"subsets": {
-				"Gates": ["fffffffffffffffe"]
-			}
-		},
-		"cafedcfe7820d7b2": {
-			"parent": "cafe30b5c77f6088",
-			"name": "Security Room",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafeb6debbe30bf5": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Gameplay",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe71195049f981": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Lights",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafedb032509feaf": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Geometry",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe230f53973350": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Partitioning",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe052aa3467a1e": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Effects",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe1aea21ddd5a4": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "BoxReflections",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe452189f4b638": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Decals",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafecb1cb54d625d": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_window_exterior_6x4_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 2,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -180
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafea1d31e63f0f7": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_exterior_6x4_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": -2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafee0d171066453": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_exterior_6x4_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": 2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 90
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafec6ef6a2e6b6f": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_door_exterior_6x2_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafe98b1b05bb01e": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1,
-						"y": 1,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafed0e4c24b3399": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 2,
-							"y": 2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 90
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1,
-						"y": 1,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafeea7d0f16ef19": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 2,
-							"y": -2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 8.302611e-26,
-							"y": 0.027976455,
-							"z": -180
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1,
-						"y": 1,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafee57edd38818a": {
-			"parent": "cafe97457e39e869",
-			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": -2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1,
-						"y": 1,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafec7be8c2d7c0b": {
-			"parent": "cafe97457e39e869",
-			"name": "a_int_floor_plane_clean_zmapped_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 2,
-							"z": 6
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 2,
-						"y": 2,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe97457e39e869",
-					"postInit": true
-				}
-			}
-		},
-		"cafe1589609347b3": {
-			"parent": "cafedcfe7820d7b2",
-			"name": "Security Room AIAreaEntity",
-			"factory": "[modules:/zaiareaentity.class].pc_entitytype",
-			"blueprint": "[modules:/zaiareaentity.class].pc_entityblueprint",
-			"properties": {
-				"m_rParentArea": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe30b5c77f6088",
-					"postInit": true
-				},
-				"m_aAreaVolumes": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafec72f71e92231"],
-					"postInit": true
-				}
-			}
-		},
-		"cafec72f71e92231": {
-			"parent": "cafedcfe7820d7b2",
-			"name": "Security Room AI VolumeEntity",
-			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 65,
-							"y": -30,
-							"z": 3
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_vGlobalSize": {
-					"type": "SVector3",
-					"value": {
-						"x": 4,
-						"y": 4,
-						"z": 6
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe"
-				}
-			}
-		},
-		"cafeefe8f99860c7": {
-			"parent": "cafe71195049f981",
-			"name": "DarkLights",
-			"factory": "[modules:/zentity.class].pc_entitytype",
-			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
-		},
-		"cafe5ac9c48769e8": {
-			"parent": "cafe71195049f981",
-			"name": "Lamp_Spot_Light_Small_A_00_16",
-			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 5.911682
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_vFarAttenuation": {
-					"type": "SVector2",
-					"value": {
-						"x": 5.550000190734863,
-						"y": 8.869999885559082
-					}
-				},
-				"DiffusePower": {
-					"type": "float32",
-					"value": 1200
-				},
-				"GlowPower": {
-					"type": "float32",
-					"value": 2000
-				},
-				"On": {
-					"type": "bool",
-					"value": true
-				},
-				"DiffuseColor": {
-					"type": "SColorRGB",
-					"value": "#edf3ff"
-				},
-				"m_vAngularAttenuation": {
-					"type": "SVector2",
-					"value": {
-						"x": 0.30000001192092896,
-						"y": 1.2899999618530271
-					}
-				},
-				"m_bCastShadows": {
-					"type": "bool",
-					"value": true
-				},
-				"m_fLightFadeDistance": {
-					"type": "float32",
-					"value": 15
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2993b6eb00b0",
-					"postInit": true
-				}
-			}
-		},
-		"cafe8ab4158447da": {
-			"parent": "cafedb032509feaf",
-			"name": "House",
-			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
-			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2993b6eb00b0",
-					"postInit": true
-				}
-			}
-		},
-		"cafe0ed6dead5bcb": {
-			"parent": "cafe8ab4158447da",
-			"name": "penthouse_wall_window_interior_6x4_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 2,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			}
-		},
-		"cafec1917360a0ab": {
-			"parent": "cafe8ab4158447da",
-			"name": "penthouse_wall_interior_6x4_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": 2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			}
-		},
-		"cafe23cfdaedc0cc": {
-			"parent": "cafe8ab4158447da",
-			"name": "penthouse_wall_interior_6x4_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": 0,
-							"y": -2,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 89.98022
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			}
-		},
-		"cafeb56b84cdc2a3": {
-			"parent": "cafe8ab4158447da",
-			"name": "penthouse_wall_door_interior_6x2_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": 4.1826197e-06,
-							"y": 0.024228323,
-							"z": 179.98022
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			}
-		},
-		"cafe8d196f688f0b": {
-			"parent": "cafe8ab4158447da",
-			"name": "a_int_floor_plane_clean_zmapped_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 2,
-							"z": 0.02
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 2,
-						"y": 2,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			}
-		},
-		"cafe5e23a06044e4": {
-			"parent": "cafe8ab4158447da",
-			"name": "a_int_ceiling_plane_clean_zmapped_a",
-			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_ceiling_plane_clean_zmapped_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_ceiling_plane_clean_zmapped_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 2,
-							"z": 6
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 2,
-						"y": 2,
-						"z": 1
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			}
-		},
-		"cafe648a8f7c94f3": {
-			"parent": "cafe8ab4158447da",
-			"name": "Gecko_Singledoor_Penthouse_Staff_Bathroom_A",
-			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/gecko_singledoor_penthouse_staff_bathroom_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/gecko_singledoor_penthouse_staff_bathroom_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"position": {
-							"x": -2,
-							"y": 0,
-							"z": 0
-						},
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
-						}
-					}
-				},
-				"m_bIsLocked": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bValueOpenFromInside": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bValueOpenFromOutside": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bValueUnlockIfOpened": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe8ab4158447da",
-					"postInit": true
-				}
-			},
-			"subsets": {
-				"AudioEmitters": ["fffffffffffffffe"]
-			}
-		},
 		"cafe9549d6d1df14": {
 			"parent": "cafe45684237908f",
 			"name": "penthouse_wall_interior_6x4_a",
@@ -3911,6 +3043,1352 @@
 				}
 			}
 		},
+		"cafe2993b6eb00b0": {
+			"parent": "abcd85cba5ab5afa",
+			"name": "500_Security Room",
+			"factory": "[modules:/zroomentity.class].pc_entitytype",
+			"blueprint": "[modules:/zroomentity.class].pc_entityblueprint",
+			"properties": {
+				"m_vRoomMin": {
+					"type": "SVector3",
+					"value": {
+						"x": -4,
+						"y": -4,
+						"z": 0
+					}
+				},
+				"m_vRoomMax": {
+					"type": "SVector3",
+					"value": {
+						"x": 4,
+						"y": 4,
+						"z": 6
+					}
+				},
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 66,
+							"y": -30,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_bIsPrivate": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bOutside": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCSMRoom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe648a8f7c94f3"]
+				}
+			},
+			"subsets": {
+				"Rooms": ["fffffffffffffffe"]
+			}
+		},
+		"cafe97457e39e869": {
+			"parent": "cafe995193f17c36",
+			"name": "Security Room Exterior",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 66,
+							"y": -30,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeca3e15d10a0f": {
+			"parent": "abcd0cb38b2b24fe",
+			"name": "Gate_000_500",
+			"factory": "[modules:/zgateentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgateentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 62,
+							"y": -30,
+							"z": 1.4
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.22,
+						"y": 2,
+						"z": 2.82
+					}
+				},
+				"m_RoomLeft": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59"
+				},
+				"m_bFlipLeftNormal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fLeftFadeLength": {
+					"type": "float32",
+					"value": 1
+				},
+				"m_fRightFadeLength": {
+					"type": "float32",
+					"value": 1
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				},
+				"m_RoomRight": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0"
+				}
+			},
+			"subsets": {
+				"Gates": ["fffffffffffffffe"]
+			}
+		},
+		"cafedcfe7820d7b2": {
+			"parent": "cafe30b5c77f6088",
+			"name": "Security Room",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafeb6debbe30bf5": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Gameplay",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe71195049f981": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Lights",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafedb032509feaf": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Geometry",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe230f53973350": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Partitioning",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe052aa3467a1e": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Effects",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe1aea21ddd5a4": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "BoxReflections",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe452189f4b638": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Decals",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafecb1cb54d625d": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4,
+							"y": -2,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -180
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafea1d31e63f0f7": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2,
+							"y": -4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafee0d171066453": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2,
+							"y": 4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafec6ef6a2e6b6f": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_door_exterior_6x2_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafe98b1b05bb01e": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafed0e4c24b3399": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4,
+							"y": 4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafeea7d0f16ef19": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4,
+							"y": -4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 8.302611e-26,
+							"y": 0.027976455,
+							"z": -180
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafee57edd38818a": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_corner_edge_exterior_6m_a_15",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/penthouse_modular_kit_a.template?/penthouse_wall_corner_edge_interior_6m_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": -4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1,
+						"y": 1,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafec7be8c2d7c0b": {
+			"parent": "cafe97457e39e869",
+			"name": "a_int_floor_plane_clean_zmapped_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 4,
+							"z": 6
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 4,
+						"y": 4,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8bd42aadea65": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_window_exterior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4,
+							"y": 2,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -180
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafedd1bca5d40c7": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2,
+							"y": -4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafe229ff51f8053": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2,
+							"y": 4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafe310b5654a900": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x2_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 3,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4347c4db66f1": {
+			"parent": "cafe97457e39e869",
+			"name": "penthouse_wall_exterior_6x2_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": -3,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe97457e39e869",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1589609347b3": {
+			"parent": "cafedcfe7820d7b2",
+			"name": "Security Room AIAreaEntity",
+			"factory": "[modules:/zaiareaentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaiareaentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rParentArea": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe30b5c77f6088",
+					"postInit": true
+				},
+				"m_aAreaVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec72f71e92231"],
+					"postInit": true
+				}
+			}
+		},
+		"cafec72f71e92231": {
+			"parent": "cafedcfe7820d7b2",
+			"name": "Security Room AI VolumeEntity",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 66,
+							"y": -30,
+							"z": 3
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8,
+						"y": 8,
+						"z": 6
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe"
+				}
+			}
+		},
+		"cafeefe8f99860c7": {
+			"parent": "cafe71195049f981",
+			"name": "DarkLights",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe5ac9c48769e8": {
+			"parent": "cafe71195049f981",
+			"name": "Lamp_Spot_Light_Small_A_00_16",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2,
+							"y": -2,
+							"z": 5.911682
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 5.550000190734863,
+						"y": 8.869999885559082
+					}
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 450
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 2000
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#edf3ff"
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.30000001192092896,
+						"y": 1.2899999618530271
+					}
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafe7b0d6502142f": {
+			"parent": "cafe71195049f981",
+			"name": "Lamp_Spot_Light_Small_A_00_16",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2,
+							"y": -2,
+							"z": 5.911682
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 5.550000190734863,
+						"y": 8.869999885559082
+					}
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 450
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 2000
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#edf3ff"
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.30000001192092896,
+						"y": 1.2899999618530271
+					}
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2fc732a3b04d": {
+			"parent": "cafe71195049f981",
+			"name": "Lamp_Spot_Light_Small_A_00_16",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2,
+							"y": 2,
+							"z": 5.911682
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 5.550000190734863,
+						"y": 8.869999885559082
+					}
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 450
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 2000
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#edf3ff"
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.30000001192092896,
+						"y": 1.2899999618530271
+					}
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafe63da95d60d75": {
+			"parent": "cafe71195049f981",
+			"name": "Lamp_Spot_Light_Small_A_00_16",
+			"factory": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/lamps/lamps_indoor_a.template?/lamp_spot_light_small_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2,
+							"y": 2,
+							"z": 5.911682
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 5.550000190734863,
+						"y": 8.869999885559082
+					}
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 450
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 2000
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#edf3ff"
+				},
+				"m_vAngularAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 0.30000001192092896,
+						"y": 1.2899999618530271
+					}
+				},
+				"m_bCastShadows": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fLightFadeDistance": {
+					"type": "float32",
+					"value": 15
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8ab4158447da": {
+			"parent": "cafedb032509feaf",
+			"name": "House",
+			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0ed6dead5bcb": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4,
+							"y": -2,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafec1917360a0ab": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2,
+							"y": 4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafe23cfdaedc0cc": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -2,
+							"y": -4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 89.98022
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb56b84cdc2a3": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_door_interior_6x2_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_door_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": 4.1826197e-06,
+							"y": 0.024228323,
+							"z": 179.98022
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8d196f688f0b": {
+			"parent": "cafe8ab4158447da",
+			"name": "a_int_floor_plane_clean_zmapped_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_floor_plane_clean_zmapped_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 4,
+							"z": 0.02
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 4,
+						"y": 4,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5e23a06044e4": {
+			"parent": "cafe8ab4158447da",
+			"name": "a_int_ceiling_plane_clean_zmapped_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_ceiling_plane_clean_zmapped_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_atrium_kit_a.template?/a_int_ceiling_plane_clean_zmapped_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 4,
+							"z": 6
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 4,
+						"y": 4,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafe648a8f7c94f3": {
+			"parent": "cafe8ab4158447da",
+			"name": "Gecko_Singledoor_Penthouse_Staff_Bathroom_A",
+			"factory": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/gecko_singledoor_penthouse_staff_bathroom_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/architecture/doors/doors_gecko_a.template?/gecko_singledoor_penthouse_staff_bathroom_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 0,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_bIsLocked": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bValueOpenFromInside": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueOpenFromOutside": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueUnlockIfOpened": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe60ed139fcceb": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_window_interior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_window_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 4,
+							"y": 2,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafe41f344280c5c": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2,
+							"y": 4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafebcbdaae4d620": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x4_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x4_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": 2,
+							"y": -4,
+							"z": 0
+						},
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 89.98022
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8cae6ed942ba": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x2_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": 3,
+							"z": 0
+						},
+						"rotation": {
+							"x": 4.1826197e-06,
+							"y": 0.024228323,
+							"z": 179.98022
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
+		"cafed5d649285888": {
+			"parent": "cafe8ab4158447da",
+			"name": "penthouse_wall_interior_6x2_a",
+			"factory": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/kits/skyscraper/skyscraper_penthouse_reception_kit_a.template?/skyscraper_penthouse_reception_wall_6x2_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"position": {
+							"x": -4,
+							"y": -3,
+							"z": 0
+						},
+						"rotation": {
+							"x": 4.1826197e-06,
+							"y": 0.024228323,
+							"z": 179.98022
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe8ab4158447da",
+					"postInit": true
+				}
+			}
+		},
 		"cafe98abffd66b34": {
 			"parent": "abcd0cb38b2b24fe",
 			"name": "Gate_000_500_Window",
@@ -3921,8 +4399,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 67,
-							"y": -30,
+							"x": 70,
+							"y": -28,
 							"z": 1.75
 						},
 						"rotation": {
@@ -12463,11 +12941,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 90
+							"z": 0
 						},
 						"position": {
-							"x": 64.95,
-							"y": -30.85,
+							"x": 64.5,
+							"y": -31.3,
 							"z": 0
 						}
 					}
@@ -12571,11 +13049,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 90
+							"z": 0
 						},
 						"position": {
-							"x": 64.95,
-							"y": -30.85,
+							"x": 64.5,
+							"y": -31.3,
 							"z": 0
 						}
 					}
@@ -18745,8 +19223,8 @@
 							"z": 90
 						},
 						"position": {
-							"x": 67,
-							"y": -30,
+							"x": 70,
+							"y": -28,
 							"z": 0.83
 						}
 					}
@@ -21181,64 +21659,13 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 90
+							"z": 0
 						},
 						"position": {
-							"x": 0.35,
-							"y": -0.85,
+							"x": -1.5,
+							"y": -0.9,
 							"z": 0
 						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2993b6eb00b0",
-					"postInit": true
-				}
-			}
-		},
-		"cafe9eea00be188c": {
-			"parent": "cafe2993b6eb00b0",
-			"name": "Television",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/tv_screens_a.template?/tv_moderndesign_wall_a_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/tv_screens_a.template?/tv_moderndesign_wall_a_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": -90
-						},
-						"position": {
-							"x": -1.7,
-							"y": -1.12,
-							"z": 1.25
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 0.85,
-						"y": 0.85,
-						"z": 0.85
-					}
-				},
-				"GlowPower": {
-					"type": "float32",
-					"value": 140
-				},
-				"DiffusePower": {
-					"type": "float32",
-					"value": 100
-				},
-				"ScreenImageA": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"id": "00AB5A8DF85F7654",
-						"type": "normal"
 					}
 				},
 				"m_eidParent": {
@@ -21263,8 +21690,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 0.5,
-							"y": 1.35,
+							"x": 2.4,
+							"y": 3.35,
 							"z": 0
 						}
 					}
@@ -21291,8 +21718,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 65.6,
-							"y": -28.7,
+							"x": 68.5,
+							"y": -26.7,
 							"z": 0
 						}
 					}
@@ -21569,7 +21996,7 @@
 							"z": 0
 						},
 						"position": {
-							"x": 65,
+							"x": 66,
 							"y": -30,
 							"z": 1.5
 						}
@@ -21578,8 +22005,8 @@
 				"m_vGlobalSize": {
 					"type": "SVector3",
 					"value": {
-						"x": 3.8,
-						"y": 3.8,
+						"x": 7.8,
+						"y": 7.8,
 						"z": 3
 					}
 				},
@@ -21621,6 +22048,38 @@
 				"m_aVolumes": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafebb838621316a"],
+					"postInit": true
+				}
+			}
+		},
+		"cafeef298abe0f2a": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Weapon Crate",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_stashpoints.template?/setpiece_stashpoint_crate.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_stashpoints.template?/setpiece_stashpoint_crate.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 67.9,
+							"y": -33.2,
+							"z": 0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			}
@@ -22165,7 +22624,7 @@
 				},
 				"m_fDiffusePower": {
 					"type": "float32",
-					"value": 220
+					"value": 300
 				},
 				"m_diffuseColor": {
 					"type": "SColorRGB",
@@ -22174,8 +22633,8 @@
 				"m_vFarAttenuation": {
 					"type": "SVector2",
 					"value": {
-						"x": 3,
-						"y": 7
+						"x": 5,
+						"y": 13
 					}
 				},
 				"m_bCastShadows": {
