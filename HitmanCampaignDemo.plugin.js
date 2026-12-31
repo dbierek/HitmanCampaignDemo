@@ -147,7 +147,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 			Entitlements: []
 		}
 	}
-	controller.missionsInLocations["LOCATION_MODTOWN"] = [
+	controller.missionsInLocation.h3["LOCATION_MODTOWN"] = [
 		"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
 	]
 
