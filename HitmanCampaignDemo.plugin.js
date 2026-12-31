@@ -499,6 +499,337 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					InclusionData: {
 						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
 					}
+				},
+				{
+					Id: "ff0f6242-a504-4d05-9de4-9702073da503",
+					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_headshot.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.IsTarget", true]
+											},
+											{
+												"$eq": ["$Value.IsHeadshot", true]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "b44d3952-9984-4a7b-a57e-a4049c6a9d27",
+					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_POISON_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_poison.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_POISON_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.IsTarget", true]
+											},
+											{
+												"$eq": ["$Value.KillClass", "poison"]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "cadcfdde-d88c-4b39-a815-c3cd302666f4",
+					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_accident.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.IsTarget", true]
+											},
+											{
+												"$eq": ["$Value.Accident", true]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "2b217252-535b-4804-855b-044205ca9a5e",
+					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_drown.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.IsTarget", true]
+											},
+											{
+												"$eq": ["$Value.KillMethodStrict", "accident_drown"]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "bd9f942a-b489-4126-8f9e-67fd509f2469",
+					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_DESC",
+					Rewards: {
+						MasteryXP: 2000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.IsTarget", true]
+											},
+											{
+												"$eq": ["$Value.KillItemCategory", "fiberwire"]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "e3a71910-1a77-467e-95f3-dbff91a0d035",
+					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_versatile.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Constants: {
+							RequiredChallenges: [
+								"ff0f6242-a504-4d05-9de4-9702073da503",
+								"b44d3952-9984-4a7b-a57e-a4049c6a9d27",
+								"cadcfdde-d88c-4b39-a815-c3cd302666f4",
+								"2b217252-535b-4804-855b-044205ca9a5e",
+								"bd9f942a-b489-4126-8f9e-67fd509f2469"
+							]
+						},
+						Context: {
+							CompletedChallenges: []
+						},
+						ContextListeners: {
+							CompletedChallenges: {
+								comparand: "$.RequiredChallenges",
+								type: "challengetree"
+							}
+						},
+						Scope: "profile",
+						States: {
+							Start: {
+								ChallengeCompleted: [
+									{
+										"$pushunique": ["CompletedChallenges", "$Value.ChallengeId"]
+									},
+									{
+										Condition: {
+											"$all": {
+												"?": {
+													"$any": {
+														"?": {
+															"$eq": ["$.#", "$.##"]
+														},
+														in: "$.CompletedChallenges"
+													}
+												},
+												in: "$.RequiredChallenges"
+											}
+										},
+										Transition: "Success"
+									}
+								]
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
 				}
 			]
 		},

@@ -21696,6 +21696,51 @@
 				}
 			}
 		},
+		"cafe884e00248555": {
+			"parent": "abcd7948a2a6c134",
+			"name": "Lethal Poison Key",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "7d668011-77f9-4cae-97f1-e3eda5e0c8b2"
+				}
+			}
+		},
+		"cafe5ac735a8d0e9": {
+			"parent": "abcd7948a2a6c134",
+			"name": "Lethal Poison",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 14.4,
+							"y": -5.2,
+							"z": 1.02
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe884e00248555",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
 		"cafeb75278e8e2f9": {
 			"parent": "cafe2993b6eb00b0",
 			"name": "Couch",

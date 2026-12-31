@@ -166,6 +166,42 @@
 			},
 			"UI_CHALLENGES_MODTOWN_BIG4_DESC": {
 				"english": "Complete all the classic challenges in Modtown."
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_NAME": {
+				"english": "Straight Shot"
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_DESC": {
+				"english": "Assassinate a target with a headshot."
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_POISON_NAME": {
+				"english": "Tasteless, Traceless"
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_POISON_DESC": {
+				"english": "Assassinate a target with lethal poison."
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_NAME": {
+				"english": "Someone Could Hurt Themselves"
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_DESC": {
+				"english": "Assassinate a target in an accident."
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_NAME": {
+				"english": "Hold My Hair"
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_DESC": {
+				"english": "Assassinate a target by drowning them."
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_NAME": {
+				"english": "Piano Man"
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_DESC": {
+				"english": "Assassinate a target with the fiber wire."
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_NAME": {
+				"english": "Versatile Assassin"
+			},
+			"UI_CHALLENGES_MODTOWN_VERSATILE_DESC": {
+				"english": "Complete the following Versatile challenges in Modtown:<li>Straight Shot</li><li>Tasteless, Traceless</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Piano Man</li>"
 			}
 		},
 		"localisedLines": {
