@@ -21675,6 +21675,141 @@
 				}
 			}
 		},
+		"cafe964f8480b1c5": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Projector",
+			"factory": "[assembly:/_pro/environment/templates/props/electronics/computers_a.template?/projector_modern_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/computers_a.template?/projector_modern_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -18,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -1.5,
+							"y": 1.6,
+							"z": 2.6
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 2000
+				},
+				"SlideSwitchingEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_ProjectorMap": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "008D0869AF55DD7A",
+						"type": "normal"
+					}
+				},
+				"TimeBetweenEachFrame": {
+					"type": "int32",
+					"value": 5000
+				}
+			}
+		},
+		"cafe65999d6628a9": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Projector Pole 1",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d5_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d5_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -1.5,
+							"y": 1.6,
+							"z": 6
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafed4fdbf10db66": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Projector Pole 2",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d5_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d5_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -1.5,
+							"y": 1.6,
+							"z": 4.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
+		"cafe96e4ca748e85": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Projector Pole 3",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d5_steel_straight_50cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d5_steel_straight_50cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -1.5,
+							"y": 1.6,
+							"z": 3.15
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2993b6eb00b0",
+					"postInit": true
+				}
+			}
+		},
 		"cafe4f1b8f7c41f0": {
 			"parent": "cafe2993b6eb00b0",
 			"name": "Recorder Desk",
@@ -22081,6 +22216,138 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				}
+			}
+		},
+		"cafe59625336d4b4": {
+			"parent": "cafef9c0063ee19b",
+			"name": "47 near the Security Room",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe0883c8693571"],
+					"postInit": true
+				},
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnActorAlive": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorPacified": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorDead": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Send": ["cafeb74752f9d591"]
+				},
+				"OnFalse": {
+					"Stop": ["cafeb74752f9d591"]
+				}
+			}
+		},
+		"cafe0883c8693571": {
+			"parent": "cafe59625336d4b4",
+			"name": "Security Room Surroundings",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 66,
+							"y": -30,
+							"z": 3
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 50,
+						"y": 50,
+						"z": 12
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe3c9bc7c12b74": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Projector Speaker",
+			"factory": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/wwise/soundentities.template?/3daudioemitter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 64.5,
+							"y": -28.4,
+							"z": 2.4
+						}
+					}
+				},
+				"m_bUseRaycastObstruction": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fAttenuationScaling": {
+					"type": "float32",
+					"value": 0.12
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafeb74752f9d591": {
+			"parent": "cafe2993b6eb00b0",
+			"name": "Projector Sound",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
+			"properties": {
+				"m_pEmitter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe3c9bc7c12b74",
+					"postInit": true
+				},
+				"m_pMainEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/sfx_environmentmusic/sfx_environmentmusic_props/play_envmusic_italy_carusoprojector.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
 				}
 			}
 		},
