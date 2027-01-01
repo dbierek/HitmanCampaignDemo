@@ -107,11 +107,11 @@
 			"UI_STARTING_LOCATION_MODTOWN_TOWER_DESC": {
 				"english": "47 looks out over Modtown from the roof of its tower."
 			},
-			"UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_NAME": {
-				"english": "In the Guardhouse"
+			"UI_STARTING_LOCATION_MODTOWN_SERVER_NAME": {
+				"english": "At the Drink Tables"
 			},
-			"UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_DESC": {
-				"english": "47 works undercover as one of the guards."
+			"UI_STARTING_LOCATION_MODTOWN_SERVER_DESC": {
+				"english": "47 works undercover as a server, and wipes down a table by the dance floor."
 			},
 			"UI_AGENCYPICKUP_MODTOWN_RECEPTION_NAME": {
 				"english": "Behind the Reception"

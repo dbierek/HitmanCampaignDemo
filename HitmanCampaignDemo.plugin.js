@@ -311,7 +311,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				"dbdc4087-4c09-4e32-b6f5-571c875f3900",
 				"42a8637a-2c12-4a2e-bbd4-592f26544dda",
 				"9bf4ef85-36bc-4f75-bf7a-de5db72bef34",
-				"e49f8910-01e8-430a-8c14-01f3a11cdbce"
+				"7c2e9b14-5d38-4a6f-8e01-b94d6f20a3c5"
 			],
 			GameChangers: [],
 			GameChangerReferences: []
@@ -344,7 +344,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 		"dbdc4087-4c09-4e32-b6f5-571c875f3900",
 		"42a8637a-2c12-4a2e-bbd4-592f26544dda",
 		"9bf4ef85-36bc-4f75-bf7a-de5db72bef34",
-		"e49f8910-01e8-430a-8c14-01f3a11cdbce"
+		"7c2e9b14-5d38-4a6f-8e01-b94d6f20a3c5"
 	]
 	controller.configManager.configs["AgencyPickups"][
 		"assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity"
@@ -1916,19 +1916,19 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				Level: 5
 			},
 			{
-				Id: "STARTING_LOCATION_MODTOWN_DJ",
+				Id: "STARTING_LOCATION_MODTOWN_SERVER",
 				Level: 6
 			},
 			{
-				Id: "STARTING_LOCATION_MODTOWN_TOWER",
+				Id: "STARTING_LOCATION_MODTOWN_DJ",
 				Level: 7
 			},
 			{
-				Id: "AGENCYPICKUP_MODTOWN_TOWER",
+				Id: "STARTING_LOCATION_MODTOWN_TOWER",
 				Level: 8
 			},
 			{
-				Id: "STARTING_LOCATION_MODTOWN_GUARDHOUSE",
+				Id: "AGENCYPICKUP_MODTOWN_TOWER",
 				Level: 9
 			}
 		]

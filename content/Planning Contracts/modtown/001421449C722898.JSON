@@ -33,10 +33,10 @@
 			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 29.5, -20, 19"
 		},
 		{
-			"id": "e49f8910-01e8-430a-8c14-01f3a11cdbce",
+			"id": "7c2e9b14-5d38-4a6f-8e01-b94d6f20a3c5",
 			"isDefaultSpawn": false,
 			"isPreferredSpawn": false,
-			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, 51.8, -32, 0"
+			"WorldTransform": "0, 0, 0, 0, 0, 0, 0, 0, 1, -1.2, 15.35, 0"
 		}
 	],
 	"Exits": [

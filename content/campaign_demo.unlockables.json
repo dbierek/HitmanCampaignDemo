@@ -194,7 +194,7 @@
 			"Equip": [
 				"TOKEN_OUTFIT_FOX_WORKER_DJ"
 			],
-			"UnlockOrder": 6
+			"UnlockOrder": 7
 		}
 	},
 	"STARTING_LOCATION_MODTOWN_TOWER": {
@@ -212,11 +212,11 @@
 			"Location": "LOCATION_PARENT_MODLANDIA",
 			"RepositoryId": "9bf4ef85-36bc-4f75-bf7a-de5db72bef34",
 			"Equip": [],
-			"UnlockOrder": 7
+			"UnlockOrder": 8
 		}
 	},
-	"STARTING_LOCATION_MODTOWN_GUARDHOUSE": {
-		"Guid": "6cca4136-1ec7-4596-aa56-b24b6800e9b3",
+	"STARTING_LOCATION_MODTOWN_SERVER": {
+		"Guid": "6d943684-327c-41b0-a4bd-d1aed2b22ee6",
 		"Type": "access",
 		"Subtype": "startinglocation",
 		"RMTPrice": -1,
@@ -228,11 +228,11 @@
 		"Qualities": {},
 		"Properties": {
 			"Location": "LOCATION_PARENT_MODLANDIA",
-			"RepositoryId": "e49f8910-01e8-430a-8c14-01f3a11cdbce",
+			"RepositoryId": "7c2e9b14-5d38-4a6f-8e01-b94d6f20a3c5",
 			"Equip": [
-				"TOKEN_OUTFIT_MODTOWN_GUARD"
+				"TOKEN_OUTFIT_MODTOWN_SERVER"
 			],
-			"UnlockOrder": 9
+			"UnlockOrder": 6
 		}
 	},
 	"AGENCYPICKUP_MODTOWN_TOWER": {
@@ -249,11 +249,11 @@
 		"Properties": {
 			"Location": "LOCATION_PARENT_MODLANDIA",
 			"RepositoryId": "f9a519eb-22f4-443d-b0af-1a613247bdac",
-			"UnlockOrder": 8
+			"UnlockOrder": 9
 		}
 	},
-	"TOKEN_OUTFIT_MODTOWN_GUARD": {
-		"Guid": "204d2d8e-fdaa-46eb-a85f-67a651a109f1",
+	"TOKEN_OUTFIT_MODTOWN_SERVER": {
+		"Guid": "c6f0417a-93be-4d52-a1e8-0d7b5823f64e",
 		"Type": "disguise",
 		"Subtype": "disguise",
 		"RMTPrice": -1,
@@ -267,7 +267,7 @@
 			"Quality": 1,
 			"Rarity": "common",
 			"LoadoutSlot": "disguise",
-			"RepositoryId": "f0a52fef-608a-4fa8-9fd6-bd5c15506188",
+			"RepositoryId": "cac0081e-9eb0-4fbf-ba23-70c2815f0874",
 			"OrderIndex": 600
 		},
 		"Rarity": "common"

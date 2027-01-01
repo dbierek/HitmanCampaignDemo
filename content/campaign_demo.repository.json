@@ -121,11 +121,11 @@
 		"Name": "On the Tower Starting Location",
 		"Description": "UI_STARTING_LOCATION_MODTOWN_TOWER_DESC"
 	},
-	"e49f8910-01e8-430a-8c14-01f3a11cdbce": {
-		"Image": "images/entrances/modtown/modtown_entrance_guardhouse.jpg",
-		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_NAME",
-		"Name": "In the Guardhouse Starting Location",
-		"Description": "UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_DESC"
+	"7c2e9b14-5d38-4a6f-8e01-b94d6f20a3c5": {
+		"Image": "images/entrances/modtown/modtown_entrance_server.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_SERVER_NAME",
+		"Name": "At the Drink Tables Starting Location",
+		"Description": "UI_STARTING_LOCATION_MODTOWN_SERVER_DESC"
 	},
 	"788279a8-bd71-4c9c-b257-ffd7ecbf2b19": {
 		"Image": "images/campaign_demo/modtown/stash.jpg",
