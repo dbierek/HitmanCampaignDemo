@@ -23513,6 +23513,12 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
+		"cafe5731aa135c11": {
+			"parent": "abcda20615ed1d7c",
+			"name": "Level Music",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
 		"cafe0e48772f3b8e": {
 			"parent": "cafeab7fe5476928",
 			"name": "Level Ledges",
@@ -27723,6 +27729,323 @@
 				"m_nIdleRatio": {
 					"type": "float32",
 					"value": 1
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef2b2cbdacdbc": {
+			"parent": "cafe5731aa135c11",
+			"name": "Level Music Collector",
+			"factory": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_collector_v3.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_collector_v3.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Composition_Vol": {
+					"type": "float32",
+					"value": -4
+				},
+				"Composition_PlayEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_discretecompositions/play_composition_08_niels02.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"Start_as_AmbientZone": {
+					"type": "bool",
+					"value": false
+				},
+				"ProceduralMoment_PlayEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_v3_events/moments_discretecompositions/c02/play_c02_moment.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"ProceduralMoment_StopEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_v3_events/moments_discretecompositions/c02/mtl_c02_stop_moment.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"ExitPoint_VolumeBoxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe0a296ce86366", "cafe76c40290c543"],
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe0a296ce86366": {
+			"parent": "cafef2b2cbdacdbc",
+			"name": "Motorcycle Exit Music",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -12,
+							"y": 13,
+							"z": 1.5
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8,
+						"y": 5,
+						"z": 3
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe76c40290c543": {
+			"parent": "cafef2b2cbdacdbc",
+			"name": "Jump Exit Music",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 26,
+							"y": 30.5,
+							"z": 1.5
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8,
+						"y": 5,
+						"z": 3
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe65e97fefa254": {
+			"parent": "cafe5731aa135c11",
+			"name": "Start the Music",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_GameplayStart"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"StartMusic": ["cafef2b2cbdacdbc"]
+				}
+			}
+		},
+		"cafefcfd2575f60d": {
+			"parent": "cafe5731aa135c11",
+			"name": "47 Hears the DJ",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe08944b89acec": {
+			"parent": "cafe5731aa135c11",
+			"name": "47 Hears the Projector",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafea901cbebf415": {
+			"parent": "cafe5731aa135c11",
+			"name": "Music Muter",
+			"factory": "[assembly:/templates/sound/musiccontrollers.template?/musicmuter_groupmuting.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/musicmuter_groupmuting.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafefcfd2575f60d", "cafe08944b89acec"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe83b9d2b483ff": {
+			"parent": "cafe5731aa135c11",
+			"name": "47 near the DJ",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe399c52d0428f"],
+					"postInit": true
+				},
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnActorAlive": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorPacified": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorDead": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetTrue": ["cafefcfd2575f60d"]
+				},
+				"OnFalse": {
+					"SetFalse": ["cafefcfd2575f60d"]
+				}
+			}
+		},
+		"cafe399c52d0428f": {
+			"parent": "cafe83b9d2b483ff",
+			"name": "47 near the DJ Box",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -2,
+							"y": 24,
+							"z": 3
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 18,
+						"y": 18,
+						"z": 8
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef855e5dff063": {
+			"parent": "cafe5731aa135c11",
+			"name": "47 near the Projector",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1bd85352425d"],
+					"postInit": true
+				},
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnActorAlive": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorPacified": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorDead": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"SetTrue": ["cafe08944b89acec"]
+				},
+				"OnFalse": {
+					"SetFalse": ["cafe08944b89acec"]
+				}
+			}
+		},
+		"cafe1bd85352425d": {
+			"parent": "cafef855e5dff063",
+			"name": "47 near the Projector Box",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 66,
+							"y": -30,
+							"z": 2
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 8,
+						"y": 8,
+						"z": 4
+					}
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
