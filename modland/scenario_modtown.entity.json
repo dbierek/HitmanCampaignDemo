@@ -21355,13 +21355,18 @@
 						"cafe5bc0f8d29aac",
 						"cafedf7372f83fea",
 						"cafe65e4cdc3b567",
-						"cafe8bf5f1e53f14"
+						"cafe8bf5f1e53f14",
+						"cafe6dac10a73fc9"
 					],
 					"postInit": true
 				},
 				"m_aDisguisesFriskExempt": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe65e4cdc3b567", "cafe8bf5f1e53f14"],
+					"value": [
+						"cafe65e4cdc3b567",
+						"cafe8bf5f1e53f14",
+						"cafe6dac10a73fc9"
+					],
 					"postInit": true
 				},
 				"m_aWaypointActs": {
