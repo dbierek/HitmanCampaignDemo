@@ -22356,7 +22356,8 @@
 					"value": [
 						"cafefc2d6a09cba7",
 						"cafedfea19912158",
-						"cafe0316d44e7c2b"
+						"cafe0316d44e7c2b",
+						"cafe65f5c971984f"
 					],
 					"postInit": true
 				},
@@ -22604,6 +22605,84 @@
 				"AudioEmitters": ["fffffffffffffffe"]
 			}
 		},
+		"cafe65f5c971984f": {
+			"parent": "cafebc4e38b635c0",
+			"name": "Camera Climb",
+			"factory": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpiece_surveilliance.template?/setpiece_surveillance_camera_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 67.5,
+							"y": -25.7,
+							"z": 3.2
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"RotationOffset": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -20,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 9,
+						"y": 10
+					}
+				},
+				"DetectionDistance": {
+					"type": "float32",
+					"value": 10
+				},
+				"Rotating": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fFrequency": {
+					"type": "float32",
+					"value": 0.06
+				},
+				"HasPower": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafef6ae710e092f",
+						"externalScene": null,
+						"exposedEntity": "IsWorking"
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"],
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
 		"cafebb838621316a": {
 			"parent": "cafebc4e38b635c0",
 			"name": "Security Room Volume",
@@ -22659,7 +22738,8 @@
 					"value": [
 						"cafefc2d6a09cba7",
 						"cafedfea19912158",
-						"cafe0316d44e7c2b"
+						"cafe0316d44e7c2b",
+						"cafe65f5c971984f"
 					],
 					"postInit": true
 				},
