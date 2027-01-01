@@ -1730,7 +1730,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": 90
 						}
 					}
 				},
@@ -1772,7 +1772,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": 90
 						}
 					}
 				},
@@ -1793,14 +1793,14 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 6,
-							"y": -42,
+							"x": 8,
+							"y": -40,
 							"z": 1.4
 						},
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": -90
+							"z": 0
 						}
 					}
 				},
@@ -13115,102 +13115,6 @@
 				}
 			}
 		},
-		"cafe2affd6a00a88": {
-			"parent": "abcd655cfc023829",
-			"name": "Phone",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/mobile_phones_a.template?/phone_stationary_a_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/mobile_phones_a.template?/phone_stationary_a_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 180
-						},
-						"position": {
-							"x": -1,
-							"y": 2.8,
-							"z": 1
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "abcd2f7d17f552be",
-					"postInit": true
-				}
-			}
-		},
-		"cafe58db83ead7ca": {
-			"parent": "abcd4b7b3e7bd675",
-			"name": "Phone Interaction",
-			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0.1
-						}
-					}
-				},
-				"m_sId": {
-					"type": "ZGuid",
-					"value": "ffaf8e4f-7aba-4d78-a09b-9727a1a4c490"
-				},
-				"name_metricvalue": {
-					"type": "ZString",
-					"value": "CallSuperTargetman"
-				},
-				"m_rPromptTextResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"id": "[assembly:/localization/hitman_campaign_demo/modtown.sweetmenutext?/prompt_call_super_targetman.sweetline].pc_sweetline",
-						"type": "normal"
-					}
-				},
-				"m_bRequiresHitmanFacing": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bValueuseonce": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": false
-				},
-				"m_fOverrideInteractionRangeValue": {
-					"type": "float32",
-					"value": 2
-				},
-				"m_bOverrideInteractionRange": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2affd6a00a88",
-					"postInit": true
-				}
-			},
-			"events": {
-				"Completed": {
-					"SetTrue": ["cafec4a5cd74ee3a"]
-				}
-			}
-		},
 		"cafec4a5cd74ee3a": {
 			"parent": "abcd4b7b3e7bd675",
 			"name": "Super Targetman Was Called",
@@ -19271,8 +19175,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 10.34,
-							"y": -43.6,
+							"x": 6.4,
+							"y": -44.34,
 							"z": 1.5
 						}
 					}
@@ -19299,8 +19203,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 10.34,
-							"y": -43.6,
+							"x": 6.4,
+							"y": -44.34,
 							"z": 3.0
 						}
 					}
@@ -19327,8 +19231,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 10.34,
-							"y": -43.6,
+							"x": 6.4,
+							"y": -44.34,
 							"z": 4.5
 						}
 					}
@@ -19355,8 +19259,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 10.34,
-							"y": -43.6,
+							"x": 6.4,
+							"y": -44.34,
 							"z": 6.0
 						}
 					}
@@ -19380,11 +19284,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 90
+							"z": 180
 						},
 						"position": {
-							"x": 10.34,
-							"y": -43.6,
+							"x": 6.4,
+							"y": -44.34,
 							"z": 0
 						}
 					}
@@ -19424,11 +19328,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 90
+							"z": 180
 						},
 						"position": {
-							"x": 9.865,
-							"y": -42.2,
+							"x": 7.8,
+							"y": -43.865,
 							"z": 6
 						}
 					}
@@ -19543,42 +19447,6 @@
 				}
 			}
 		},
-		"cafe4beddbcc3ac4": {
-			"parent": "cafe09eabf908694",
-			"name": "Roof Wall South",
-			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 8,
-							"y": -44.16,
-							"z": 6
-						}
-					}
-				},
-				"m_PrimitiveScale": {
-					"type": "SVector3",
-					"value": {
-						"x": 1.507,
-						"y": 0.5,
-						"z": 0.9
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed3731ff6ee59",
-					"postInit": true
-				}
-			}
-		},
 		"cafeb714530b6188": {
 			"parent": "cafe09eabf908694",
 			"name": "Roof Wall West",
@@ -19615,9 +19483,9 @@
 				}
 			}
 		},
-		"cafe40459c152097": {
+		"cafe6b5e629e4892": {
 			"parent": "cafe09eabf908694",
-			"name": "Roof Wall East 1",
+			"name": "Roof Wall East",
 			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -19631,7 +19499,7 @@
 						},
 						"position": {
 							"x": 10.16,
-							"y": -43.36,
+							"y": -42,
 							"z": 6
 						}
 					}
@@ -19639,7 +19507,7 @@
 				"m_PrimitiveScale": {
 					"type": "SVector3",
 					"value": {
-						"x": 0.467,
+						"x": 1.373,
 						"y": 0.5,
 						"z": 0.9
 					}
@@ -19651,9 +19519,9 @@
 				}
 			}
 		},
-		"cafeabef3ba81de1": {
+		"cafe56a8195b51ee": {
 			"parent": "cafe09eabf908694",
-			"name": "Roof Wall East 2",
+			"name": "Roof Wall South 1",
 			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
 			"properties": {
@@ -19663,11 +19531,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 90
+							"z": 0
 						},
 						"position": {
-							"x": 10.16,
-							"y": -40.64,
+							"x": 6.54,
+							"y": -44.16,
 							"z": 6
 						}
 					}
@@ -19675,7 +19543,43 @@
 				"m_PrimitiveScale": {
 					"type": "SVector3",
 					"value": {
-						"x": 0.467,
+						"x": 0.533,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe84694a1d72c9": {
+			"parent": "cafe09eabf908694",
+			"name": "Roof Wall South 2",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 9.46,
+							"y": -44.16,
+							"z": 6
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.533,
 						"y": 0.5,
 						"z": 0.9
 					}
@@ -20391,14 +20295,14 @@
 						},
 						"position": {
 							"x": 10.05,
-							"y": -40.64,
+							"y": -42,
 							"z": 6
 						}
 					}
 				},
 				"m_fCoverLength": {
 					"type": "float32",
-					"value": 1.4
+					"value": 4
 				},
 				"m_fCoverDepth": {
 					"type": "float32",
@@ -20890,15 +20794,15 @@
 				"AudioEmitters": ["fffffffffffffffe"]
 			}
 		},
-		"cafe544f50e681aa": {
-			"parent": "abcd854a05640fc5",
-			"name": "Emetic Poison Item",
+		"cafe884e00248555": {
+			"parent": "abcd7948a2a6c134",
+			"name": "Lethal Poison Key",
 			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
 			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
 			"properties": {
 				"m_RepositoryId": {
 					"type": "ZGuid",
-					"value": "a10cf0cb-266d-498b-ac29-49ab10c4e575"
+					"value": "7d668011-77f9-4cae-97f1-e3eda5e0c8b2"
 				}
 			}
 		},
@@ -20950,11 +20854,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": 90
 						},
 						"position": {
-							"x": 9,
-							"y": -40.85,
+							"x": 9.15,
+							"y": -43,
 							"z": 0
 						}
 					}
@@ -21687,51 +21591,6 @@
 				"m_rMainItemKey": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe073d96415650",
-					"postInit": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe884e00248555": {
-			"parent": "abcd7948a2a6c134",
-			"name": "Lethal Poison Key",
-			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
-			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
-			"properties": {
-				"m_RepositoryId": {
-					"type": "ZGuid",
-					"value": "7d668011-77f9-4cae-97f1-e3eda5e0c8b2"
-				}
-			}
-		},
-		"cafe5ac735a8d0e9": {
-			"parent": "abcd7948a2a6c134",
-			"name": "Lethal Poison",
-			"factory": "[modules:/zitemspawner.class].pc_entitytype",
-			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 14.4,
-							"y": -5.2,
-							"z": 1.02
-						}
-					}
-				},
-				"m_rMainItemKey": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe884e00248555",
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -23164,6 +23023,147 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafefddc0777a8b8",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2affd6a00a88": {
+			"parent": "abcd655cfc023829",
+			"name": "Phone",
+			"factory": "[assembly:/_pro/environment/templates/props/electronics/mobile_phones_a.template?/phone_stationary_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/mobile_phones_a.template?/phone_stationary_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": -1,
+							"y": 2.8,
+							"z": 1
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "abcd2f7d17f552be",
+					"postInit": true
+				}
+			}
+		},
+		"cafe58db83ead7ca": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Phone Interaction",
+			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 0,
+							"y": 0,
+							"z": 0.1
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ffaf8e4f-7aba-4d78-a09b-9727a1a4c490"
+				},
+				"name_metricvalue": {
+					"type": "ZString",
+					"value": "CallSuperTargetman"
+				},
+				"m_rPromptTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman_campaign_demo/modtown.sweetmenutext?/prompt_call_super_targetman.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_bRequiresHitmanFacing": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bValueuseonce": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIsIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_fOverrideInteractionRangeValue": {
+					"type": "float32",
+					"value": 2
+				},
+				"m_bOverrideInteractionRange": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2affd6a00a88",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Completed": {
+					"SetTrue": ["cafec4a5cd74ee3a"]
+				}
+			}
+		},
+		"cafe544f50e681aa": {
+			"parent": "abcd854a05640fc5",
+			"name": "Emetic Poison Item",
+			"factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+			"blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+			"properties": {
+				"m_RepositoryId": {
+					"type": "ZGuid",
+					"value": "a10cf0cb-266d-498b-ac29-49ab10c4e575"
+				}
+			}
+		},
+		"cafe5ac735a8d0e9": {
+			"parent": "abcd7948a2a6c134",
+			"name": "Lethal Poison",
+			"factory": "[modules:/zitemspawner.class].pc_entitytype",
+			"blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 14.4,
+							"y": -5.2,
+							"z": 1.02
+						}
+					}
+				},
+				"m_rMainItemKey": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe884e00248555",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			}
