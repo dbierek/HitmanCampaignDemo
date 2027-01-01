@@ -14475,8 +14475,8 @@
 						},
 						"position": {
 							"x": 27,
-							"y": 21.7,
-							"z": 1.03
+							"y": 21.86,
+							"z": 1.08
 						}
 					}
 				},
@@ -14493,6 +14493,14 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				},
+				"m_aUIHighlightGeom": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6cfb11ee8251", "cafe198c7e45e00c"]
+				},
+				"m_bRequiresHitmanInFront": {
+					"type": "bool",
+					"value": false
 				}
 			}
 		},
@@ -14512,8 +14520,8 @@
 						},
 						"position": {
 							"x": 27,
-							"y": 22,
-							"z": 1.15
+							"y": 22.1,
+							"z": 1.35
 						}
 					}
 				},
@@ -14526,9 +14534,9 @@
 		},
 		"cafe6cfb11ee8251": {
 			"parent": "cafe09eabf908694",
-			"name": "Stash Table",
-			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].pc_entityblueprint",
+			"name": "Stash Cabinet",
+			"factory": "[assembly:/_pro/environment/geometry/props/furniture/office_cabinet_modern_a.wl2?/office_cabinet_modern_a.prim].pc_entitytype",
+			"blueprint": "[assembly:/templates/geometrytemplatestaticcoll.template?/geomentity01.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -14536,11 +14544,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": 180
 						},
 						"position": {
 							"x": 27,
-							"y": 21.6,
+							"y": 21.5,
 							"z": 0
 						}
 					}
@@ -25242,6 +25250,90 @@
 				}
 			}
 		},
+		"cafe461130bedc7b": {
+			"parent": "cafe09eabf908694",
+			"name": "Stash Lower Drawer",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/office_cabinet_modern_a_drawer_closed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/office_cabinet_modern_a_drawer_closed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 27,
+							"y": 21.5,
+							"z": 0.09
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafee56a30d7794e": {
+			"parent": "cafe09eabf908694",
+			"name": "Stash Middle Drawer",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/office_cabinet_modern_a_drawer_closed.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/office_cabinet_modern_a_drawer_closed.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 27,
+							"y": 21.5,
+							"z": 0.56
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe198c7e45e00c": {
+			"parent": "cafe09eabf908694",
+			"name": "Stash Top Drawer",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/office_cabinet_modern_a_drawer_open.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/modern_furniture_a.template?/office_cabinet_modern_a_drawer_open.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 27,
+							"y": 21.86,
+							"z": 1.03
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
 		"cafe0c96179df583": {
 			"parent": "cafe09eabf908694",
 			"name": "Drinks",
@@ -28265,7 +28357,7 @@
 						"position": {
 							"x": 27.5,
 							"y": -25,
-							"z": 19
+							"z": 18.88
 						}
 					}
 				},
