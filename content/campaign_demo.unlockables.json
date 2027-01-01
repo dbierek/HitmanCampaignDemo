@@ -44,9 +44,7 @@
 			"RequiredResources": [
 				"[assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity].entitytemplate"
 			],
-			"Entitlements": [
-				"H1_LEGACY_STANDARD"
-			]
+			"Entitlements": ["H1_LEGACY_STANDARD"]
 		}
 	},
 	"LOCATION_MODTOWN": {
@@ -78,9 +76,7 @@
 			"RequiredResources": [
 				"[assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity].entitytemplate"
 			],
-			"Entitlements": [
-				"H1_LEGACY_EXPANSION"
-			]
+			"Entitlements": ["H1_LEGACY_EXPANSION"]
 		}
 	},
 	"STARTING_LOCATION_OUTSIDE": {
@@ -115,9 +111,7 @@
 		"Properties": {
 			"Location": "LOCATION_PARENT_MODLANDIA",
 			"RepositoryId": "a8a37fb5-9c42-4181-ab1e-034eade2e583",
-			"Equip": [
-				"TOKEN_OUTFIT_GECKO_WORKER_STAFF_PENTHOUSE"
-			],
+			"Equip": ["TOKEN_OUTFIT_GECKO_WORKER_STAFF_PENTHOUSE"],
 			"UnlockOrder": 2
 		}
 	},
@@ -212,9 +206,7 @@
 		"Properties": {
 			"Location": "LOCATION_PARENT_MODLANDIA",
 			"RepositoryId": "42a8637a-2c12-4a2e-bbd4-592f26544dda",
-			"Equip": [
-				"TOKEN_OUTFIT_FOX_WORKER_DJ"
-			],
+			"Equip": ["TOKEN_OUTFIT_FOX_WORKER_DJ"],
 			"UnlockOrder": 7
 		}
 	},
@@ -250,9 +242,7 @@
 		"Properties": {
 			"Location": "LOCATION_PARENT_MODLANDIA",
 			"RepositoryId": "7c2e9b14-5d38-4a6f-8e01-b94d6f20a3c5",
-			"Equip": [
-				"TOKEN_OUTFIT_MODTOWN_SERVER"
-			],
+			"Equip": ["TOKEN_OUTFIT_MODTOWN_SERVER"],
 			"UnlockOrder": 6
 		}
 	},

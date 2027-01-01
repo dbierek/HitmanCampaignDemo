@@ -21,9 +21,7 @@
 						},
 						"m_aCharSets": {
 							"type": "TArray<SEntityTemplateReference>",
-							"value": [
-								"cafead5bd4ee4984"
-							]
+							"value": ["cafead5bd4ee4984"]
 						},
 						"m_sId": {
 							"type": "ZGuid",
@@ -93,9 +91,7 @@
 					"properties": {
 						"m_aHolders": {
 							"type": "TArray<SEntityTemplateReference>",
-							"value": [
-								"cafec1bf524d87bb"
-							],
+							"value": ["cafec1bf524d87bb"],
 							"postInit": true
 						}
 					}
@@ -113,9 +109,7 @@
 					"properties": {
 						"m_aHolders": {
 							"type": "TArray<SEntityTemplateReference>",
-							"value": [
-								"cafec1bf524d87bb"
-							]
+							"value": ["cafec1bf524d87bb"]
 						}
 					}
 				}
@@ -149,9 +143,7 @@
 					"properties": {
 						"m_aHolders": {
 							"type": "TArray<SEntityTemplateReference>",
-							"value": [
-								"cafec1bf524d87bb"
-							]
+							"value": ["cafec1bf524d87bb"]
 						}
 					}
 				}

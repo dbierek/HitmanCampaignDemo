@@ -91,9 +91,7 @@
 		"ItemHandsUse": "IH_ONEHANDED",
 		"ItemType": "eOther_GenericPickup",
 		"Name_LOC": "UI_MODTOWN_KILL_LIST_NAME",
-		"OnlineTraits": [
-			"NONE"
-		],
+		"OnlineTraits": ["NONE"],
 		"Runtime": "9110179256062930",
 		"Title": "Kill List"
 	},
@@ -132,18 +130,14 @@
 		"Name_LOC": "UI_AGENCYPICKUP_MODTOWN_RECEPTION_NAME",
 		"Name": "CASE_VACATIONHOUSE",
 		"Description": "UI_AGENCYPICKUP_MODTOWN_RECEPTION_DESC",
-		"Contents": [
-			""
-		]
+		"Contents": [""]
 	},
 	"f9a519eb-22f4-443d-b0af-1a613247bdac": {
 		"Image": "images/campaign_demo/modtown/stash_tower.jpg",
 		"Name_LOC": "UI_AGENCYPICKUP_MODTOWN_TOWER_NAME",
 		"Name": "CASE_VACATIONHOUSE",
 		"Description": "UI_AGENCYPICKUP_MODTOWN_TOWER_DESC",
-		"Contents": [
-			""
-		]
+		"Contents": [""]
 	},
 	"b39a3c77-a41c-4c6a-901f-3df8a77d522f": {
 		"CommonName": "CHAR_Global_Hero_Super_Sidekick_M",
@@ -187,18 +181,12 @@
 		"ItemType": "eOther_GenericPickup",
 		"MugshotTransformation": "0.4226182, -0.9063078, 0, 0.9063078, 0.4226182, 0, 0, 0, 0.9999999, 0, 0, 0",
 		"Name_LOC": "bull_questitems_bergdrugs_title",
-		"OnlineTraits": [
-			"questitem"
-		],
+		"OnlineTraits": ["questitem"],
 		"Runtime": "56436787964467618",
 		"Title": "Drinks Tray",
-		"AdditionalKeywords": [
-			""
-		],
+		"AdditionalKeywords": [""],
 		"AIPerceptibleOnRelease": false,
-		"AppliedModifiers": [
-			"00000000-0000-0000-0000-000000000000"
-		],
+		"AppliedModifiers": ["00000000-0000-0000-0000-000000000000"],
 		"CanPistolWhip": false,
 		"CheatGroup": "eCGNone",
 		"CheatSpawnGroup_Keys": false,
@@ -221,21 +209,11 @@
 		"KinematicWhileCarried": false,
 		"LocaKey": "",
 		"MainAnimSetType": "EAST_UNDEFINED",
-		"ModifierSlot1": [
-			"00000000-0000-0000-0000-000000000000"
-		],
-		"ModifierSlot2": [
-			"00000000-0000-0000-0000-000000000000"
-		],
-		"ModifierSlot3": [
-			"00000000-0000-0000-0000-000000000000"
-		],
-		"ModifierSlot4": [
-			"00000000-0000-0000-0000-000000000000"
-		],
-		"ModifierSlot5": [
-			"00000000-0000-0000-0000-000000000000"
-		],
+		"ModifierSlot1": ["00000000-0000-0000-0000-000000000000"],
+		"ModifierSlot2": ["00000000-0000-0000-0000-000000000000"],
+		"ModifierSlot3": ["00000000-0000-0000-0000-000000000000"],
+		"ModifierSlot4": ["00000000-0000-0000-0000-000000000000"],
+		"ModifierSlot5": ["00000000-0000-0000-0000-000000000000"],
 		"MugshotIsTransparent": false,
 		"NeverInvestigateDistractions": false,
 		"PlaceableType": "PLACEABLE_NOT",

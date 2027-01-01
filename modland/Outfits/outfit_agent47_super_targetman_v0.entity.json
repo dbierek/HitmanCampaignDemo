@@ -14,8 +14,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -1.290656e-07,
-							"y": 2.171458e-09,
+							"x": -1.290656e-7,
+							"y": 2.171458e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -189,9 +189,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe69435b820725"
-					],
+					"value": ["cafe69435b820725"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -314,9 +312,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe69435b820725"
-					],
+					"value": ["cafe69435b820725"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -483,9 +479,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe3d0fa1660b3e"
-					],
+					"value": ["cafe3d0fa1660b3e"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -519,7 +513,7 @@
 						"position": {
 							"x": -0.029453,
 							"y": 0.025561,
-							"z": 1e-05
+							"z": 1e-5
 						},
 						"rotation": {
 							"x": 0.08508426,
@@ -705,8 +699,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -1.290656e-07,
-							"y": 2.171458e-09,
+							"x": -1.290656e-7,
+							"y": 2.171458e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -749,8 +743,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -1.290656e-07,
-							"y": 2.171458e-09,
+							"x": -1.290656e-7,
+							"y": 2.171458e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -881,7 +875,7 @@
 					"value": {
 						"position": {
 							"x": 0.01,
-							"y": -3e-06,
+							"y": -3e-6,
 							"z": -0.020159
 						},
 						"rotation": {
@@ -927,7 +921,7 @@
 						},
 						"rotation": {
 							"x": -0.0791255,
-							"y": 5.7295787e-05,
+							"y": 5.7295787e-5,
 							"z": -0.115336485
 						}
 					}
@@ -1075,8 +1069,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 2.019655e-08,
-							"y": 5.392677e-09,
+							"x": 2.019655e-8,
+							"y": 5.392677e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -1140,17 +1134,14 @@
 			"properties": {
 				"m_Spheres": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe80f96928e438",
-						"cafea2d15ab878d2"
-					]
+					"value": ["cafe80f96928e438", "cafea2d15ab878d2"]
 				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -9.895921e-08,
-							"y": 8.964545e-09,
+							"x": -9.895921e-8,
+							"y": 8.964545e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -1182,9 +1173,7 @@
 				},
 				"m_ClothColliders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe3c565184570e"
-					],
+					"value": ["cafe3c565184570e"],
 					"postInit": true
 				}
 			}
@@ -1356,7 +1345,7 @@
 						},
 						"rotation": {
 							"x": -0.082735136,
-							"y": 5.7295772e-05,
+							"y": 5.7295772e-5,
 							"z": -0.08393834
 						}
 					}
@@ -1437,7 +1426,7 @@
 					"value": {
 						"position": {
 							"x": 0.009977,
-							"y": -2e-06,
+							"y": -2e-6,
 							"z": 0.019216
 						},
 						"rotation": {
@@ -1628,8 +1617,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 2.019655e-08,
-							"y": 5.392677e-09,
+							"x": 2.019655e-8,
+							"y": 5.392677e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -1668,8 +1657,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -1.290656e-07,
-							"y": 2.171458e-09,
+							"x": -1.290656e-7,
+							"y": 2.171458e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -1837,9 +1826,7 @@
 				},
 				"m_ClothColliders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"cafe70023c4d8f52"
-					],
+					"value": ["cafe70023c4d8f52"],
 					"postInit": true
 				}
 			}
@@ -1970,8 +1957,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -1.290656e-07,
-							"y": 2.171458e-09,
+							"x": -1.290656e-7,
+							"y": 2.171458e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -2247,7 +2234,7 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 1e-06,
+							"x": 1e-6,
 							"y": 0.07302,
 							"z": 0.065373
 						},
@@ -2517,8 +2504,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -1.290656e-07,
-							"y": 2.171458e-09,
+							"x": -1.290656e-7,
+							"y": 2.171458e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -2594,8 +2581,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 2.019655e-08,
-							"y": 5.392677e-09,
+							"x": 2.019655e-8,
+							"y": 5.392677e-9,
 							"z": 0
 						},
 						"rotation": {
@@ -2809,8 +2796,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": -9.895921e-08,
-							"y": 8.964545e-09,
+							"x": -9.895921e-8,
+							"y": 8.964545e-9,
 							"z": 0
 						},
 						"rotation": {

@@ -144,7 +144,10 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["974d44528dd2767d", "984f1f5fb05b4eb9"]
 				},
-				"m_sExportMapName": { "type": "ZString", "value": "SLICE_00" },
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_00"
+				},
 				"m_pSvgMap": {
 					"type": "SEntityTemplateReference",
 					"value": "7ae92a6abd3c16a1"
@@ -437,7 +440,10 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["974d44528dd2767d", "cafe13e38ddbc9f2"]
 				},
-				"m_sExportMapName": { "type": "ZString", "value": "SLICE_01" },
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_01"
+				},
 				"m_pSvgMap": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe06b20e77be9f"
@@ -561,7 +567,10 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["974d44528dd2767d", "cafe8288b0913323"]
 				},
-				"m_sExportMapName": { "type": "ZString", "value": "SLICE_02" },
+				"m_sExportMapName": {
+					"type": "ZString",
+					"value": "SLICE_02"
+				},
 				"m_pSvgMap": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe99f11f17f26c"

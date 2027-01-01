@@ -170,7 +170,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					DisplayAsKillObjective: true,
 					ForceShowOnLoadingScreen: true,
 					IsHidden: false,
-					BriefingName: "$($repository 3ad08b0b-5338-4455-9d02-5a5ac08a2276).Name",
+					BriefingName:
+						"$($repository 3ad08b0b-5338-4455-9d02-5a5ac08a2276).Name",
 					Image: "images/campaign_demo/modtown/super_targetman.jpg",
 					HUDTemplate: {
 						display: "Eliminate Super Targetman"
@@ -179,7 +180,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					SuccessEvent: {
 						EventName: "Kill",
 						EventValues: {
-							RepositoryId: "3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+							RepositoryId:
+								"3ad08b0b-5338-4455-9d02-5a5ac08a2276"
 						}
 					}
 				},
@@ -190,7 +192,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					ForceShowOnLoadingScreen: true,
 					Image: "images/unlockables/item_perspective_c50f7a57-9e72-4029-b6f5-5ca125ee44ed_0.jpg",
 					BriefingName: "Get the Kill List",
-					BriefingText: "Super Targetman carries a USB stick with a kill list on it. Take it from him.",
+					BriefingText:
+						"Super Targetman carries a USB stick with a kill list on it. Take it from him.",
 					HUDTemplate: {
 						display: "Get the kill list from Super Targetman",
 						iconType: 17
@@ -199,16 +202,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					Definition: {
 						Scope: "session",
 						Context: {
-							Targets: ["44f8a6bd-453d-450c-8c93-33e079abfbf6"]
+							Targets: [
+								"44f8a6bd-453d-450c-8c93-33e079abfbf6"
+							]
 						},
 						States: {
 							Start: {
 								ItemPickedUp: {
 									Condition: {
-										"$inarray": {
+										$inarray: {
 											in: "$.Targets",
 											"?": {
-												"$eq": [
+												$eq: [
 													"$.#",
 													"$Value.RepositoryId"
 												]
@@ -240,16 +245,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					Definition: {
 						Scope: "session",
 						Context: {
-							Targets: ["fcf37465-1e5b-461f-8929-7b9467512bee"]
+							Targets: [
+								"fcf37465-1e5b-461f-8929-7b9467512bee"
+							]
 						},
 						States: {
 							Start: {
 								Kill: {
 									Condition: {
-										"$inarray": {
+										$inarray: {
 											in: "$.Targets",
 											"?": {
-												"$eq": [
+												$eq: [
 													"$.#",
 													"$Value.RepositoryId"
 												]
@@ -270,7 +277,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					ExcludeFromScoring: true,
 					Image: "images/campaign_demo/modtown/rubber_duck.jpg",
 					BriefingName: "(Optional) Destroy the Rubber Duck",
-					BriefingText: "Super Targetman loves the rubber duck on the desk. Destroy it.",
+					BriefingText:
+						"Super Targetman loves the rubber duck on the desk. Destroy it.",
 					HUDTemplate: {
 						optional: true,
 						display: "Destroy the rubber duck",
@@ -348,7 +356,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 	]
 	controller.configManager.configs["AgencyPickups"][
 		"assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity"
-	] = ["788279a8-bd71-4c9c-b257-ffd7ecbf2b19", "f9a519eb-22f4-443d-b0af-1a613247bdac"]
+	] = [
+		"788279a8-bd71-4c9c-b257-ffd7ecbf2b19",
+		"f9a519eb-22f4-443d-b0af-1a613247bdac"
+	]
 
 	const modtownChallenges = [
 		{
@@ -357,7 +368,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				Image: "images/challenges/categories/assassination/tile.jpg",
 				Icon: "challenge_category_assassination",
 				CategoryId: "assassination",
-				Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_SIGNATUREKILL",
+				Description:
+					"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_SIGNATUREKILL",
 				OrderIndex: 0,
 				Challenges: []
 			},
@@ -365,7 +377,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				{
 					Id: "ba334901-1089-402c-8dfe-98faad31962e",
 					Name: "UI_CHALLENGES_MODTOWN_SIDEKICK_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/sidekick.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/sidekick.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_SIDEKICK_DESC",
 					Rewards: {
 						MasteryXP: 2000
@@ -374,7 +387,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -390,26 +404,28 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$eq": ["$Value.RepositoryId", "fcf37465-1e5b-461f-8929-7b9467512bee"]
+										$eq: [
+											"$Value.RepositoryId",
+											"fcf37465-1e5b-461f-8929-7b9467512bee"
+										]
 									},
 									Transition: "Success"
 								}
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"easy",
-						"assassination"
-					],
+					Tags: ["story", "easy", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "e9b4ad69-32ad-487a-9ee5-0639b9b2a181",
 					Name: "UI_CHALLENGES_MODTOWN_DUCK_ROOM_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/duck_room.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/duck_room.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_DUCK_ROOM_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -418,7 +434,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -442,26 +459,28 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								},
 								Kill: {
 									Condition: {
-										"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+										$eq: [
+											"$Value.RepositoryId",
+											"3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+										]
 									},
 									Transition: "Success"
 								}
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "3c63888d-7d1c-49ae-a577-7d749e1f22ff",
 					Name: "UI_CHALLENGES_MODTOWN_DUCK_BOMB_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/duck_bomb.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/duck_bomb.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_DUCK_BOMB_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -470,7 +489,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -486,12 +506,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+												$eq: [
+													"$Value.RepositoryId",
+													"3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+												]
 											},
 											{
-												"$eq": ["$Value.KillItemRepositoryId", "356b016c-fdb3-47d3-913c-3973e6a5a8cf"]
+												$eq: [
+													"$Value.KillItemRepositoryId",
+													"356b016c-fdb3-47d3-913c-3973e6a5a8cf"
+												]
 											}
 										]
 									},
@@ -500,19 +526,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "22f0f339-fc09-4f8b-b3e6-b7040f88a4e0",
 					Name: "UI_CHALLENGES_MODTOWN_CHANDELIER_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/chandelier.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/chandelier.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_CHANDELIER_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -521,7 +546,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -537,12 +563,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+												$eq: [
+													"$Value.RepositoryId",
+													"3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+												]
 											},
 											{
-												"$eq": ["$Value.SetPieceId", "0f10f4d2-e959-4505-9d2d-5d04ff39c6bf"]
+												$eq: [
+													"$Value.SetPieceId",
+													"0f10f4d2-e959-4505-9d2d-5d04ff39c6bf"
+												]
 											}
 										]
 									},
@@ -551,20 +583,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "ff0f6242-a504-4d05-9de4-9702073da503",
 					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_headshot.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_headshot.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_VERSATILE_HEADSHOT_DESC",
 					Rewards: {
 						MasteryXP: 2000
 					},
@@ -572,7 +604,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -588,12 +621,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.IsTarget", true]
+												$eq: [
+													"$Value.IsTarget",
+													true
+												]
 											},
 											{
-												"$eq": ["$Value.IsHeadshot", true]
+												$eq: [
+													"$Value.IsHeadshot",
+													true
+												]
 											}
 										]
 									},
@@ -602,20 +641,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "b44d3952-9984-4a7b-a57e-a4049c6a9d27",
 					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_POISON_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_poison.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_POISON_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_poison.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_VERSATILE_POISON_DESC",
 					Rewards: {
 						MasteryXP: 2000
 					},
@@ -623,7 +662,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -639,12 +679,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.IsTarget", true]
+												$eq: [
+													"$Value.IsTarget",
+													true
+												]
 											},
 											{
-												"$eq": ["$Value.KillClass", "poison"]
+												$eq: [
+													"$Value.KillClass",
+													"poison"
+												]
 											}
 										]
 									},
@@ -653,20 +699,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "cadcfdde-d88c-4b39-a815-c3cd302666f4",
 					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_accident.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_accident.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_VERSATILE_ACCIDENT_DESC",
 					Rewards: {
 						MasteryXP: 2000
 					},
@@ -674,7 +720,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -690,12 +737,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.IsTarget", true]
+												$eq: [
+													"$Value.IsTarget",
+													true
+												]
 											},
 											{
-												"$eq": ["$Value.Accident", true]
+												$eq: [
+													"$Value.Accident",
+													true
+												]
 											}
 										]
 									},
@@ -704,20 +757,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "2b217252-535b-4804-855b-044205ca9a5e",
 					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_drown.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_drown.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_VERSATILE_DROWN_DESC",
 					Rewards: {
 						MasteryXP: 2000
 					},
@@ -725,7 +778,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -741,12 +795,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.IsTarget", true]
+												$eq: [
+													"$Value.IsTarget",
+													true
+												]
 											},
 											{
-												"$eq": ["$Value.KillMethodStrict", "accident_drown"]
+												$eq: [
+													"$Value.KillMethodStrict",
+													"accident_drown"
+												]
 											}
 										]
 									},
@@ -755,20 +815,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "bd9f942a-b489-4126-8f9e-67fd509f2469",
 					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_fiberwire.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_VERSATILE_FIBER_DESC",
 					Rewards: {
 						MasteryXP: 2000
 					},
@@ -776,7 +836,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -792,12 +853,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.IsTarget", true]
+												$eq: [
+													"$Value.IsTarget",
+													true
+												]
 											},
 											{
-												"$eq": ["$Value.KillItemCategory", "fiberwire"]
+												$eq: [
+													"$Value.KillItemCategory",
+													"fiberwire"
+												]
 											}
 										]
 									},
@@ -806,19 +873,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"medium",
-						"assassination"
-					],
+					Tags: ["story", "medium", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "e3a71910-1a77-467e-95f3-dbff91a0d035",
 					Name: "UI_CHALLENGES_MODTOWN_VERSATILE_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_versatile.jpg",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_versatile.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_VERSATILE_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -827,7 +893,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
 					Icon: "challenge_category_assassination",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -860,15 +927,21 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								ChallengeCompleted: [
 									{
-										"$pushunique": ["CompletedChallenges", "$Value.ChallengeId"]
+										$pushunique: [
+											"CompletedChallenges",
+											"$Value.ChallengeId"
+										]
 									},
 									{
 										Condition: {
-											"$all": {
+											$all: {
 												"?": {
-													"$any": {
+													$any: {
 														"?": {
-															"$eq": ["$.#", "$.##"]
+															$eq: [
+																"$.#",
+																"$.##"
+															]
 														},
 														in: "$.CompletedChallenges"
 													}
@@ -882,13 +955,11 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"assassination"
-					],
+					Tags: ["story", "hard", "assassination"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				}
 			]
@@ -899,7 +970,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				Image: "images/challenges/categories/discovery/tile.jpg",
 				Icon: "challenge_category_discovery",
 				CategoryId: "discovery",
-				Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
+				Description:
+					"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
 				OrderIndex: 1,
 				Challenges: []
 			},
@@ -907,7 +979,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				{
 					Id: "3e349975-6687-478f-a707-3b83f5c09ad7",
 					Name: "UI_CHALLENGES_MODTOWN_CHAMELEON_NAME",
-					ImageName: "images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
+					ImageName:
+						"images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_CHAMELEON_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -916,7 +989,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
 					Icon: "challenge_category_discovery",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -951,24 +1025,30 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								Disguise: [
 									{
 										Condition: {
-											"$any": {
+											$any: {
 												"?": {
-													"$eq": ["$.#", "$Value"]
+													$eq: ["$.#", "$Value"]
 												},
 												in: "$.EligibleDisguises"
 											}
 										},
 										Actions: {
-											"$pushunique": ["DisguiseEquipped", "$Value"]
+											$pushunique: [
+												"DisguiseEquipped",
+												"$Value"
+											]
 										}
 									},
 									{
 										Condition: {
-											"$all": {
+											$all: {
 												"?": {
-													"$any": {
+													$any: {
 														"?": {
-															"$eq": ["$.#", "$.##"]
+															$eq: [
+																"$.#",
+																"$.##"
+															]
 														},
 														in: "$.DisguiseEquipped"
 													}
@@ -982,13 +1062,11 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"discovery"
-					],
+					Tags: ["story", "hard", "discovery"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				}
 			]
@@ -999,7 +1077,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				Image: "images/challenges/categories/feats/tile.jpg",
 				Icon: "challenge_category_feats",
 				CategoryId: "feats",
-				Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_COMMUNITY",
+				Description:
+					"UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_COMMUNITY",
 				OrderIndex: 2,
 				Challenges: []
 			},
@@ -1007,7 +1086,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				{
 					Id: "73689b4d-29fb-499b-a1f9-16cf1253ae45",
 					Name: "UI_CHALLENGES_MODTOWN_DUCK_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/duck.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/duck.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_DUCK_DESC",
 					Rewards: {
 						MasteryXP: 2000
@@ -1016,7 +1096,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 					Icon: "challenge_category_feats",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1038,13 +1119,16 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					},
 					Tags: ["story", "easy"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "da77b1c8-2847-41d1-8d5e-774e0f795c9b",
 					Name: "UI_CHALLENGES_MODTOWN_PHONE_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/phone.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/phone.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_PHONE_DESC",
 					Rewards: {
 						MasteryXP: 2000
@@ -1053,7 +1137,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 					Icon: "challenge_category_feats",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1075,13 +1160,16 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					},
 					Tags: ["story", "easy"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "3e8a51d7-c924-4b60-9f17-a2d05c6be843",
 					Name: "UI_CHALLENGES_MODTOWN_MOTORCYCLE_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/motorcycle.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/motorcycle.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_MOTORCYCLE_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -1090,7 +1178,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 					Icon: "challenge_category_feats",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1106,7 +1195,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								exit_gate: {
 									Condition: {
-										"$eq": ["$Value.RepositoryId", "651168a0-7f7e-4135-8ebe-97b6ebe3f894"]
+										$eq: [
+											"$Value.RepositoryId",
+											"651168a0-7f7e-4135-8ebe-97b6ebe3f894"
+										]
 									},
 									Transition: "Success"
 								}
@@ -1115,13 +1207,16 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					},
 					Tags: ["story", "medium"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "8ce20c4e-cc04-4182-b88a-1183d4894d72",
 					Name: "UI_CHALLENGES_MODTOWN_HAMMER_TIME_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/hammer_box.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/hammer_box.jpg",
 					Description: "UI_UNLOCKABLE_REDACTED_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -1130,7 +1225,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 					Icon: "challenge_category_feats",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1146,12 +1242,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								Pacify: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.RepositoryId", "fcf37465-1e5b-461f-8929-7b9467512bee"]
+												$eq: [
+													"$Value.RepositoryId",
+													"fcf37465-1e5b-461f-8929-7b9467512bee"
+												]
 											},
 											{
-												"$eq": ["$Value.KillItemRepositoryId", "3c24c96a-557c-472a-9d71-1a235d7383a7"]
+												$eq: [
+													"$Value.KillItemRepositoryId",
+													"3c24c96a-557c-472a-9d71-1a235d7383a7"
+												]
 											}
 										]
 									},
@@ -1161,7 +1263,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							KnockedOut: {
 								BodyHidden: {
 									Condition: {
-										"$eq": ["$Value.RepositoryId", "fcf37465-1e5b-461f-8929-7b9467512bee"]
+										$eq: [
+											"$Value.RepositoryId",
+											"fcf37465-1e5b-461f-8929-7b9467512bee"
+										]
 									},
 									Transition: "Success"
 								}
@@ -1170,13 +1275,16 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					},
 					Tags: ["story", "medium"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "b7d1f0a3-5c6e-4f29-9a84-2e1d7c3b6f58",
 					Name: "UI_CHALLENGES_MODTOWN_POND_NAME",
-					ImageName: "images/campaign_demo/modtown/challenges/pond.jpg",
+					ImageName:
+						"images/campaign_demo/modtown/challenges/pond.jpg",
 					Description: "UI_UNLOCKABLE_REDACTED_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -1185,7 +1293,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
 					Icon: "challenge_category_feats",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1209,12 +1318,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								},
 								Kill: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+												$eq: [
+													"$Value.RepositoryId",
+													"3ad08b0b-5338-4455-9d02-5a5ac08a2276"
+												]
 											},
 											{
-												"$eq": ["$Value.KillMethodStrict", "accident_drown"]
+												$eq: [
+													"$Value.KillMethodStrict",
+													"accident_drown"
+												]
 											}
 										]
 									},
@@ -1225,7 +1340,9 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					},
 					Tags: ["story", "medium"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				}
 			]
@@ -1244,8 +1361,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				{
 					Id: "6d87e25e-2161-4f3f-a046-06c4b27945bb",
 					Name: "UI_CHALLENGES_MODTOWN_SNIPER_ASSASSIN_NAME",
-					ImageName: "images/challenges/profile_challenges/classics_normal_47_sniper_assassin.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_SNIPER_ASSASSIN_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/classics_normal_47_sniper_assassin.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_SNIPER_ASSASSIN_DESC",
 					Rewards: {
 						MasteryXP: 4000
 					},
@@ -1253,7 +1372,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 					Icon: "profile",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1273,18 +1393,24 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								ContractEnd: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": [true, "$.RecordingDestroyed"]
+												$eq: [
+													true,
+													"$.RecordingDestroyed"
+												]
 											},
 											{
-												"$all": {
+												$all: {
 													in: "$.Witnesses",
 													"?": {
-														"$any": {
+														$any: {
 															in: "$.Targets",
 															"?": {
-																"$eq": ["$.#", "$.##"]
+																$eq: [
+																	"$.#",
+																	"$.##"
+																]
 															}
 														}
 													}
@@ -1296,20 +1422,26 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								},
 								Witnesses: {
 									Condition: {
-										"$any": {
+										$any: {
 											in: "$Value",
 											"?": {
-												"$pushunique": ["Witnesses", "$.#"]
+												$pushunique: [
+													"Witnesses",
+													"$.#"
+												]
 											}
 										}
 									}
 								},
 								Spotted: {
 									Condition: {
-										"$any": {
+										$any: {
 											in: "$Value",
 											"?": {
-												"$pushunique": ["Witnesses", "$.#"]
+												$pushunique: [
+													"Witnesses",
+													"$.#"
+												]
 											}
 										}
 									}
@@ -1317,27 +1449,40 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								Kill: [
 									{
 										Condition: {
-											"$or": [
+											$or: [
 												{
-													"$and": [
+													$and: [
 														{
-															"$not": {
-																"$contains": ["$Value.KillItemCategory", "sniperrifle"]
+															$not: {
+																$contains:
+																	[
+																		"$Value.KillItemCategory",
+																		"sniperrifle"
+																	]
 															}
 														},
 														{
-															"$eq": ["$Value.IsTarget", true]
+															$eq: [
+																"$Value.IsTarget",
+																true
+															]
 														}
 													]
 												},
 												{
-													"$and": [
+													$and: [
 														{
-															"$eq": ["$Value.IsTarget", false]
+															$eq: [
+																"$Value.IsTarget",
+																false
+															]
 														},
 														{
-															"$not": {
-																"$eq": ["$Value.KillContext", 1]
+															$not: {
+																$eq: [
+																	"$Value.KillContext",
+																	1
+																]
 															}
 														}
 													]
@@ -1348,25 +1493,37 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 									},
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsTarget", false]
+													$eq: [
+														"$Value.IsTarget",
+														false
+													]
 												},
 												{
-													"$eq": ["$Value.KillContext", 1]
+													$eq: [
+														"$Value.KillContext",
+														1
+													]
 												}
 											]
 										},
 										Actions: {
-											"$pushunique": ["Targets", "$Value.RepositoryId"]
+											$pushunique: [
+												"Targets",
+												"$Value.RepositoryId"
+											]
 										}
 									},
 									{
 										Condition: {
-											"$eq": ["$Value.IsTarget", true]
+											$eq: ["$Value.IsTarget", true]
 										},
 										Actions: {
-											"$pushunique": ["Targets", "$Value.RepositoryId"]
+											$pushunique: [
+												"Targets",
+												"$Value.RepositoryId"
+											]
 										}
 									}
 								],
@@ -1376,23 +1533,38 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								SecuritySystemRecorder: [
 									{
 										Actions: {
-											"$set": ["RecordingDestroyed", false]
+											$set: [
+												"RecordingDestroyed",
+												false
+											]
 										},
 										Condition: {
-											"$eq": ["$Value.event", "spotted"]
+											$eq: [
+												"$Value.event",
+												"spotted"
+											]
 										}
 									},
 									{
 										Actions: {
-											"$set": ["RecordingDestroyed", true]
+											$set: [
+												"RecordingDestroyed",
+												true
+											]
 										},
 										Condition: {
-											"$or": [
+											$or: [
 												{
-													"$eq": ["$Value.event", "erased"]
+													$eq: [
+														"$Value.event",
+														"erased"
+													]
 												},
 												{
-													"$eq": ["$Value.event", "destroyed"]
+													$eq: [
+														"$Value.event",
+														"destroyed"
+													]
 												}
 											]
 										}
@@ -1401,21 +1573,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"sniper",
-						"classic"
-					],
+					Tags: ["story", "hard", "sniper", "classic"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "64292d66-6174-49c8-a634-03b9f69b367a",
 					Name: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_NAME",
-					ImageName: "images/challenges/profile_challenges/classics_normal_47_silent_assassin.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/classics_normal_47_silent_assassin.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_DESC",
 					Rewards: {
 						MasteryXP: 4000
 					},
@@ -1423,7 +1594,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 					Icon: "profile",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1444,18 +1616,24 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								ContractEnd: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": [true, "$.RecordingDestroyed"]
+												$eq: [
+													true,
+													"$.RecordingDestroyed"
+												]
 											},
 											{
-												"$all": {
+												$all: {
 													in: "$.Witnesses",
 													"?": {
-														"$any": {
+														$any: {
 															in: "$.KilledTargets",
 															"?": {
-																"$eq": ["$.#", "$.##"]
+																$eq: [
+																	"$.#",
+																	"$.##"
+																]
 															}
 														}
 													}
@@ -1466,24 +1644,33 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 									Transition: "Success"
 								},
 								AccidentBodyFound: {
-									"$set": ["LastAccidentTime", "$Timestamp"]
+									$set: [
+										"LastAccidentTime",
+										"$Timestamp"
+									]
 								},
 								Witnesses: {
 									Condition: {
-										"$any": {
+										$any: {
 											in: "$Value",
 											"?": {
-												"$pushunique": ["Witnesses", "$.#"]
+												$pushunique: [
+													"Witnesses",
+													"$.#"
+												]
 											}
 										}
 									}
 								},
 								Spotted: {
 									Condition: {
-										"$any": {
+										$any: {
 											in: "$Value",
 											"?": {
-												"$pushunique": ["Witnesses", "$.#"]
+												$pushunique: [
+													"Witnesses",
+													"$.#"
+												]
 											}
 										}
 									}
@@ -1491,13 +1678,19 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								Kill: [
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsTarget", false]
+													$eq: [
+														"$Value.IsTarget",
+														false
+													]
 												},
 												{
-													"$not": {
-														"$eq": ["$Value.KillContext", 1]
+													$not: {
+														$eq: [
+															"$Value.KillContext",
+															1
+														]
 													}
 												}
 											]
@@ -1506,25 +1699,37 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 									},
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsTarget", false]
+													$eq: [
+														"$Value.IsTarget",
+														false
+													]
 												},
 												{
-													"$eq": ["$Value.KillContext", 1]
+													$eq: [
+														"$Value.KillContext",
+														1
+													]
 												}
 											]
 										},
 										Actions: {
-											"$pushunique": ["KilledTargets", "$Value.RepositoryId"]
+											$pushunique: [
+												"KilledTargets",
+												"$Value.RepositoryId"
+											]
 										}
 									},
 									{
 										Condition: {
-											"$eq": ["$Value.IsTarget", true]
+											$eq: ["$Value.IsTarget", true]
 										},
 										Actions: {
-											"$pushunique": ["KilledTargets", "$Value.RepositoryId"]
+											$pushunique: [
+												"KilledTargets",
+												"$Value.RepositoryId"
+											]
 										}
 									}
 								],
@@ -1534,21 +1739,33 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								MurderedBodySeen: [
 									{
 										Condition: {
-											"$eq": ["$Value.IsWitnessTarget", true]
+											$eq: [
+												"$Value.IsWitnessTarget",
+												true
+											]
 										},
 										Actions: {
-											"$pushunique": ["Witnesses", "$Value.Witness"]
+											$pushunique: [
+												"Witnesses",
+												"$Value.Witness"
+											]
 										}
 									},
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsWitnessTarget", false]
+													$eq: [
+														"$Value.IsWitnessTarget",
+														false
+													]
 												},
 												{
-													"$not": {
-														"$eq": ["$.LastAccidentTime", "$Timestamp"]
+													$not: {
+														$eq: [
+															"$.LastAccidentTime",
+															"$Timestamp"
+														]
 													}
 												}
 											]
@@ -1559,23 +1776,38 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								SecuritySystemRecorder: [
 									{
 										Actions: {
-											"$set": ["RecordingDestroyed", false]
+											$set: [
+												"RecordingDestroyed",
+												false
+											]
 										},
 										Condition: {
-											"$eq": ["$Value.event", "spotted"]
+											$eq: [
+												"$Value.event",
+												"spotted"
+											]
 										}
 									},
 									{
 										Actions: {
-											"$set": ["RecordingDestroyed", true]
+											$set: [
+												"RecordingDestroyed",
+												true
+											]
 										},
 										Condition: {
-											"$or": [
+											$or: [
 												{
-													"$eq": ["$Value.event", "erased"]
+													$eq: [
+														"$Value.event",
+														"erased"
+													]
 												},
 												{
-													"$eq": ["$Value.event", "destroyed"]
+													$eq: [
+														"$Value.event",
+														"destroyed"
+													]
 												}
 											]
 										}
@@ -1584,20 +1816,20 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"classic"
-					],
+					Tags: ["story", "hard", "classic"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "7b27e8b6-c4d3-48a9-b288-0005244240f4",
 					Name: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_SUIT_NAME",
-					ImageName: "images/challenges/profile_challenges/classics_normal_47_sa_suit.jpg",
-					Description: "UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_SUIT_DESC",
+					ImageName:
+						"images/challenges/profile_challenges/classics_normal_47_sa_suit.jpg",
+					Description:
+						"UI_CHALLENGES_MODTOWN_SILENT_ASSASSIN_SUIT_DESC",
 					Rewards: {
 						MasteryXP: 4000
 					},
@@ -1605,7 +1837,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 					Icon: "profile",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1626,18 +1859,24 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								ContractEnd: {
 									Condition: {
-										"$and": [
+										$and: [
 											{
-												"$eq": [true, "$.RecordingDestroyed"]
+												$eq: [
+													true,
+													"$.RecordingDestroyed"
+												]
 											},
 											{
-												"$all": {
+												$all: {
 													in: "$.Witnesses",
 													"?": {
-														"$any": {
+														$any: {
 															in: "$.Targets",
 															"?": {
-																"$eq": ["$.#", "$.##"]
+																$eq: [
+																	"$.#",
+																	"$.##"
+																]
 															}
 														}
 													}
@@ -1648,24 +1887,33 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 									Transition: "Success"
 								},
 								AccidentBodyFound: {
-									"$set": ["LastAccidentTime", "$Timestamp"]
+									$set: [
+										"LastAccidentTime",
+										"$Timestamp"
+									]
 								},
 								Witnesses: {
 									Condition: {
-										"$any": {
+										$any: {
 											in: "$Value",
 											"?": {
-												"$pushunique": ["Witnesses", "$.#"]
+												$pushunique: [
+													"Witnesses",
+													"$.#"
+												]
 											}
 										}
 									}
 								},
 								Spotted: {
 									Condition: {
-										"$any": {
+										$any: {
 											in: "$Value",
 											"?": {
-												"$pushunique": ["Witnesses", "$.#"]
+												$pushunique: [
+													"Witnesses",
+													"$.#"
+												]
 											}
 										}
 									}
@@ -1673,7 +1921,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								ContractStart: [
 									{
 										Condition: {
-											"$eq": ["$Value.IsHitmanSuit", false]
+											$eq: [
+												"$Value.IsHitmanSuit",
+												false
+											]
 										},
 										Transition: "Failure"
 									}
@@ -1681,13 +1932,19 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								Kill: [
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsTarget", false]
+													$eq: [
+														"$Value.IsTarget",
+														false
+													]
 												},
 												{
-													"$not": {
-														"$eq": ["$Value.KillContext", 1]
+													$not: {
+														$eq: [
+															"$Value.KillContext",
+															1
+														]
 													}
 												}
 											]
@@ -1696,25 +1953,37 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 									},
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsTarget", false]
+													$eq: [
+														"$Value.IsTarget",
+														false
+													]
 												},
 												{
-													"$eq": ["$Value.KillContext", 1]
+													$eq: [
+														"$Value.KillContext",
+														1
+													]
 												}
 											]
 										},
 										Actions: {
-											"$pushunique": ["Targets", "$Value.RepositoryId"]
+											$pushunique: [
+												"Targets",
+												"$Value.RepositoryId"
+											]
 										}
 									},
 									{
 										Condition: {
-											"$eq": ["$Value.IsTarget", true]
+											$eq: ["$Value.IsTarget", true]
 										},
 										Actions: {
-											"$pushunique": ["Targets", "$Value.RepositoryId"]
+											$pushunique: [
+												"Targets",
+												"$Value.RepositoryId"
+											]
 										}
 									}
 								],
@@ -1724,21 +1993,33 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								MurderedBodySeen: [
 									{
 										Condition: {
-											"$eq": ["$Value.IsWitnessTarget", true]
+											$eq: [
+												"$Value.IsWitnessTarget",
+												true
+											]
 										},
 										Actions: {
-											"$pushunique": ["Witnesses", "$Value.Witness"]
+											$pushunique: [
+												"Witnesses",
+												"$Value.Witness"
+											]
 										}
 									},
 									{
 										Condition: {
-											"$and": [
+											$and: [
 												{
-													"$eq": ["$Value.IsWitnessTarget", false]
+													$eq: [
+														"$Value.IsWitnessTarget",
+														false
+													]
 												},
 												{
-													"$not": {
-														"$eq": ["$.LastAccidentTime", "$Timestamp"]
+													$not: {
+														$eq: [
+															"$.LastAccidentTime",
+															"$Timestamp"
+														]
 													}
 												}
 											]
@@ -1749,23 +2030,38 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								SecuritySystemRecorder: [
 									{
 										Actions: {
-											"$set": ["RecordingDestroyed", false]
+											$set: [
+												"RecordingDestroyed",
+												false
+											]
 										},
 										Condition: {
-											"$eq": ["$Value.event", "spotted"]
+											$eq: [
+												"$Value.event",
+												"spotted"
+											]
 										}
 									},
 									{
 										Actions: {
-											"$set": ["RecordingDestroyed", true]
+											$set: [
+												"RecordingDestroyed",
+												true
+											]
 										},
 										Condition: {
-											"$or": [
+											$or: [
 												{
-													"$eq": ["$Value.event", "erased"]
+													$eq: [
+														"$Value.event",
+														"erased"
+													]
 												},
 												{
-													"$eq": ["$Value.event", "destroyed"]
+													$eq: [
+														"$Value.event",
+														"destroyed"
+													]
 												}
 											]
 										}
@@ -1777,20 +2073,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"suitonly",
-						"classic"
-					],
+					Tags: ["story", "hard", "suitonly", "classic"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "2bc7565d-a171-463a-8461-a4bd7f2803fa",
 					Name: "UI_CHALLENGES_MODTOWN_SUIT_ONLY_NAME",
-					ImageName: "images/challenges/profile_challenges/classics_normal_47_suit_only.jpg",
+					ImageName:
+						"images/challenges/profile_challenges/classics_normal_47_suit_only.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_SUIT_ONLY_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -1799,7 +2093,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 					Icon: "profile",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1816,7 +2111,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								ContractStart: [
 									{
 										Condition: {
-											"$eq": ["$Value.IsHitmanSuit", false]
+											$eq: [
+												"$Value.IsHitmanSuit",
+												false
+											]
 										},
 										Transition: "Failure"
 									}
@@ -1830,19 +2128,18 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"classic"
-					],
+					Tags: ["story", "hard", "classic"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				},
 				{
 					Id: "8d29f6cf-9779-4092-b9aa-d52793dd90f7",
 					Name: "UI_CHALLENGES_MODTOWN_BIG4_NAME",
-					ImageName: "Images/Challenges/profile_challenges/classics_location_normal.jpg",
+					ImageName:
+						"Images/Challenges/profile_challenges/classics_location_normal.jpg",
 					Description: "UI_CHALLENGES_MODTOWN_BIG4_DESC",
 					Rewards: {
 						MasteryXP: 4000
@@ -1851,7 +2148,8 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					IsPlayable: true,
 					IsLocked: false,
 					HideProgression: false,
-					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
+					CategoryName:
+						"UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_CLASSIC",
 					Icon: "profile",
 					LocationId: "LOCATION_PARENT_MODLANDIA",
 					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
@@ -1883,15 +2181,21 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							Start: {
 								ChallengeCompleted: [
 									{
-										"$pushunique": ["CompletedChallenges", "$Value.ChallengeId"]
+										$pushunique: [
+											"CompletedChallenges",
+											"$Value.ChallengeId"
+										]
 									},
 									{
 										Condition: {
-											"$all": {
+											$all: {
 												"?": {
-													"$any": {
+													$any: {
 														"?": {
-															"$eq": ["$.#", "$.##"]
+															$eq: [
+																"$.#",
+																"$.##"
+															]
 														},
 														in: "$.CompletedChallenges"
 													}
@@ -1905,13 +2209,11 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 							}
 						}
 					},
-					Tags: [
-						"story",
-						"hard",
-						"classic"
-					],
+					Tags: ["story", "hard", "classic"],
 					InclusionData: {
-						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+						ContractIds: [
+							"6b7459e0-7dd8-4ef4-9747-61458f9d7da9"
+						]
 					}
 				}
 			]

@@ -23,14 +23,10 @@
 			},
 			"events": {
 				"OnFalse": {
-					"SetTrue": [
-						"530833b804752dae"
-					]
+					"SetTrue": ["530833b804752dae"]
 				},
 				"OnTrue": {
-					"SetFalse": [
-						"530833b804752dae"
-					]
+					"SetFalse": ["530833b804752dae"]
 				}
 			}
 		},
@@ -42,9 +38,7 @@
 			"properties": {
 				"m_Areas": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"7aa29e510d518663"
-					],
+					"value": ["7aa29e510d518663"],
 					"postInit": true
 				}
 			}
@@ -116,67 +110,67 @@
 						{
 							"x": 3.0444700717926025,
 							"y": 2.634000062942505,
-							"z": -1.6450900147901848e-05
+							"z": -1.6450900147901848e-5
 						},
 						{
 							"x": 1.9121299982070923,
 							"y": 3.283329963684082,
-							"z": -2.980230055982247e-05
+							"z": -2.980230055982247e-5
 						},
 						{
 							"x": 0.31953299045562744,
 							"y": 3.514090061187744,
-							"z": -3.790860137087293e-05
+							"z": -3.790860137087293e-5
 						},
 						{
 							"x": -1.718309998512268,
 							"y": 2.7149500846862793,
-							"z": -3.218650090275332e-05
+							"z": -3.218650090275332e-5
 						},
 						{
 							"x": -2.8480100631713867,
 							"y": 1.314170002937317,
-							"z": -2.1696099793189205e-05
+							"z": -2.1696099793189205e-5
 						},
 						{
 							"x": -3.1390700340270996,
 							"y": -0.6386929750442505,
-							"z": -3.790860137087293e-05
+							"z": -3.790860137087293e-5
 						},
 						{
 							"x": -2.5045199394226074,
 							"y": -2.36122989654541,
-							"z": -4.6491601096931845e-05
+							"z": -4.6491601096931845e-5
 						},
 						{
 							"x": -1.1083400249481201,
 							"y": -3.5703399181365967,
-							"z": -2.884860077756457e-05
+							"z": -2.884860077756457e-5
 						},
 						{
 							"x": 0.7670999765396118,
 							"y": -3.9548099040985107,
-							"z": -4.696850010077469e-05
+							"z": -4.696850010077469e-5
 						},
 						{
 							"x": 2.6423699855804443,
 							"y": -3.3750998973846436,
-							"z": -3.314020068501122e-05
+							"z": -3.314020068501122e-5
 						},
 						{
 							"x": 3.988830089569092,
 							"y": -1.911679983139038,
-							"z": -2.0742400010931306e-05
+							"z": -2.0742400010931306e-5
 						},
 						{
 							"x": 4.373499870300293,
 							"y": -0.3312230110168457,
-							"z": -4.3153799197170883e-05
+							"z": -4.3153799197170883e-5
 						},
 						{
 							"x": 4.016829967498779,
 							"y": 1.3380999565124512,
-							"z": -2.7894999220734462e-05
+							"z": -2.7894999220734462e-5
 						}
 					]
 				},
@@ -204,9 +198,7 @@
 			},
 			"events": {
 				"Out": {
-					"Stop": [
-						"6ab2c5216a694e11"
-					]
+					"Stop": ["6ab2c5216a694e11"]
 				}
 			}
 		},
@@ -247,9 +239,7 @@
 			"properties": {
 				"m_aAreaVolumes": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"29be994b6740ec13"
-					]
+					"value": ["29be994b6740ec13"]
 				},
 				"m_rParentArea": {
 					"type": "SEntityTemplateReference",
@@ -274,7 +264,7 @@
 						"position": {
 							"x": 0.13511699438095093,
 							"y": 0.02392599917948246,
-							"z": 6.000000212225132e-06
+							"z": 6.000000212225132e-6
 						}
 					}
 				},
@@ -300,12 +290,8 @@
 			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
 			"events": {
 				"OnFalse": {
-					"Stop": [
-						"6ab2c5216a694e11"
-					],
-					"SetTrue": [
-						"752caf536c103373"
-					]
+					"Stop": ["6ab2c5216a694e11"],
+					"SetTrue": ["752caf536c103373"]
 				}
 			}
 		},
@@ -316,9 +302,7 @@
 			"blueprint": "[modules:/zhm5hmstatesoundcontroller.class].pc_entityblueprint",
 			"events": {
 				"HMMovementIndex": {
-					"SetValue": [
-						"8fac6e0a262e7cad"
-					]
+					"SetValue": ["8fac6e0a262e7cad"]
 				}
 			}
 		},
@@ -390,9 +374,7 @@
 				},
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"c63ac1b427812d85"
-					],
+					"value": ["c63ac1b427812d85"],
 					"postInit": true
 				}
 			}
@@ -411,28 +393,18 @@
 			"properties": {
 				"m_Boxes": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"c63ac1b427812d85"
-					]
+					"value": ["c63ac1b427812d85"]
 				},
 				"m_Spheres": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"e9fe01a103c3c252"
-					]
+					"value": ["e9fe01a103c3c252"]
 				}
 			},
 			"events": {
 				"OnFalse": {
-					"SetTrue": [
-						"752caf536c103373"
-					],
-					"In": [
-						"398034ee2d4fc483"
-					],
-					"Send": [
-						"f975af000f1c41c1"
-					]
+					"SetTrue": ["752caf536c103373"],
+					"In": ["398034ee2d4fc483"],
+					"Send": ["f975af000f1c41c1"]
 				}
 			}
 		},
@@ -473,9 +445,7 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"7d39904d1dbec536"
-				]
+				"AudioEmitters": ["7d39904d1dbec536"]
 			}
 		},
 		"6ab2c5216a694e11": {
@@ -493,9 +463,7 @@
 				},
 				"m_aEmitters": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b90c41fdb50bc829"
-					]
+					"value": ["b90c41fdb50bc829"]
 				},
 				"m_fTransitionTime": {
 					"type": "float32",
@@ -516,9 +484,7 @@
 			},
 			"events": {
 				"Duration": {
-					"SetFalse": [
-						"752caf536c103373"
-					]
+					"SetFalse": ["752caf536c103373"]
 				}
 			}
 		},
@@ -537,9 +503,7 @@
 				},
 				"m_aEmitters": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b90c41fdb50bc829"
-					]
+					"value": ["b90c41fdb50bc829"]
 				},
 				"m_eCullingBehavior": {
 					"type": "AudioEventCullingBehavior",
@@ -559,17 +523,12 @@
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b0a5302d82d3004c",
-						"530833b804752dae"
-					]
+					"value": ["b0a5302d82d3004c", "530833b804752dae"]
 				}
 			},
 			"events": {
 				"OnTrue": {
-					"Poll": [
-						"a53a1dbd13fcf957"
-					]
+					"Poll": ["a53a1dbd13fcf957"]
 				}
 			}
 		},
@@ -598,9 +557,7 @@
 			},
 			"events": {
 				"PollTrue": {
-					"Send": [
-						"6ab2c5216a694e11"
-					]
+					"Send": ["6ab2c5216a694e11"]
 				}
 			}
 		},
@@ -627,9 +584,7 @@
 				},
 				"m_aEmitters": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"b90c41fdb50bc829"
-					]
+					"value": ["b90c41fdb50bc829"]
 				}
 			}
 		},
@@ -672,15 +627,11 @@
 			"exposedEntities": {
 				"Bush_Sound_Emitter": {
 					"isArray": false,
-					"refersTo": [
-						"b90c41fdb50bc829"
-					]
+					"refersTo": ["b90c41fdb50bc829"]
 				},
 				"SoundTriggerSweetener": {
 					"isArray": false,
-					"refersTo": [
-						"c63ac1b427812d85"
-					]
+					"refersTo": ["c63ac1b427812d85"]
 				}
 			}
 		},

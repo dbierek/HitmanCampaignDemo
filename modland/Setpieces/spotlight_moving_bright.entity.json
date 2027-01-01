@@ -19,7 +19,7 @@
 							"z": -0.02796033930791651
 						},
 						"position": {
-							"x": -7.699999696342275e-05,
+							"x": -7.699999696342275e-5,
 							"y": 0.008371000178158283,
 							"z": -0.4676840007305145
 						}
@@ -86,9 +86,7 @@
 			"blueprint": "[modules:/zmathaddsubstract_svector3.class].pc_entityblueprint",
 			"events": {
 				"Out": {
-					"Angles": [
-						"d33dd74188f246b7"
-					]
+					"Angles": ["d33dd74188f246b7"]
 				}
 			}
 		},
@@ -135,9 +133,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"d1bc26f2fc20f7cb"
-					],
+					"value": ["d1bc26f2fc20f7cb"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -165,9 +161,7 @@
 			},
 			"events": {
 				"Value": {
-					"T": [
-						"f369dd45bfa0410d"
-					]
+					"T": ["f369dd45bfa0410d"]
 				}
 			}
 		},
@@ -193,9 +187,7 @@
 			},
 			"events": {
 				"Value": {
-					"T": [
-						"c54f5f69964a51b7"
-					]
+					"T": ["c54f5f69964a51b7"]
 				}
 			}
 		},
@@ -229,9 +221,7 @@
 			},
 			"events": {
 				"OnFalse": {
-					"Stop": [
-						"69ccaa4812cb18c0"
-					]
+					"Stop": ["69ccaa4812cb18c0"]
 				},
 				"OnValue": {
 					"SetVisible": [
@@ -239,14 +229,10 @@
 						"a89654c7fbbe674d",
 						"d1bc26f2fc20f7cb"
 					],
-					"SetActive": [
-						"6b8b4379c04ca35f"
-					]
+					"SetActive": ["6b8b4379c04ca35f"]
 				},
 				"OnTrue": {
-					"Poll": [
-						"5e8b0d7cae11fa36"
-					]
+					"Poll": ["5e8b0d7cae11fa36"]
 				}
 			}
 		},
@@ -424,9 +410,7 @@
 						"16751025fdb23764",
 						"e604313d4901e643"
 					],
-					"DiffuseColor": [
-						"a89654c7fbbe674d"
-					]
+					"DiffuseColor": ["a89654c7fbbe674d"]
 				}
 			}
 		},
@@ -480,9 +464,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"78131751fa85c932"
-					],
+					"value": ["78131751fa85c932"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -562,10 +544,7 @@
 			},
 			"events": {
 				"PollFalse": {
-					"Start": [
-						"69ccaa4812cb18c0",
-						"b5dd40e245a34f6c"
-					]
+					"Start": ["69ccaa4812cb18c0", "b5dd40e245a34f6c"]
 				}
 			}
 		},
@@ -598,9 +577,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"B": [
-						"3b333289e3d186f1"
-					]
+					"B": ["3b333289e3d186f1"]
 				}
 			}
 		},
@@ -612,10 +589,7 @@
 			"properties": {
 				"m_aRenderables": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"78131751fa85c932",
-						"a89654c7fbbe674d"
-					]
+					"value": ["78131751fa85c932", "a89654c7fbbe674d"]
 				}
 			}
 		},
@@ -648,9 +622,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"A": [
-						"3b333289e3d186f1"
-					]
+					"A": ["3b333289e3d186f1"]
 				}
 			}
 		},
@@ -661,14 +633,10 @@
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
 			"inputCopying": {
 				"SauronsEyeEnabled": {
-					"SetValue": [
-						"94cd9a12d1961137"
-					]
+					"SetValue": ["94cd9a12d1961137"]
 				},
 				"ConstantColorRGB_01_Value": {
-					"A": [
-						"a5e0d7da0320e192"
-					]
+					"A": ["a5e0d7da0320e192"]
 				}
 			},
 			"propertyAliases": {
@@ -736,9 +704,7 @@
 			"exposedEntities": {
 				"VisibleCondition": {
 					"isArray": false,
-					"refersTo": [
-						"fbbcafef91741693"
-					]
+					"refersTo": ["fbbcafef91741693"]
 				}
 			}
 		},
@@ -750,20 +716,13 @@
 			"properties": {
 				"m_Listener": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"78131751fa85c932"
-					]
+					"value": ["78131751fa85c932"]
 				}
 			},
 			"events": {
 				"OnActivate": {
-					"SetTrue": [
-						"e786b66e6a10c896"
-					],
-					"Stop": [
-						"69ccaa4812cb18c0",
-						"b5dd40e245a34f6c"
-					],
+					"SetTrue": ["e786b66e6a10c896"],
+					"Stop": ["69ccaa4812cb18c0", "b5dd40e245a34f6c"],
 					"T": [
 						{
 							"ref": "a5e0d7da0320e192",
