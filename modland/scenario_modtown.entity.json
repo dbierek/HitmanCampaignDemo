@@ -4818,7 +4818,8 @@
 					"value": [
 						"cafe6f723fe79f37",
 						"cafe74286f637aec",
-						"cafefc31c1aa9fec"
+						"cafefc31c1aa9fec",
+						"cafee7b1a57d9ebc"
 					],
 					"postInit": true
 				}
@@ -5125,7 +5126,8 @@
 						"cafe6f723fe79f37",
 						"cafe61ebb0efa139",
 						"cafe74286f637aec",
-						"cafefc31c1aa9fec"
+						"cafefc31c1aa9fec",
+						"cafee7b1a57d9ebc"
 					],
 					"postInit": true
 				}
@@ -5934,7 +5936,8 @@
 			},
 			"events": {
 				"OnHit": {
-					"Send": ["cafe827caf3c7750"]
+					"Send": ["cafe827caf3c7750"],
+					"SetTrue": ["cafe0abb35d4c54f"]
 				}
 			}
 		},
@@ -6048,7 +6051,7 @@
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe6f723fe79f37"],
+					"value": ["cafe6f723fe79f37", "cafee7b1a57d9ebc"],
 					"postInit": true
 				}
 			}
@@ -21734,7 +21737,7 @@
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe6f723fe79f37"],
+					"value": ["cafe6f723fe79f37", "cafee7b1a57d9ebc"],
 					"postInit": true
 				}
 			}
@@ -22239,10 +22242,12 @@
 			},
 			"events": {
 				"OnTrue": {
-					"Send": ["cafe737c1ec18c99"]
+					"Send": ["cafe737c1ec18c99"],
+					"SetTrue": ["cafe1b3b6cfc2223"]
 				},
 				"OnFalse": {
-					"Send": ["cafea74e0e2304cf"]
+					"Send": ["cafea74e0e2304cf"],
+					"SetFalse": ["cafe1b3b6cfc2223"]
 				}
 			}
 		},
@@ -31327,6 +31332,154 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafe9aa1b0393489",
 					"postInit": true
+				}
+			}
+		},
+		"cafee7b1a57d9ebc": {
+			"parent": "cafe3c100734b6b9",
+			"name": "Crying",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe711a67b0a7d9"],
+					"postInit": true
+				},
+				"m_aStartConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe73a037adb0eb"],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aHigherPriority": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe6f723fe79f37"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe711a67b0a7d9": {
+			"parent": "cafee7b1a57d9ebc",
+			"name": "Crying Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1b8a665824e9",
+					"postInit": true
+				}
+			}
+		},
+		"cafe67dee54ca50e": {
+			"parent": "cafee7b1a57d9ebc",
+			"name": "Crying Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee7b1a57d9ebc",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": ["cafe20f1a8bf4480"]
+				},
+				"OnDone": {
+					"SetFalse": ["cafe0abb35d4c54f"]
+				}
+			}
+		},
+		"cafe0abb35d4c54f": {
+			"parent": "cafee7b1a57d9ebc",
+			"name": "Duck Is Destroyed",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe1b3b6cfc2223": {
+			"parent": "cafee7b1a57d9ebc",
+			"name": "Target Is at the Duck",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe73a037adb0eb": {
+			"parent": "cafee7b1a57d9ebc",
+			"name": "Crying Conditions",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe0abb35d4c54f", "cafe1b3b6cfc2223"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe20f1a8bf4480": {
+			"parent": "cafee7b1a57d9ebc",
+			"name": "Crying Act",
+			"factory": "[assembly:/_pro/design/actor/acts/levels/italy.template?/act_mr_silvio_kneel_crying.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/levels/italy.template?/act_mr_silvio_kneel_crying.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 55.7,
+							"y": -29.4,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": 20
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe711a67b0a7d9",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Done": ["cafe67dee54ca50e"]
 				}
 			}
 		},
