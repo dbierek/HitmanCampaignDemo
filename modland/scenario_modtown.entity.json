@@ -11041,7 +11041,11 @@
 				},
 				"m_AllowedProfessions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe65e4cdc3b567", "cafedf7372f83fea"],
+					"value": [
+						"cafe65e4cdc3b567",
+						"cafedf7372f83fea",
+						"cafe8bf5f1e53f14"
+					],
 					"postInit": true
 				},
 				"m_KeeperProfessions": {
@@ -11150,7 +11154,7 @@
 				},
 				"m_AllowedProfessions": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe65e4cdc3b567"],
+					"value": ["cafe65e4cdc3b567", "cafe8bf5f1e53f14"],
 					"postInit": true
 				},
 				"m_KeeperProfessions": {
@@ -21191,13 +21195,14 @@
 					"value": [
 						"cafe5bc0f8d29aac",
 						"cafedf7372f83fea",
-						"cafe65e4cdc3b567"
+						"cafe65e4cdc3b567",
+						"cafe8bf5f1e53f14"
 					],
 					"postInit": true
 				},
 				"m_aDisguisesFriskExempt": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe65e4cdc3b567"],
+					"value": ["cafe65e4cdc3b567", "cafe8bf5f1e53f14"],
 					"postInit": true
 				},
 				"m_aWaypointActs": {
@@ -26153,6 +26158,12 @@
 					"postInit": true
 				}
 			}
+		},
+		"cafe8bf5f1e53f14": {
+			"parent": "abcd26609fbf264f",
+			"name": "Super Sidekick Profession",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_unique.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_unique.entitytemplate].pc_entityblueprint"
 		},
 		"cafee1faffbfbf90": {
 			"parent": "abcd2f7d17f552be",

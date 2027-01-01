@@ -157,7 +157,7 @@
 				"m_rNameTextResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_raccoon.sweetmenutext?/outfits_raccoon_target_lieutenant_m_name_33caaba6-7e28-4e9c-ad35-8e1d9a3f58f0.sweetline].pc_sweetline",
+						"id": "[assembly:/localization/hitman_campaign_demo/modtown.sweetmenutext?/outfit_super_sidekick_name.sweetline].pc_sweetline",
 						"type": "normal"
 					}
 				},
@@ -173,6 +173,10 @@
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafe1f35e54a4d12"],
 					"postInit": true
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": true
 				}
 			}
 		},
@@ -181,6 +185,32 @@
 			"name": "CHARSET_SuperSidekick",
 			"factory": "[assembly:/_pro/characters/templates/hitman_campaign_demo/charset_super_sidekick.entitytemplate].pc_entitytemplate",
 			"blueprint": "[assembly:/_pro/characters/templates/hitman_campaign_demo/charset_super_sidekick.entitytemplate].pc_entityblueprint"
+		},
+		"cafefc6d9494a808": {
+			"parent": "cafef8205b5f7ec1",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef8205b5f7ec1"],
+					"postInit": true
+				}
+			}
+		},
+		"cafeca3bdb128ae6": {
+			"parent": "cafef8205b5f7ec1",
+			"name": "Super Sidekick Outfit Profession",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_golden_unique.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_golden_unique.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef8205b5f7ec1"],
+					"postInit": true
+				}
+			}
 		},
 		"319ce03cd89c99dc": {
 			"parent": "fffffffffffffffe",

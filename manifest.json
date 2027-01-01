@@ -104,6 +104,9 @@
 			"UI_TOKEN_OUTFIT_HERO_SUPER_SIDEKICK_DESC": {
 				"english": "An open jacket, a long tie and a bowler hat. Every hero needs a sidekick."
 			},
+			"UI_MODTOWN_OUTFIT_SUPER_SIDEKICK": {
+				"english": "Super Sidekick"
+			},
 			"UI_CHALLENGES_MODTOWN_SIDEKICK_NAME": {
 				"english": "No More Sidekick"
 			},
@@ -205,6 +208,7 @@
 			}
 		},
 		"localisedLines": {
+			"[assembly:/localization/hitman_campaign_demo/modtown.sweetmenutext?/outfit_super_sidekick_name.sweetline].pc_sweetline": "UI_MODTOWN_OUTFIT_SUPER_SIDEKICK",
 			"[assembly:/localization/hitman_campaign_demo/modtown.sweetmenutext?/prompt_call_super_targetman.sweetline].pc_sweetline": "UI_PROMPT_CALL_SUPER_TARGETMAN",
 			"[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero.sweetmenutext?/b39a3c77-a41c-4c6a-901f-3df8a77d522f_hitman6_hero_super_sidekick_m_name_.sweetline].pc_sweetline": "UI_TOKEN_OUTFIT_HERO_SUPER_SIDEKICK_NAME",
 			"[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_hero.sweetmenutext?/b39a3c77-a41c-4c6a-901f-3df8a77d522f_hitman6_hero_super_sidekick_m_description_.sweetline].pc_sweetline": "UI_TOKEN_OUTFIT_HERO_SUPER_SIDEKICK_DESC"

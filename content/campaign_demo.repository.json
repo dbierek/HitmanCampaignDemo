@@ -68,8 +68,8 @@
 		"Description": "Outfit Super Sidekick",
 		"Name": "Outfit Super Sidekick",
 		"Category": "",
-		"HeroDisguiseAvailable": false,
-		"Image": "",
+		"HeroDisguiseAvailable": true,
+		"Image": "images/campaign_demo/modtown/sidekick_suit.jpg",
 		"ImageTransparent": "",
 		"IsHitmanSuit": false,
 		"TokenID": ""

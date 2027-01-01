@@ -72,7 +72,7 @@
 				"m_Outfit": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/_pro/characters/templates/hitman_campaign_demo/outfit_super_sidekick_actor_v0.entitytemplate].pc_entitytemplate",
+						"id": "[assembly:/_pro/characters/templates/hitman_campaign_demo/outfit_agent47_super_sidekick_heroa_v0.entitytemplate].pc_entitytemplate",
 						"type": "weak"
 					}
 				}
