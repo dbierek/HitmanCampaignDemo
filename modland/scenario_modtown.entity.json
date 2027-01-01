@@ -4715,6 +4715,9 @@
 				}
 			},
 			"events": {
+				"OnReached": {
+					"SetTrue": ["cafe5b7e01c4d2a1"]
+				},
 				"OnActTimeout": {
 					"Start": ["cafe0e9c561d51ac"],
 					"SetTrue": ["cafe46996e921f3b"]
@@ -5034,6 +5037,11 @@
 					"value": ["cafefb50349cba12", "cafe0a8941c018b3"],
 					"postInit": true
 				},
+				"m_aStartConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5b7e01c4d2a2"],
+					"postInit": true
+				},
 				"m_bTerminateOnDone": {
 					"type": "bool",
 					"value": false
@@ -5097,8 +5105,34 @@
 					"Start": ["cafe4a1b80bea3a6", "cafe6944ab255b59"]
 				},
 				"OnDone": {
-					"SetFalse": ["cafec41e704a55c4", "cafe7b54af140c06"],
+					"Start": ["cafe0e9c561d51ac"],
+					"SetFalse": ["cafe5b7e01c4d2a1", "cafec41e704a55c4", "cafe7b54af140c06"],
 					"SetTrue": ["cafe46996e921f3b"]
+				}
+			}
+		},
+		"cafe5b7e01c4d2a1": {
+			"parent": "cafe6f746ae8f102",
+			"name": "Conversation Ready",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe5b7e01c4d2a2": {
+			"parent": "cafe6f746ae8f102",
+			"name": "Conversation Conditions",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe5b7e01c4d2a1"],
+					"postInit": true
 				}
 			}
 		},
