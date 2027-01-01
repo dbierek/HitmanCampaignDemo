@@ -1723,8 +1723,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 8,
-							"y": -42,
+							"x": -15,
+							"y": 25,
 							"z": 0
 						},
 						"rotation": {
@@ -1765,8 +1765,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 8,
-							"y": -42,
+							"x": -15,
+							"y": 25,
 							"z": 0
 						},
 						"rotation": {
@@ -1793,8 +1793,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 8,
-							"y": -40,
+							"x": -15,
+							"y": 27,
 							"z": 1.4
 						},
 						"rotation": {
@@ -2209,8 +2209,8 @@
 					"type": "SMatrix43",
 					"value": {
 						"position": {
-							"x": 8,
-							"y": -42,
+							"x": -15,
+							"y": 25,
 							"z": 3
 						},
 						"rotation": {
@@ -6314,7 +6314,7 @@
 						},
 						"position": {
 							"x": 7,
-							"y": -15,
+							"y": -10.5,
 							"z": 0
 						}
 					}
@@ -6414,7 +6414,7 @@
 						},
 						"position": {
 							"x": 7,
-							"y": -15,
+							"y": -10.5,
 							"z": 0
 						}
 					}
@@ -6563,8 +6563,8 @@
 							"z": 180
 						},
 						"position": {
-							"x": -1,
-							"y": -30,
+							"x": 1,
+							"y": -38,
 							"z": 0
 						}
 					}
@@ -6663,8 +6663,8 @@
 							"z": 180
 						},
 						"position": {
-							"x": -1,
-							"y": -30,
+							"x": 1,
+							"y": -38,
 							"z": 0
 						}
 					}
@@ -19875,8 +19875,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 6.4,
-							"y": -44.34,
+							"x": -16.6,
+							"y": 22.66,
 							"z": 1.5
 						}
 					}
@@ -19903,8 +19903,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 6.4,
-							"y": -44.34,
+							"x": -16.6,
+							"y": 22.66,
 							"z": 3.0
 						}
 					}
@@ -19931,8 +19931,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 6.4,
-							"y": -44.34,
+							"x": -16.6,
+							"y": 22.66,
 							"z": 4.5
 						}
 					}
@@ -19959,8 +19959,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 6.4,
-							"y": -44.34,
+							"x": -16.6,
+							"y": 22.66,
 							"z": 6.0
 						}
 					}
@@ -19987,8 +19987,8 @@
 							"z": 180
 						},
 						"position": {
-							"x": 6.4,
-							"y": -44.34,
+							"x": -16.6,
+							"y": 22.66,
 							"z": 0
 						}
 					}
@@ -20031,8 +20031,8 @@
 							"z": 180
 						},
 						"position": {
-							"x": 7.8,
-							"y": -43.865,
+							"x": -15.2,
+							"y": 23.135,
 							"z": 6
 						}
 					}
@@ -20126,8 +20126,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 8,
-							"y": -39.84,
+							"x": -15,
+							"y": 27.16,
 							"z": 6
 						}
 					}
@@ -20162,8 +20162,8 @@
 							"z": 90
 						},
 						"position": {
-							"x": 5.84,
-							"y": -42,
+							"x": -17.16,
+							"y": 25,
 							"z": 6
 						}
 					}
@@ -20198,8 +20198,8 @@
 							"z": 90
 						},
 						"position": {
-							"x": 10.16,
-							"y": -42,
+							"x": -12.84,
+							"y": 25,
 							"z": 6
 						}
 					}
@@ -20234,8 +20234,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 6.54,
-							"y": -44.16,
+							"x": -16.46,
+							"y": 22.84,
 							"z": 6
 						}
 					}
@@ -20270,8 +20270,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": 9.46,
-							"y": -44.16,
+							"x": -13.54,
+							"y": 22.84,
 							"z": 6
 						}
 					}
@@ -20930,8 +20930,8 @@
 							"z": 180
 						},
 						"position": {
-							"x": 8,
-							"y": -39.95,
+							"x": -15,
+							"y": 27.05,
 							"z": 6
 						}
 					}
@@ -20994,8 +20994,8 @@
 							"z": -90
 						},
 						"position": {
-							"x": 10.05,
-							"y": -42,
+							"x": -12.95,
+							"y": 25,
 							"z": 6
 						}
 					}
@@ -21563,8 +21563,8 @@
 							"z": 90
 						},
 						"position": {
-							"x": 9.15,
-							"y": -43,
+							"x": -13.85,
+							"y": 24,
 							"z": 0
 						}
 					}
@@ -21615,34 +21615,6 @@
 				}
 			}
 		},
-		"cafec29e13e04f6a": {
-			"parent": "cafe09eabf908694",
-			"name": "Lunch Table",
-			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": -2,
-							"y": -44.1,
-							"z": 0
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafed3731ff6ee59",
-					"postInit": true
-				}
-			}
-		},
 		"cafec615ef2e3810": {
 			"parent": "cafe09eabf908694",
 			"name": "Lunch Plate",
@@ -21658,8 +21630,8 @@
 							"z": 0
 						},
 						"position": {
-							"x": -2,
-							"y": -43.65,
+							"x": 15,
+							"y": -5.55,
 							"z": 1
 						}
 					}
@@ -21934,7 +21906,11 @@
 				},
 				"m_aHigherPriority": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe6f723fe79f37", "cafe74286f637aec"],
+					"value": [
+						"cafe6f723fe79f37",
+						"cafe74286f637aec",
+						"cafee7b1a57d9ebc"
+					],
 					"postInit": true
 				}
 			}
@@ -22010,11 +21986,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": 180
 						},
 						"position": {
-							"x": -2,
-							"y": -43,
+							"x": 15,
+							"y": -6.2,
 							"z": 0
 						}
 					}
@@ -23739,6 +23715,11 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
+					"postInit": true
+				},
+				"m_EnableSickSpotConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe121dedcd05bb"],
 					"postInit": true
 				}
 			},
@@ -28601,6 +28582,31 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe20870a08ec67",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2cf403a1ef45": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Sick at the Bin",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe121dedcd05bb": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Sick at the Bin Conditions",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/enableconditions.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2cf403a1ef45"],
 					"postInit": true
 				}
 			}
