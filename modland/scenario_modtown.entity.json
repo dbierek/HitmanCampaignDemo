@@ -26531,18 +26531,6 @@
 				}
 			}
 		},
-		"cafe379c649a4250": {
-			"parent": "cafe7278c8b91155",
-			"name": "DJ Music States",
-			"factory": "[assembly:/sound/wwise/exportedwwisedata/states/levelspecific_states/fox/fox_techno_states.wwisestategroup].pc_entitytype",
-			"blueprint": "[assembly:/sound/wwise/exportedwwisedata/states/levelspecific_states/fox/fox_techno_states.wwisestategroup].pc_entityblueprint",
-			"properties": {
-				"m_sDefaultState": {
-					"type": "ZString",
-					"value": "Main"
-				}
-			}
-		},
 		"cafe6e78d617f121": {
 			"parent": "cafe7278c8b91155",
 			"name": "DJ Speakers",
@@ -26559,18 +26547,18 @@
 						},
 						"position": {
 							"x": -5.6,
-							"y": 23.5,
+							"y": 22.9,
 							"z": 2
 						}
 					}
 				},
 				"m_bUseRaycastObstruction": {
 					"type": "bool",
-					"value": true
+					"value": false
 				},
 				"m_fAttenuationScaling": {
 					"type": "float32",
-					"value": 1
+					"value": 0.35
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
@@ -26582,44 +26570,23 @@
 				"AudioEmitters": ["fffffffffffffffe"]
 			}
 		},
-		"cafedceb79ac1b00": {
+		"cafeb2246fdae086": {
 			"parent": "cafe7278c8b91155",
-			"name": "DJ Volume",
-			"factory": "[modules:/zaudioparamentity.class].pc_entitytype",
-			"blueprint": "[modules:/zaudioparamentity.class].pc_entityblueprint",
+			"name": "DJ Music",
+			"factory": "[modules:/zaudioevententity.class].pc_entitytype",
+			"blueprint": "[modules:/zaudioevententity.class].pc_entityblueprint",
 			"properties": {
-				"m_sName": {
-					"type": "ZString",
-					"value": "RTPC_Fox_TechnoVol"
-				},
 				"m_pEmitter": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe6e78d617f121",
 					"postInit": true
 				},
-				"m_fValue": {
-					"type": "float32",
-					"value": 0
-				}
-			}
-		},
-		"cafeb2246fdae086": {
-			"parent": "cafe7278c8b91155",
-			"name": "DJ Music",
-			"factory": "[modules:/zmusicevententity.class].pc_entitytype",
-			"blueprint": "[modules:/zmusicevententity.class].pc_entityblueprint",
-			"properties": {
 				"m_pMainEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/sound/wwise/exportedwwisedata/events/levelspecific_music/music_fox/play_fox_techno.wwiseevent].pc_wwisebank",
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_s2/cc/miami/raceeventmusic/play_cc_rt_flamingodance_lp.wwiseevent].pc_wwisebank",
 						"type": "normal"
 					}
-				},
-				"m_aEmitters": {
-					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafe6e78d617f121"],
-					"postInit": true
 				}
 			}
 		},
@@ -27949,10 +27916,6 @@
 						"type": "normal"
 					}
 				},
-				"Start_as_AmbientZone": {
-					"type": "bool",
-					"value": false
-				},
 				"ProceduralMoment_PlayEvent": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -27992,7 +27955,7 @@
 							"z": 0
 						},
 						"position": {
-							"x": -12,
+							"x": -10,
 							"y": 13,
 							"z": 1.5
 						}
@@ -28049,23 +28012,6 @@
 				}
 			}
 		},
-		"cafe65e97fefa254": {
-			"parent": "cafe5731aa135c11",
-			"name": "Start the Music",
-			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
-			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
-			"properties": {
-				"m_eEvent": {
-					"type": "EGameEventType",
-					"value": "GET_GameplayStart"
-				}
-			},
-			"events": {
-				"EventOccurred": {
-					"StartMusic": ["cafef2b2cbdacdbc"]
-				}
-			}
-		},
 		"cafefcfd2575f60d": {
 			"parent": "cafe5731aa135c11",
 			"name": "47 Hears the DJ",
@@ -28098,7 +28044,20 @@
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["cafefcfd2575f60d", "cafe08944b89acec"],
+					"value": [
+						"cafefcfd2575f60d",
+						"cafe08944b89acec",
+						{
+							"ref": "cafec084644ee6da",
+							"externalScene": null,
+							"exposedEntity": "ValueBool_Basic_CustomCue_FadeActivated"
+						},
+						{
+							"ref": "cafe1bd3c9a93281",
+							"externalScene": null,
+							"exposedEntity": "ValueBool_Basic_CustomCue_FadeActivated"
+						}
+					],
 					"postInit": true
 				}
 			}
@@ -28246,6 +28205,111 @@
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
 					"postInit": true
+				}
+			}
+		},
+		"cafec084644ee6da": {
+			"parent": "cafe5731aa135c11",
+			"name": "Intro Music",
+			"factory": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_customplugin.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_customplugin.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"CustomEventStart": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_customcues/composition_08_niels02/play_cc_intropart1_01.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_fTransitionTime": {
+					"type": "float32",
+					"value": 1
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe1bd3c9a93281": {
+			"parent": "cafe5731aa135c11",
+			"name": "Intro Music Ends",
+			"factory": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_customplugin.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/musiccontrollers.template?/musiccore_customplugin.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"CustomEventStart": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/sound/wwise/exportedwwisedata/events/ingame_music_event/musiccore_customcues/composition_08_niels02/play_cc_intropart2_01.wwiseevent].pc_wwisebank",
+						"type": "normal"
+					}
+				},
+				"m_fTransitionTime": {
+					"type": "float32",
+					"value": 10
+				},
+				"UseTimerInsteadOfCueEnded": {
+					"type": "bool",
+					"value": true
+				},
+				"Timer_ScoreFadeIn": {
+					"type": "int32",
+					"value": 15000
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe7c381dc468cf": {
+			"parent": "cafe5731aa135c11",
+			"name": "Intro Is Playing",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": false
+				}
+			},
+			"events": {
+				"OnFalse": {
+					"Play_CustomEventStop": ["cafec084644ee6da"],
+					"Play_CustomEventStart": ["cafe1bd3c9a93281"]
+				}
+			}
+		},
+		"cafe1c721688f685": {
+			"parent": "cafe5731aa135c11",
+			"name": "The Intro Starts",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_IntroCutStart"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"Play_CustomEventStart": ["cafec084644ee6da"],
+					"SetTrue": ["cafe7c381dc468cf"]
+				}
+			}
+		},
+		"cafeba0ac6a9b0c8": {
+			"parent": "cafe5731aa135c11",
+			"name": "The Intro Ends",
+			"factory": "[modules:/zgameeventlistenerentity.class].pc_entitytype",
+			"blueprint": "[modules:/zgameeventlistenerentity.class].pc_entityblueprint",
+			"properties": {
+				"m_eEvent": {
+					"type": "EGameEventType",
+					"value": "GET_IntroCutEnd"
+				}
+			},
+			"events": {
+				"EventOccurred": {
+					"SetFalse": ["cafe7c381dc468cf"]
 				}
 			}
 		},
