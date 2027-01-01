@@ -23525,6 +23525,12 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
+		"cafe9395935d3553": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Chandelier Trap",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
 		"cafe4384efba429c": {
 			"parent": "cafeb26afa7daaf2",
 			"name": "Dancers",
@@ -27721,6 +27727,293 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafea2caf8ed6d36": {
+			"parent": "cafe9395935d3553",
+			"name": "Chandelier",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/chandelier_trap_low.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/chandelier_trap_low.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -1,
+							"y": 1.8,
+							"z": 6
+						}
+					}
+				},
+				"On": {
+					"type": "bool",
+					"value": true
+				},
+				"DiffusePower": {
+					"type": "float32",
+					"value": 30
+				},
+				"GlowPower": {
+					"type": "float32",
+					"value": 30
+				},
+				"DiffuseColor": {
+					"type": "SColorRGB",
+					"value": "#ffcb87"
+				},
+				"m_vFarAttenuation": {
+					"type": "SVector2",
+					"value": {
+						"x": 3.4,
+						"y": 15
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "abcd2f7d17f552be",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"Activatable_NormalGameplay, IEntity": ["fffffffffffffffe"],
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe20870a08ec67": {
+			"parent": "cafe9395935d3553",
+			"name": "Winch",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_winch_manual_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_activators.template?/setpiece_activator_winch_manual_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 11.85,
+							"y": 3.65,
+							"z": 0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "9ec6edd3-282e-4094-b607-bb6e1ef7d3a9"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Completed": {
+					"Release": ["cafea2caf8ed6d36"]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafec96cd84840f6": {
+			"parent": "cafe20870a08ec67",
+			"name": "Rope Top",
+			"factory": "[assembly:/_pro/environment/templates/props/wires/wires.template?/wire_logic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/wires/wires.template?/wire_logic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.327,
+							"y": 0.146,
+							"z": 5.6
+						}
+					}
+				},
+				"m_Material": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/environment/materials/props/wires/rope_a.mi].pc_mi",
+						"type": "normal"
+					}
+				},
+				"m_nNumWires": {
+					"type": "uint32",
+					"value": 1
+				},
+				"m_nNumSimSegments": {
+					"type": "uint32",
+					"value": 1
+				},
+				"m_nNumRenderSegments": {
+					"type": "uint32",
+					"value": 1
+				},
+				"m_bUseWireMaterialLength": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fWireMaterialLength": {
+					"type": "float32",
+					"value": 0.04
+				},
+				"m_fWireWidth": {
+					"type": "float32",
+					"value": 0.012
+				},
+				"m_fWireLength": {
+					"type": "float32",
+					"value": 2
+				},
+				"m_bSimulationEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseTransformYAsTangents": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eBendConstrainType": {
+					"type": "EClothBendConstrainType",
+					"value": "eClothBendConstrainType_Stick"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bCalculateRestPose": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rAnchorTransform": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "cafea2caf8ed6d36",
+						"externalScene": null,
+						"exposedEntity": "Chandelier_Chain_A_250cm"
+					},
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe20870a08ec67",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6d20b5a01899": {
+			"parent": "cafe20870a08ec67",
+			"name": "Rope Winch",
+			"factory": "[assembly:/_pro/environment/templates/props/wires/wires.template?/wire_logic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/wires/wires.template?/wire_logic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -0.431,
+							"y": 0.102,
+							"z": 1.038
+						}
+					}
+				},
+				"m_Material": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/_pro/environment/materials/props/wires/rope_a.mi].pc_mi",
+						"type": "normal"
+					}
+				},
+				"m_nNumWires": {
+					"type": "uint32",
+					"value": 1
+				},
+				"m_nNumSimSegments": {
+					"type": "uint32",
+					"value": 1
+				},
+				"m_nNumRenderSegments": {
+					"type": "uint32",
+					"value": 1
+				},
+				"m_bUseWireMaterialLength": {
+					"type": "bool",
+					"value": true
+				},
+				"m_fWireMaterialLength": {
+					"type": "float32",
+					"value": 0.04
+				},
+				"m_fWireWidth": {
+					"type": "float32",
+					"value": 0.012
+				},
+				"m_fWireLength": {
+					"type": "float32",
+					"value": 2
+				},
+				"m_bSimulationEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bUseTransformYAsTangents": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eBendConstrainType": {
+					"type": "EClothBendConstrainType",
+					"value": "eClothBendConstrainType_Stick"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_bCalculateRestPose": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rAnchorTransform": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec96cd84840f6",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe20870a08ec67",
 					"postInit": true
 				}
 			}
