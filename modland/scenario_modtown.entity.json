@@ -9366,11 +9366,11 @@
 				},
 				"m_bValueOpenFromInside": {
 					"type": "bool",
-					"value": true
+					"value": false
 				},
 				"m_bValueOpenFromOutside": {
 					"type": "bool",
-					"value": false
+					"value": true
 				},
 				"m_bValueUnlockIfOpened": {
 					"type": "bool",
