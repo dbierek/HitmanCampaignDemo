@@ -23228,6 +23228,108 @@
 				}
 			}
 		},
+		"cafe6df3e0c86a92": {
+			"parent": "cafef9c0063ee19b",
+			"name": "Target at the Pond",
+			"factory": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/markup/volumetrigger.template?/volumetriggercharacter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_Boxes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe64965fa5d912"],
+					"postInit": true
+				},
+				"m_TriggerEntities": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe1b8a665824e9"],
+					"postInit": true
+				},
+				"m_TriggerOnHitman": {
+					"type": "bool",
+					"value": false
+				},
+				"m_TriggerOnActorAlive": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnActorPacified": {
+					"type": "bool",
+					"value": true
+				},
+				"m_TriggerOnActorDead": {
+					"type": "bool",
+					"value": true
+				}
+			},
+			"events": {
+				"OnTrue": {
+					"Send": ["cafe522119a1d1fd"]
+				},
+				"OnFalse": {
+					"Send": ["cafe94c6126db078"]
+				}
+			}
+		},
+		"cafe64965fa5d912": {
+			"parent": "cafe6df3e0c86a92",
+			"name": "Pond Box",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 4,
+							"y": -24,
+							"z": 1.5
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 12,
+						"y": 12,
+						"z": 3
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe522119a1d1fd": {
+			"parent": "cafe6df3e0c86a92",
+			"name": "Target Came to the Pond",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Name": {
+					"type": "ZString",
+					"value": "TargetCameToPond"
+				}
+			}
+		},
+		"cafe94c6126db078": {
+			"parent": "cafe6df3e0c86a92",
+			"name": "Target Left the Pond",
+			"factory": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/online/contractstemplates.template?/repositoryitemevent.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Name": {
+					"type": "ZString",
+					"value": "TargetLeftPond"
+				}
+			}
+		},
 		"cafe3c9bc7c12b74": {
 			"parent": "cafe2993b6eb00b0",
 			"name": "Projector Speaker",
@@ -33133,6 +33235,109 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafed3731ff6ee59",
 					"postInit": true
+				}
+			}
+		},
+		"cafe3653dd707d86": {
+			"parent": "cafef34c07d8a2a8",
+			"name": "Pond Water Volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 4,
+							"y": -24,
+							"z": -0.35
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 7.8,
+						"y": 7.8,
+						"z": 1.4
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6ae3bbb21af8": {
+			"parent": "cafef34c07d8a2a8",
+			"name": "Pond Splash",
+			"factory": "[assembly:/_pro/effects/templates/water/fx_water_dumpbody_splash.template?/fx_water_dumpbody.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_dumpbody_splash.template?/fx_water_dumpbody.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 4,
+							"y": -24,
+							"z": 0.09
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafeca13fcf4ec3d": {
+			"parent": "cafef34c07d8a2a8",
+			"name": "Pond Splash Sound",
+			"factory": "[assembly:/templates/sound/customsoundtemplates.template?/dumpbody_watersplash.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/templates/sound/customsoundtemplates.template?/dumpbody_watersplash.entitytemplate].pc_entityblueprint",
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe7b5d18808155": {
+			"parent": "cafef34c07d8a2a8",
+			"name": "Pond Drowning",
+			"factory": "[modules:/zwatersplashgenerator.class].pc_entitytype",
+			"blueprint": "[modules:/zwatersplashgenerator.class].pc_entityblueprint",
+			"properties": {
+				"m_WaterSplashEffect": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe6ae3bbb21af8",
+					"postInit": true
+				},
+				"m_bDrownEvent": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aWaterVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe3653dd707d86"],
+					"postInit": true
+				}
+			},
+			"events": {
+				"SplashAtPos": {
+					"SetPlaybackPosition": ["cafeca13fcf4ec3d"]
 				}
 			}
 		}

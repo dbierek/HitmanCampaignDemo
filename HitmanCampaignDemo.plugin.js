@@ -1129,6 +1129,61 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					InclusionData: {
 						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
 					}
+				},
+				{
+					Id: "b7d1f0a3-5c6e-4f29-9a84-2e1d7c3b6f58",
+					Name: "UI_CHALLENGES_MODTOWN_POND_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/pond.jpg",
+					Description: "UI_UNLOCKABLE_REDACTED_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					Icon: "challenge_category_feats",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								TargetCameToPond: {
+									Transition: "AtThePond"
+								}
+							},
+							AtThePond: {
+								TargetLeftPond: {
+									Transition: "Start"
+								},
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+											},
+											{
+												"$eq": ["$Value.KillMethodStrict", "accident_drown"]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: ["story", "medium"],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
 				}
 			]
 		},
