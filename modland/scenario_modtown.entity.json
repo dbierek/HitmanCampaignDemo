@@ -32459,6 +32459,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32487,6 +32491,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32515,6 +32523,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32543,6 +32555,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32571,6 +32587,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32599,6 +32619,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32627,6 +32651,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
@@ -32655,6 +32683,10 @@
 			"factory": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/kits/suburban_house/suburban_ground_a.template?/suburban_ground_grass_8x8_a.entitytemplate].pc_entityblueprint",
 			"properties": {
+				"PFObstacle_Enabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
