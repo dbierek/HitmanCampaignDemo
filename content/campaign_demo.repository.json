@@ -14,7 +14,7 @@
 	"3ad08b0b-5338-4455-9d02-5a5ac08a2276": {
 		"CharacterSetIndex": 0.0,
 		"Description": "Super Targetman",
-		"Description_LOC": "actor_description",
+		"Description_LOC": "NPC_SUPER_TARGETMAN_DESC",
 		"Image": "images/campaign_demo/modtown/super_targetman.jpg",
 		"Name": "Super Targetman",
 		"Outfit": "5f19af97-4ad1-46e4-aaf6-46f856519072",
@@ -56,7 +56,7 @@
 	"fcf37465-1e5b-461f-8929-7b9467512bee": {
 		"CharacterSetIndex": 0.0,
 		"Description": "Super Sidekick",
-		"Description_LOC": "actor_description",
+		"Description_LOC": "NPC_SUPER_SIDEKICK_DESC",
 		"Image": "images/campaign_demo/modtown/super_sidekick.jpg",
 		"Name": "Super Sidekick",
 		"Outfit": "3c06f6f8-e682-42bb-b1fc-768d25f9eb4d",

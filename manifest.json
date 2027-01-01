@@ -75,7 +75,10 @@
 				"english": "Super Targetman"
 			},
 			"NPC_SUPER_TARGETMAN_DESC": {
-				"english": "Super Targetman is the villian of Modlandia."
+				"english": "Super Targetman is the villain of Modlandia. He carries a USB stick with a kill list on it. He looks at himself in his mirror, eats his lunch at the desk below it, drinks a glass of whiskey by the dance floor, and checks on his rubber duck in the guardhouse. He also meets with Super Sidekick, and comes to the house when somebody calls him with the phone."
+			},
+			"NPC_SUPER_SIDEKICK_DESC": {
+				"english": "Super Sidekick works for Super Targetman, and meets with him in Modtown. The sidekick's outfit makes a good disguise."
 			},
 			"UI_PROMPT_CALL_SUPER_TARGETMAN": {
 				"english": "Call Super Targetman"
@@ -114,7 +117,7 @@
 				"english": "Behind the Reception"
 			},
 			"UI_AGENCYPICKUP_MODTOWN_RECEPTION_DESC": {
-				"english": "Your equipment, waiting on a table behind the reception."
+				"english": "Your equipment, waiting in a drawer behind the reception."
 			},
 			"UI_AGENCYPICKUP_MODTOWN_TOWER_NAME": {
 				"english": "On the Tower"

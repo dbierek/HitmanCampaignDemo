@@ -224,12 +224,14 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 				{
 					Id: "54f91b1a-6b5b-4a6f-b4b2-99881101c80a",
 					Category: "secondary",
-					ObjectiveType: "kill",
+					ObjectiveType: "custom",
 					DisplayAsKillObjective: true,
+					ForceShowOnLoadingScreen: true,
 					ExcludeFromScoring: true,
 					Image: "images/campaign_demo/modtown/super_sidekick.jpg",
-					BriefingName: "$($repository fcf37465-1e5b-461f-8929-7b9467512bee).Name",
+					BriefingName: "(Optional) Super Sidekick",
 					BriefingText: "Eliminate Super Sidekick",
+					LongBriefingText: "$loc NPC_SUPER_SIDEKICK_DESC",
 					HUDTemplate: {
 						optional: true,
 						display: "Eliminate Super Sidekick"
@@ -264,9 +266,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					Id: "67629c19-84ec-404f-8649-6a73afd4dbf1",
 					Category: "secondary",
 					ObjectiveType: "custom",
+					ForceShowOnLoadingScreen: true,
 					ExcludeFromScoring: true,
 					Image: "images/campaign_demo/modtown/rubber_duck.jpg",
-					BriefingName: "Destroy the Rubber Duck",
+					BriefingName: "(Optional) Destroy the Rubber Duck",
 					BriefingText: "Super Targetman loves the rubber duck on the desk. Destroy it.",
 					HUDTemplate: {
 						optional: true,
