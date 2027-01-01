@@ -22321,7 +22321,7 @@
 				},
 				"m_fAttenuationScaling": {
 					"type": "float32",
-					"value": 0.12
+					"value": 0.35
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
