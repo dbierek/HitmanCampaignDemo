@@ -14193,7 +14193,7 @@
 						},
 						"position": {
 							"x": -6.87,
-							"y": 24.2,
+							"y": 22.84,
 							"z": 0
 						}
 					}
@@ -23683,6 +23683,1286 @@
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},
+		"cafe35f94edd7942": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 01",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 27
+						},
+						"position": {
+							"x": -4.2,
+							"y": 19.7,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_E"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9b2f234d0a6a": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 02",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 38
+						},
+						"position": {
+							"x": -3.05,
+							"y": 19.7,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_B"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeecf522f707a8": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 03",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 46
+						},
+						"position": {
+							"x": -1.9,
+							"y": 19.7,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_F"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafebfe31a1904aa": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 04",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 52
+						},
+						"position": {
+							"x": -0.75,
+							"y": 19.7,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_C"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0d6f8e14e5f2": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 05",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 37
+						},
+						"position": {
+							"x": -3.95,
+							"y": 20.75,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_D"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe343d6446d2a2": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 06",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 48
+						},
+						"position": {
+							"x": -2.8,
+							"y": 20.75,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_A"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe959561e2e0f8": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 07",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 55
+						},
+						"position": {
+							"x": -1.65,
+							"y": 20.75,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_E"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe698461f25487": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 08",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 61
+						},
+						"position": {
+							"x": -0.5,
+							"y": 20.75,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_B"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4242be7b5b4c": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 09",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 45
+						},
+						"position": {
+							"x": -4.2,
+							"y": 21.8,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_F"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafea1a1eb523991": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 10",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 56
+						},
+						"position": {
+							"x": -3.05,
+							"y": 21.8,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_C"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe48255152db20": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 11",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 63
+						},
+						"position": {
+							"x": -1.9,
+							"y": 21.8,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_D"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb62b763fb446": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 12",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 68
+						},
+						"position": {
+							"x": -0.75,
+							"y": 21.8,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_A"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8006db64ddc3": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 13",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 63
+						},
+						"position": {
+							"x": -3.95,
+							"y": 22.85,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_E"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6595bbfad01a": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 14",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 71
+						},
+						"position": {
+							"x": -2.8,
+							"y": 22.85,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_B"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafebd6c5d137421": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 15",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 75
+						},
+						"position": {
+							"x": -1.65,
+							"y": 22.85,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_F"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe77f2dfc25a8b": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 16",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 78
+						},
+						"position": {
+							"x": -0.5,
+							"y": 22.85,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_C"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe791c203e2782": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 17",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 84
+						},
+						"position": {
+							"x": -4.2,
+							"y": 23.9,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_D"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6bf05eed2ef2": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 18",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 86
+						},
+						"position": {
+							"x": -3.05,
+							"y": 23.9,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_A"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5ca054847e29": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 19",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 87
+						},
+						"position": {
+							"x": -1.9,
+							"y": 23.9,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_E"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe895a468eebbf": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 20",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 88
+						},
+						"position": {
+							"x": -0.75,
+							"y": 23.9,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_B"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6c88aa9c0191": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 21",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 108
+						},
+						"position": {
+							"x": -3.95,
+							"y": 24.95,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_F"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0a243e3902f6": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 22",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 102
+						},
+						"position": {
+							"x": -2.8,
+							"y": 24.95,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_C"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe81a8b7e94dfc": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 23",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 99
+						},
+						"position": {
+							"x": -1.65,
+							"y": 24.95,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_D"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2b088cd6c327": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 24",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 98
+						},
+						"position": {
+							"x": -0.5,
+							"y": 24.95,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_A"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8de0014d727e": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 25",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 129
+						},
+						"position": {
+							"x": -4.2,
+							"y": 26.0,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_E"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeea88d5c62662": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 26",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 118
+						},
+						"position": {
+							"x": -3.05,
+							"y": 26.0,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_B"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe856b61357401": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 27",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 112
+						},
+						"position": {
+							"x": -1.9,
+							"y": 26.0,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_F"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe7f55e846267d": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 28",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 108
+						},
+						"position": {
+							"x": -0.75,
+							"y": 26.0,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_C"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb53b5c7ae5bc": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 29",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 139
+						},
+						"position": {
+							"x": -3.95,
+							"y": 27.05,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_D"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafecc651fc4c57c": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 30",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 128
+						},
+						"position": {
+							"x": -2.8,
+							"y": 27.05,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_A"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef4bbd1313e93": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 31",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 121
+						},
+						"position": {
+							"x": -1.65,
+							"y": 27.05,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_E"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8d8e9e1a3f2a": {
+			"parent": "cafe4384efba429c",
+			"name": "Dancer 32",
+			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 116
+						},
+						"position": {
+							"x": -0.5,
+							"y": 27.05,
+							"z": 0
+						}
+					}
+				},
+				"m_rCrowd": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe08ff60544f78"
+				},
+				"m_eIdleGait": {
+					"type": "EGait",
+					"value": "eGait_Dance_Rave_B"
+				},
+				"m_nPriority": {
+					"type": "uint8",
+					"value": 10
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
 		"cafe07621317f247": {
 			"parent": "abcd4b7b3e7bd675",
 			"name": "Street Bin",
@@ -26468,8 +27748,8 @@
 						},
 						"position": {
 							"x": -6.5,
-							"y": 25.5,
-							"z": 0
+							"y": 24.14,
+							"z": 0.184
 						}
 					}
 				},
@@ -26489,15 +27769,12 @@
 				},
 				"OnLeaving": {
 					"SetFalse": ["cafeab8b35342abd"],
-					"Main": ["cafe379c649a4250"],
 					"BuildUpFinishedPlaying": ["cafecdba8f5f9e8f"]
 				},
 				"OnBuildUp": {
-					"DJ_Moment_Build": ["cafe379c649a4250"],
 					"BuildUpPlaying": ["cafecdba8f5f9e8f"]
 				},
 				"OnClimax": {
-					"DJ_Moment_Rave": ["cafe379c649a4250"],
 					"SetTrue": ["cafe7ce2588073e0"]
 				}
 			},
@@ -26951,7 +28228,6 @@
 							}
 						}
 					],
-					"Main": ["cafe379c649a4250"],
 					"ClimaxOver_ResetSetpiece": ["cafecdba8f5f9e8f"]
 				}
 			}
@@ -26989,7 +28265,7 @@
 						},
 						"position": {
 							"x": -6.87,
-							"y": 24.2,
+							"y": 22.84,
 							"z": 0
 						}
 					}
@@ -27067,6 +28343,330 @@
 				"m_rCondition": {
 					"type": "SEntityTemplateReference",
 					"value": "cafee74cbbd7aa74",
+					"postInit": true
+				}
+			}
+		},
+		"cafe965ca0e9e7bc": {
+			"parent": "cafe7278c8b91155",
+			"name": "DJ Table 1",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_covered_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_covered_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -6.1,
+							"y": 20.87,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.95,
+						"y": 0.92,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeda384ccc3c80": {
+			"parent": "cafe7278c8b91155",
+			"name": "DJ Table 2",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_covered_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_covered_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -6.1,
+							"y": 22.87,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.95,
+						"y": 0.92,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafec1245e099258": {
+			"parent": "cafe7278c8b91155",
+			"name": "DJ Table 3",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_covered_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/folding_furniture_a.template?/folding_table_covered_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -6.1,
+							"y": 24.87,
+							"z": 0
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.95,
+						"y": 0.92,
+						"z": 1
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9a2eb330544c": {
+			"parent": "cafe7278c8b91155",
+			"name": "Spotlight 1",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -5.2,
+							"y": 18.7,
+							"z": 4.7
+						}
+					}
+				},
+				"m_OnColor": {
+					"type": "SColorRGB",
+					"value": "#ff2020"
+				},
+				"m_SpotlightStartColor": {
+					"type": "SColorRGB",
+					"value": "#ff2020"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe0dd8c0e96f48": {
+			"parent": "cafe7278c8b91155",
+			"name": "Spotlight 2",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -4,
+							"y": 18.7,
+							"z": 4.7
+						}
+					}
+				},
+				"m_OnColor": {
+					"type": "SColorRGB",
+					"value": "#20ff30"
+				},
+				"m_SpotlightStartColor": {
+					"type": "SColorRGB",
+					"value": "#20ff30"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe3bb7b84bdd6a": {
+			"parent": "cafe7278c8b91155",
+			"name": "Spotlight 3",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -2.8,
+							"y": 18.7,
+							"z": 4.7
+						}
+					}
+				},
+				"m_OnColor": {
+					"type": "SColorRGB",
+					"value": "#2040ff"
+				},
+				"m_SpotlightStartColor": {
+					"type": "SColorRGB",
+					"value": "#2040ff"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeedd3bcc0c93d": {
+			"parent": "cafe7278c8b91155",
+			"name": "Spotlight 4",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": -5.2,
+							"y": 27.05,
+							"z": 4.7
+						}
+					}
+				},
+				"m_OnColor": {
+					"type": "SColorRGB",
+					"value": "#ffc010"
+				},
+				"m_SpotlightStartColor": {
+					"type": "SColorRGB",
+					"value": "#ffc010"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe340dcea18e76": {
+			"parent": "cafe7278c8b91155",
+			"name": "Spotlight 5",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": -4,
+							"y": 27.05,
+							"z": 4.7
+						}
+					}
+				},
+				"m_OnColor": {
+					"type": "SColorRGB",
+					"value": "#ff20c0"
+				},
+				"m_SpotlightStartColor": {
+					"type": "SColorRGB",
+					"value": "#ff20c0"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeeea96d324d21": {
+			"parent": "cafe7278c8b91155",
+			"name": "Spotlight 6",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/spotlight_moving_bright.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": -2.8,
+							"y": 27.05,
+							"z": 4.7
+						}
+					}
+				},
+				"m_OnColor": {
+					"type": "SColorRGB",
+					"value": "#10e0ff"
+				},
+				"m_SpotlightStartColor": {
+					"type": "SColorRGB",
+					"value": "#10e0ff"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
 					"postInit": true
 				}
 			}
@@ -27243,11 +28843,11 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": -90
 						},
 						"position": {
-							"x": -6.4,
-							"y": 27.2,
+							"x": -7.6,
+							"y": 25.6,
 							"z": 0
 						}
 					}
@@ -27278,566 +28878,6 @@
 			"events": {
 				"OnActTimeout": {
 					"Done": ["cafeb888193b7281"]
-				}
-			}
-		},
-		"cafee18bdddae366": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 01",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 139.0
-						},
-						"position": {
-							"x": -3.6,
-							"y": 20.2,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_A"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe809d9054e32d": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 02",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 122.0
-						},
-						"position": {
-							"x": -3.6,
-							"y": 21.9,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_E"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafeba5daa1edea5": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 03",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 97.0
-						},
-						"position": {
-							"x": -3.6,
-							"y": 23.6,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_B"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafea581aa895e05": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 04",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 68.0
-						},
-						"position": {
-							"x": -3.6,
-							"y": 25.3,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_F"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafecb0da1a82565": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 05",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 48.0
-						},
-						"position": {
-							"x": -3.6,
-							"y": 27,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_C"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafef7a9b8584780": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 06",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 123.0
-						},
-						"position": {
-							"x": -2.2,
-							"y": 21,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_D"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafece0fe67056ea": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 07",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 105.0
-						},
-						"position": {
-							"x": -2.2,
-							"y": 22.7,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_A"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe9a1c6f98dd2b": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 08",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 85.0
-						},
-						"position": {
-							"x": -2.2,
-							"y": 24.4,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_E"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafee9ff06b11e04": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 09",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 66.0
-						},
-						"position": {
-							"x": -2.2,
-							"y": 26.1,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_B"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafea91296b210f1": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 10",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 122.0
-						},
-						"position": {
-							"x": -0.8,
-							"y": 20.2,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_F"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafed9c77001cf94": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 11",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 109.0
-						},
-						"position": {
-							"x": -0.8,
-							"y": 21.9,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_C"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafecb29607bf1ed": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 12",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 94.0
-						},
-						"position": {
-							"x": -0.8,
-							"y": 23.6,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_D"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafe7f60d3befbfd": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 13",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 78.0
-						},
-						"position": {
-							"x": -0.8,
-							"y": 25.3,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_A"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
-				}
-			}
-		},
-		"cafeb634530d4a39": {
-			"parent": "cafe4384efba429c",
-			"name": "Dancer 14",
-			"factory": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/crowd/levels/s02_l01_flamingo.template?/crowdactivity_flamingo_1_actor.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 64.0
-						},
-						"position": {
-							"x": -0.8,
-							"y": 27,
-							"z": 0
-						}
-					}
-				},
-				"m_rCrowd": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe08ff60544f78"
-				},
-				"m_eIdleGait": {
-					"type": "EGait",
-					"value": "eGait_Dance_Rave_E"
-				},
-				"m_nPriority": {
-					"type": "uint8",
-					"value": 10
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "fffffffffffffffe",
-					"postInit": true
 				}
 			}
 		},
@@ -27872,7 +28912,7 @@
 				},
 				"m_nGroupSize": {
 					"type": "uint32",
-					"value": 14
+					"value": 32
 				},
 				"m_nIdleRatio": {
 					"type": "float32",
