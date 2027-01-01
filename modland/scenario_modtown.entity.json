@@ -13666,7 +13666,9 @@
 			},
 			"events": {
 				"OnStart": {
-					"Start": ["cafe107264f7b0f9"]
+					"Start": ["cafe9479003d80e7"],
+					"In": ["cafe1198f7eedc0e"],
+					"Abort": ["cafe7b6e2b37e105"]
 				},
 				"OnDone": {
 					"SetFalse": ["cafec4a5cd74ee3a"],
@@ -13683,6 +13685,51 @@
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["cafec4a5cd74ee3a"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe9479003d80e7": {
+			"parent": "cafe6f723fe79f37",
+			"name": "Answer Act",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_armsside.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_armsside.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 15,
+							"y": 0,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_IGNORE_POSITION"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_NONE"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe9f296ab81f92",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			}
@@ -26107,6 +26154,144 @@
 				}
 			}
 		},
+		"cafee1faffbfbf90": {
+			"parent": "abcd2f7d17f552be",
+			"name": "Telephone",
+			"factory": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/telephone_call.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/hitman_campaign_demo/setpieces.template?/telephone_call.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -1,
+							"y": 2.8,
+							"z": 0
+						}
+					}
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "abcd2f7d17f552be",
+					"postInit": true
+				}
+			},
+			"events": {
+				"Started": {
+					"SetTrue": ["cafec4a5cd74ee3a"],
+					"In": ["cafe7b6e2b37e105"]
+				}
+			},
+			"subsets": {
+				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe7b6e2b37e105": {
+			"parent": "abcd2f7d17f552be",
+			"name": "Nobody Answers",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 14000
+				}
+			},
+			"events": {
+				"Out": {
+					"ConversationDone": ["cafee1faffbfbf90"],
+					"SetFalse": ["cafec4a5cd74ee3a"]
+				}
+			}
+		},
+		"cafe1198f7eedc0e": {
+			"parent": "cafe6f723fe79f37",
+			"name": "Pick Up Delay",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 3000
+				}
+			},
+			"events": {
+				"Out": {
+					"Start": ["cafe75b8f6f8095e"]
+				}
+			}
+		},
+		"cafe75b8f6f8095e": {
+			"parent": "cafe6f723fe79f37",
+			"name": "47 Password",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/herooneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rCharacter": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe5ae4e9a1ab82",
+					"postInit": true
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/marrakech/6000_coup/6000_story/dr6186_47landlineolander.sweetdialog?/dr6186_47landlineolander_47_002.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Completed": {
+					"Start": ["cafe2dee2995cbe7"]
+				},
+				"Aborted": {
+					"Start": ["cafe2dee2995cbe7"]
+				}
+			}
+		},
+		"cafe2dee2995cbe7": {
+			"parent": "cafe6f723fe79f37",
+			"name": "Targetman Answer",
+			"factory": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/spsystem.template?/actoroneliner.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe1b8a665824e9",
+					"postInit": true
+				},
+				"m_bEnableDistanceCulling": {
+					"type": "bool",
+					"value": false
+				},
+				"m_pAudioEvent": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/golden/gecko/40000_story/dr40470_oppstyvsntmeetphone.sweetdialog?/dr40470_oppstyvsntmeetphone_gecko_marcusstuyvesant_m_004.sweetdialogitem].pc_dialogevent",
+						"type": "normal"
+					}
+				}
+			},
+			"events": {
+				"Completed": {
+					"ConversationDone": ["cafee1faffbfbf90"],
+					"Start": ["cafe107264f7b0f9"]
+				},
+				"Aborted": {
+					"ConversationDone": ["cafee1faffbfbf90"],
+					"Start": ["cafe107264f7b0f9"]
+				}
+			}
+		},
 		"cafeff8fcf4d45bc": {
 			"parent": "abcdf149c65432b4",
 			"name": "Room Light",
@@ -26379,102 +26564,6 @@
 					"type": "SEntityTemplateReference",
 					"value": "cafefddc0777a8b8",
 					"postInit": true
-				}
-			}
-		},
-		"cafe2affd6a00a88": {
-			"parent": "abcd655cfc023829",
-			"name": "Phone",
-			"factory": "[assembly:/_pro/environment/templates/props/electronics/mobile_phones_a.template?/phone_stationary_a_00.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/environment/templates/props/electronics/mobile_phones_a.template?/phone_stationary_a_00.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 180
-						},
-						"position": {
-							"x": -1,
-							"y": 2.8,
-							"z": 1
-						}
-					}
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "abcd2f7d17f552be",
-					"postInit": true
-				}
-			}
-		},
-		"cafe58db83ead7ca": {
-			"parent": "abcd4b7b3e7bd675",
-			"name": "Phone Interaction",
-			"factory": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/gamecore/setpiecehelpers.template?/setpiecehelpers_activator_singlepress.entitytemplate].pc_entityblueprint",
-			"properties": {
-				"m_mTransform": {
-					"type": "SMatrix43",
-					"value": {
-						"rotation": {
-							"x": 0,
-							"y": 0,
-							"z": 0
-						},
-						"position": {
-							"x": 0,
-							"y": 0,
-							"z": 0.1
-						}
-					}
-				},
-				"m_sId": {
-					"type": "ZGuid",
-					"value": "ffaf8e4f-7aba-4d78-a09b-9727a1a4c490"
-				},
-				"name_metricvalue": {
-					"type": "ZString",
-					"value": "CallSuperTargetman"
-				},
-				"m_rPromptTextResource": {
-					"type": "ZRuntimeResourceID",
-					"value": {
-						"id": "[assembly:/localization/hitman_campaign_demo/modtown.sweetmenutext?/prompt_call_super_targetman.sweetline].pc_sweetline",
-						"type": "normal"
-					}
-				},
-				"m_bRequiresHitmanFacing": {
-					"type": "bool",
-					"value": true
-				},
-				"m_bValueuseonce": {
-					"type": "bool",
-					"value": false
-				},
-				"m_bIsIllegal": {
-					"type": "bool",
-					"value": false
-				},
-				"m_fOverrideInteractionRangeValue": {
-					"type": "float32",
-					"value": 2
-				},
-				"m_bOverrideInteractionRange": {
-					"type": "bool",
-					"value": true
-				},
-				"m_eidParent": {
-					"type": "SEntityTemplateReference",
-					"value": "cafe2affd6a00a88",
-					"postInit": true
-				}
-			},
-			"events": {
-				"Completed": {
-					"SetTrue": ["cafec4a5cd74ee3a"]
 				}
 			}
 		}
