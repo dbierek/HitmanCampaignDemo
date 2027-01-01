@@ -1079,6 +1079,46 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 					}
 				},
 				{
+					Id: "3e8a51d7-c924-4b60-9f17-a2d05c6be843",
+					Name: "UI_CHALLENGES_MODTOWN_MOTORCYCLE_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/motorcycle.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_MOTORCYCLE_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_COMMUNITY",
+					Icon: "challenge_category_feats",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								exit_gate: {
+									Condition: {
+										"$eq": ["$Value.RepositoryId", "651168a0-7f7e-4135-8ebe-97b6ebe3f894"]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: ["story", "medium"],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
 					Id: "8ce20c4e-cc04-4182-b88a-1183d4894d72",
 					Name: "UI_CHALLENGES_MODTOWN_HAMMER_TIME_NAME",
 					ImageName: "images/campaign_demo/modtown/challenges/hammer_box.jpg",

@@ -170,6 +170,12 @@
 			"UI_CHALLENGES_MODTOWN_PHONE_DESC": {
 				"english": "Call Super Targetman with the phone in the house, and wait for him to arrive."
 			},
+			"UI_CHALLENGES_MODTOWN_MOTORCYCLE_NAME": {
+				"english": "Let's keep goin'!"
+			},
+			"UI_CHALLENGES_MODTOWN_MOTORCYCLE_DESC": {
+				"english": "Drive off the cliff on the motorcycle."
+			},
 			"UI_CHALLENGES_MODTOWN_POND_NAME": {
 				"english": "Sleeping with the Fishes"
 			},
