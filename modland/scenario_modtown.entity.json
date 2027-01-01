@@ -22143,6 +22143,15 @@
 					"type": "ZGuid",
 					"value": "368d2b8c-9790-4b04-8122-28dc22c54967"
 				},
+				"m_bActionHasValidDisguise": {
+					"type": "bool",
+					"value": true
+				},
+				"m_aConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafede686d4d4a58", "cafeabf7ba69fa84"],
+					"postInit": true
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe321837bf394e",
@@ -22151,6 +22160,11 @@
 			},
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"]
+			},
+			"events": {
+				"HasBeenPoisoned": {
+					"SetFalse": ["cafeabf7ba69fa84"]
+				}
 			}
 		},
 		"cafe3486a79b1fc7": {
@@ -29081,6 +29095,11 @@
 							"ref": "cafe7785ddcd67e2",
 							"externalScene": null,
 							"exposedEntity": "LegalKeywords"
+						},
+						{
+							"ref": "cafe17065aecff0e",
+							"externalScene": null,
+							"exposedEntity": "LegalKeywords"
 						}
 					],
 					"postInit": true
@@ -30604,6 +30623,11 @@
 					"type": "bool",
 					"value": true
 				},
+				"m_aConditions": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafede686d4d4a58", "cafe30c0117db1f1"],
+					"postInit": true
+				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafe6b0a342ebe40",
@@ -30612,6 +30636,11 @@
 			},
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"]
+			},
+			"events": {
+				"HasBeenPoisoned": {
+					"SetFalse": ["cafe30c0117db1f1"]
+				}
 			}
 		},
 		"cafe3aa77bdff29d": {
@@ -30711,6 +30740,47 @@
 			},
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafede686d4d4a58": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "47 Is Dressed as a Server",
+			"factory": "[modules:/zherokeywordcondition.class].pc_entitytype",
+			"blueprint": "[modules:/zherokeywordcondition.class].pc_entityblueprint",
+			"properties": {
+				"m_rRequirements": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef2f03647beaf",
+					"postInit": true
+				},
+				"m_bShouldSubscribeItemEvents": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafeabf7ba69fa84": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Lunch Is Not Poisoned Yet",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
+			}
+		},
+		"cafe30c0117db1f1": {
+			"parent": "abcd4b7b3e7bd675",
+			"name": "Whiskey Is Not Poisoned Yet",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_bValue": {
+					"type": "bool",
+					"value": true
+				}
 			}
 		},
 		"cafee1faffbfbf90": {
