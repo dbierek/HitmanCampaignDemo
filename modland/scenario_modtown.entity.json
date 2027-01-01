@@ -23367,6 +23367,18 @@
 				}
 			}
 		},
+		"cafe0e48772f3b8e": {
+			"parent": "cafeab7fe5476928",
+			"name": "Level Ledges",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
+		"cafe2c3ac6aa3dfe": {
+			"parent": "abcd5e509cf0ca65",
+			"name": "Tower",
+			"factory": "[modules:/zentity.class].pc_entitytype",
+			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
+		},
 		"cafe07621317f247": {
 			"parent": "abcd4b7b3e7bd675",
 			"name": "Street Bin",
@@ -23443,6 +23455,2579 @@
 			},
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe3e9f5efff475": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 1 West",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 21.135,
+							"y": 15.5,
+							"z": 1
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 10.6,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeddfd1b2073cf": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 1 North A",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 23.2,
+							"y": 20.865,
+							"z": 1
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafec3900327597f": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 1 North B",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 33.2,
+							"y": 20.865,
+							"z": 1
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 9.2,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafefee1bfd63a64": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 2 North",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 29.5,
+							"y": 9.865,
+							"z": 2
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 16.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe86eabfb9b00f": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 2 West",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 21.135,
+							"y": 0,
+							"z": 2
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 19.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9a9ea8c67d88": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 3 West",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 38.135,
+							"y": 0,
+							"z": 3
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 19.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe417c7b66f573": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Step 4 West",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 47.135,
+							"y": 0,
+							"z": 4
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 19.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe08d527e09183": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Ledge 3 South",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 42.5,
+							"y": -9.865,
+							"z": 3
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 8.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAnchorEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2f5291cdfded": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Ledge 4 South",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 57,
+							"y": -9.865,
+							"z": 4
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 19.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAnchorEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafef4dcb3f143d0": {
+			"parent": "cafe0e48772f3b8e",
+			"name": "Ledge 4 East",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 66.865,
+							"y": 0,
+							"z": 4
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 19.4,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAnchorEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafeb0cd45f1a928": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 1",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 1.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafed85ddd117270": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 2",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 2.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe86a43c5edacf": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 3",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 4.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe7a22c1bd8f0e": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 4",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 5.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeea350d0b6274": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 5",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 7.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5bf47f417263": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 6",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 8.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafee6c4cc0874ed": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 7",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 10.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe74cb3285b19e": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 8",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 11.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe80dfde4ac016": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 9",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 13.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe9f81bbe32173": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 10",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 14.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafefbd3d54dac64": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 11",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 16.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5269c8be1a50": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 12",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 17.5
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeba5a76c06257": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe 13",
+			"factory": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/pipes/pipes_tileset_a.template?/pipe_d10_steel_straight_150cm_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 19.0
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeab108c732b6c": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Pipe Climb",
+			"factory": "[modules:/zguidedrainpipe.class].pc_entitytype",
+			"blueprint": "[modules:/zguidedrainpipe.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 38.34,
+							"y": -16,
+							"z": 0
+						}
+					}
+				},
+				"m_nNumSteps": {
+					"type": "int32",
+					"value": 34
+				},
+				"m_bBottomEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bTopEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5cde160fa377": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Ledge",
+			"factory": "[modules:/zguideledge.class].pc_entitytype",
+			"blueprint": "[modules:/zguideledge.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.865,
+							"y": -14.6,
+							"z": 19
+						}
+					}
+				},
+				"m_vSize": {
+					"type": "SVector2",
+					"value": {
+						"x": 2.2,
+						"y": 1
+					}
+				},
+				"m_bCanMountBothSides": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountableFromBottom": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountableFromTop": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWalkable": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanHang": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowDropDown": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAllowJumpToLedgeLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bAllowJumpToLedgeRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bCanStandOnLedge": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bMountDismountLeft": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bMountDismountRight": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bGrabNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bKickNPCEnabled": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bIllegal": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bAnchorEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe3fa8efb9a00b": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall North 1",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 22.417,
+							"y": -10.16,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5490d786c7c6": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall North 2",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 25.25,
+							"y": -10.16,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe40099819becf": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall North 3",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 28.083,
+							"y": -10.16,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe60f05ee609f7": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall North 4",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 30.917,
+							"y": -10.16,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe2ac39c5abdff": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall North 5",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 33.75,
+							"y": -10.16,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe674abdd08750": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall North 6",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 36.583,
+							"y": -10.16,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafefe650721d304": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall South 1",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 22.417,
+							"y": -29.84,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe754bc485faf9": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall South 2",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 25.25,
+							"y": -29.84,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe3deb8ed6f4c8": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall South 3",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 28.083,
+							"y": -29.84,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafebd26774032b1": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall South 4",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 30.917,
+							"y": -29.84,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe24ec0cfd5335": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall South 5",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 33.75,
+							"y": -29.84,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe06664406c20d": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall South 6",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 36.583,
+							"y": -29.84,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.944,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe1abd36976db1": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall West 1",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.16,
+							"y": -28.083,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.078,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeff3f094a6740": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall West 2",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.16,
+							"y": -24.85,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.078,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8dedd49a7272": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall West 3",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.16,
+							"y": -21.617,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.078,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe48ab76501a7b": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall West 4",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.16,
+							"y": -18.383,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.078,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafecb2c5c91c39c": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall West 5",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.16,
+							"y": -15.15,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.078,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafeaba793799991": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall West 6",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.16,
+							"y": -11.917,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.078,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafec4ec7913ceb3": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall East A 1",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.84,
+							"y": -28.3,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.933,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8312ed532900": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall East A 2",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.84,
+							"y": -25.5,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.933,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafec1def0238de9": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall East A 3",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.84,
+							"y": -22.7,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.933,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafed33949a4bc52": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall East A 4",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.84,
+							"y": -19.9,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.933,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8cf05b661b12": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall East A 5",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.84,
+							"y": -17.1,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.933,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafed4cfaaaf18ec": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Wall East B 1",
+			"factory": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/covers/concrete_barriers_a.template?/concrete_barrier_c_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 37.84,
+							"y": -11.9,
+							"z": 19
+						}
+					}
+				},
+				"m_PrimitiveScale": {
+					"type": "SVector3",
+					"value": {
+						"x": 1.033,
+						"y": 0.5,
+						"z": 0.9
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafea65ffb6b10b6": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Cover North",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 29.5,
+							"y": -10.27,
+							"z": 19
+						}
+					}
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 16
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eLowCover"
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6b54b43d2ca3": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Cover South",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 29.5,
+							"y": -29.73,
+							"z": 19
+						}
+					}
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 16
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eLowCover"
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe07f9bd267309": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Cover West",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 21.27,
+							"y": -20,
+							"z": 19
+						}
+					}
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 19
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eLowCover"
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe54db20d380e2": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Cover East",
+			"factory": "[modules:/zcoverplane.class].pc_entitytype",
+			"blueprint": "[modules:/zcoverplane.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": 37.73,
+							"y": -22.7,
+							"z": 19
+						}
+					}
+				},
+				"m_fCoverLength": {
+					"type": "float32",
+					"value": 13.4
+				},
+				"m_fCoverDepth": {
+					"type": "float32",
+					"value": 0
+				},
+				"m_eCoverType": {
+					"type": "ZCoverPlane.ECoverType",
+					"value": "eCoverOnly"
+				},
+				"m_eCoverSize": {
+					"type": "ZCoverPlane.ECoverSize",
+					"value": "eLowCover"
+				},
+				"m_bCornerLeftEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bCornerRightEnabled": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCUseCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bNPCShootOverCover": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bWindowCover": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafee7e7c98f619a": {
+			"parent": "cafe2c3ac6aa3dfe",
+			"name": "Tower Table",
+			"factory": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/furniture/antique_furniture_a.template?/medieval_oak_desk_a.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 31.5,
+							"y": -25,
+							"z": 19
+						}
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
 			}
 		},
 		"cafeff8fcf4d45bc": {
