@@ -13776,9 +13776,7 @@
 			},
 			"events": {
 				"OnStart": {
-					"Start": ["cafe9479003d80e7"],
-					"In": ["cafe1198f7eedc0e"],
-					"Abort": ["cafe7b6e2b37e105"]
+					"Start": ["cafe9479003d80e7"]
 				},
 				"OnDone": {
 					"SetFalse": ["cafec4a5cd74ee3a"],
@@ -30764,13 +30762,14 @@
 			"properties": {
 				"Delay time (ms)": {
 					"type": "int32",
-					"value": 14000
+					"value": 20000
 				}
 			},
 			"events": {
 				"Out": {
 					"ConversationDone": ["cafee1faffbfbf90"],
-					"SetFalse": ["cafec4a5cd74ee3a"]
+					"SetFalse": ["cafec4a5cd74ee3a"],
+					"Done": ["cafe381f78693a0b", "cafe3daf6b18d77e"]
 				}
 			}
 		},
@@ -30782,7 +30781,7 @@
 			"properties": {
 				"Delay time (ms)": {
 					"type": "int32",
-					"value": 3000
+					"value": 800
 				}
 			},
 			"events": {
@@ -30812,10 +30811,12 @@
 			},
 			"events": {
 				"Completed": {
-					"Start": ["cafe2dee2995cbe7"]
+					"Start": ["cafe2dee2995cbe7"],
+					"In": ["cafe278ba88b851a"]
 				},
 				"Aborted": {
-					"Start": ["cafe2dee2995cbe7"]
+					"Start": ["cafe2dee2995cbe7"],
+					"In": ["cafe278ba88b851a"]
 				}
 			}
 		},
@@ -30841,13 +30842,46 @@
 						"type": "normal"
 					}
 				}
+			}
+		},
+		"cafefd161e8deb79": {
+			"parent": "cafe6f723fe79f37",
+			"name": "Targetman Is on the Phone",
+			"factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_operation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aValues": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						{
+							"ref": "cafe9479003d80e7",
+							"externalScene": null,
+							"exposedEntity": "IsTalking"
+						}
+					],
+					"postInit": true
+				}
 			},
 			"events": {
-				"Completed": {
-					"ConversationDone": ["cafee1faffbfbf90"],
-					"Start": ["cafe107264f7b0f9"]
-				},
-				"Aborted": {
+				"OnTrue": {
+					"In": ["cafe1198f7eedc0e"],
+					"Abort": ["cafe7b6e2b37e105"]
+				}
+			}
+		},
+		"cafe278ba88b851a": {
+			"parent": "cafe6f723fe79f37",
+			"name": "Answer Time",
+			"factory": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/logic.template?/timersimple.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"Delay time (ms)": {
+					"type": "int32",
+					"value": 2500
+				}
+			},
+			"events": {
+				"Out": {
 					"ConversationDone": ["cafee1faffbfbf90"],
 					"Start": ["cafe107264f7b0f9"]
 				}
