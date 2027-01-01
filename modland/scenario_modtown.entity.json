@@ -28925,6 +28925,185 @@
 				}
 			}
 		},
+		"cafe01c811d4cc00": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Talkers Volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 5.6,
+							"y": 24,
+							"z": 1.25
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 5,
+						"y": 9,
+						"z": 2.5
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe337d78e37f36": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Talkers Area",
+			"factory": "[modules:/zaiareaentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaiareaentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rParentArea": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe30b5c77f6088",
+					"postInit": true
+				},
+				"m_aAreaVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe01c811d4cc00"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe49a905cfc29e": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Walkers Volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 1.4,
+							"y": 23.5,
+							"z": 1.25
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 2.6,
+						"y": 15,
+						"z": 2.5
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe8ff7a09ec602": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Walkers Area",
+			"factory": "[modules:/zaiareaentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaiareaentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rParentArea": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe30b5c77f6088",
+					"postInit": true
+				},
+				"m_aAreaVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe49a905cfc29e"],
+					"postInit": true
+				}
+			}
+		},
+		"cafe36250951449d": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Dance Floor Volume",
+			"factory": "[modules:/zboxvolumeentity.class].pc_entitytype",
+			"blueprint": "[modules:/zboxvolumeentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": -2.2,
+							"y": 23.6,
+							"z": 1.25
+						}
+					}
+				},
+				"m_vGlobalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 4.6,
+						"y": 9,
+						"z": 2.5
+					}
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafebf2521953faf": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Dance Floor Area",
+			"factory": "[modules:/zaiareaentity.class].pc_entitytype",
+			"blueprint": "[modules:/zaiareaentity.class].pc_entityblueprint",
+			"properties": {
+				"m_rParentArea": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe30b5c77f6088",
+					"postInit": true
+				},
+				"m_aAreaVolumes": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe36250951449d"],
+					"postInit": true
+				}
+			}
+		},
+		"cafebd0797f85521": {
+			"parent": "cafeb26afa7daaf2",
+			"name": "Blend In Crowd",
+			"factory": "[modules:/zcrowdlvacontextentity.class].pc_entitytype",
+			"blueprint": "[modules:/zcrowdlvacontextentity.class].pc_entityblueprint",
+			"properties": {
+				"m_AIAreas": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": [
+						"cafe337d78e37f36",
+						"cafe8ff7a09ec602",
+						"cafebf2521953faf"
+					],
+					"postInit": true
+				}
+			}
+		},
 		"cafef2b2cbdacdbc": {
 			"parent": "cafe5731aa135c11",
 			"name": "Level Music Collector",
