@@ -155,5 +155,105 @@
 		"Category": "",
 		"ImageTransparent": "",
 		"TokenID": "TOKEN_OUTFIT_HERO_SUPER_SIDEKICK"
+	},
+	"5d1c6a52-7b0f-4c39-9e0e-3f6a8b21d9c4": {
+		"CanBeDropped": false,
+		"CarryAnimSetType": "EAST_TRAY",
+		"CheatSpawnGroup_Everything": false,
+		"CommonName": "Drinks Tray",
+		"Description": "bull_questitems_bergdrugs_desc",
+		"EnablePickUpOnRelease": false,
+		"EquipAbility": "EA_CANNOT_BE_EQUIPPED",
+		"HolsterAbility": "eHolsterQuestStorage",
+		"HudIcon": "11359856172762702",
+		"Image": "images/unlockables/item_perspective_49c5edfa-bd1c-4914-8368-bac3b65becf1_0.jpg",
+		"InventoryCategoryIcon": "poison",
+		"InventoryCategoryName": "poison",
+		"IsCheckedWhenFrisked": false,
+		"ItemHandsCoverAnimLayer": "IH_ONEHANDED",
+		"ItemHandsIdle": "IH_ONEHANDED",
+		"ItemHandsUse": "IH_TWOHANDED",
+		"ItemType": "eOther_GenericPickup",
+		"MugshotTransformation": "0.4226182, -0.9063078, 0, 0.9063078, 0.4226182, 0, 0, 0, 0.9999999, 0, 0, 0",
+		"Name_LOC": "bull_questitems_bergdrugs_title",
+		"OnlineTraits": [
+			"questitem"
+		],
+		"Runtime": "56436787964467618",
+		"Title": "Drinks Tray",
+		"AdditionalKeywords": [
+			""
+		],
+		"AIPerceptibleOnRelease": false,
+		"AppliedModifiers": [
+			"00000000-0000-0000-0000-000000000000"
+		],
+		"CanPistolWhip": false,
+		"CheatGroup": "eCGNone",
+		"CheatSpawnGroup_Keys": false,
+		"CheatSpawnGroup_Standard": false,
+		"CheatSpawnGroup_Tools": false,
+		"DetectShots": false,
+		"DisplayItemCategoryOnlineTraitsIndex": 0.0,
+		"ForbidCloseCombat": false,
+		"GripAnimType": "IGT_Suitcase",
+		"HarmlessImpact": false,
+		"HitmanCanConceal": false,
+		"InteractionTimeMultiplier": 1.0,
+		"IsCoin": false,
+		"IsExplosive": false,
+		"IsPerceivedAsWeapon": false,
+		"ItemImpactForce": 0.0,
+		"ItemImpactUpkick": 0.0,
+		"ItemSize": "ITEMSIZE_SMALL",
+		"KillItemCategoryOnlineTraitsIndex": 0.0,
+		"KinematicWhileCarried": false,
+		"LocaKey": "",
+		"MainAnimSetType": "EAST_UNDEFINED",
+		"ModifierSlot1": [
+			"00000000-0000-0000-0000-000000000000"
+		],
+		"ModifierSlot2": [
+			"00000000-0000-0000-0000-000000000000"
+		],
+		"ModifierSlot3": [
+			"00000000-0000-0000-0000-000000000000"
+		],
+		"ModifierSlot4": [
+			"00000000-0000-0000-0000-000000000000"
+		],
+		"ModifierSlot5": [
+			"00000000-0000-0000-0000-000000000000"
+		],
+		"MugshotIsTransparent": false,
+		"NeverInvestigateDistractions": false,
+		"PlaceableType": "PLACEABLE_NOT",
+		"PlacementOrientToHM": true,
+		"PlacementUseHitNormal": true,
+		"RagdollImpactForce": 0.0,
+		"RagdollImpactUpkick": 0.0,
+		"RecognizableByCivilians": true,
+		"SpawnKinematic": false,
+		"Stackable": false,
+		"SupportItem": "00000000-0000-0000-0000-000000000000",
+		"ThrownCollisionLoudness": "eLoudness_Default",
+		"ThrowType": "THROW_NONE",
+		"ThrowVelocity": 50.0,
+		"TokenID": "",
+		"UseFakePutDownPhysics": false,
+		"ActionRewardType": "AR_None",
+		"AmmoItem": "00000000-0000-0000-0000-000000000000",
+		"CompareItem": "00000000-0000-0000-0000-000000000000",
+		"EnablePickUpOnSpawn": true,
+		"EnablePickUpOnThrowRelease": true,
+		"ItemHUDType": "EIHT_None",
+		"MeleeDamageBehavior": "EIMDB_Undefined",
+		"OverrideItemThrowRotation": false,
+		"PoisonType": "POISONTYPE_NONE",
+		"RagdollImpactForceGlobal": 0.0,
+		"RagdollImpactUpkickGlobal": 0.0,
+		"Rarity": "ITEMRARITY_COMMON",
+		"ReverseItemThrowRotationDirection": false,
+		"ThrowImpactVisualRadius": 1.4
 	}
 }

@@ -1232,6 +1232,127 @@
 					"value": ["d1f8679412c94624"]
 				}
 			}
+		},
+		"24af222c23ebdedc": {
+			"parent": "fffffffffffffffe",
+			"name": "Llama_Worker_Waiter_M",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "cac0081e-9eb0-4fbf-ba23-70c2815f0874"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "6736fcbbd3e73209",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianeMale"
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Llama_Worker_Waiter_M"
+				},
+				"m_sTitle": {
+					"type": "ZString",
+					"value": "Server"
+				},
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3,
+						"m_fFaceDamageMultiplier": 3,
+						"m_fArmDamageMultiplier": 1,
+						"m_fLArmDamageScalar": 0,
+						"m_fRArmDamageScalar": 0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0,
+						"m_fRHandDamageScalar": 0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0,
+						"m_fRLegDamageScalar": 0,
+						"m_fTorsoDamageMultiplier": 1,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_skunk.sweetmenutext?/outfits_skunk_worker_server_m_pro108106_name_5d19c9f8-7df2-4113-b81d-b32d5e231717.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_elegant.sweetmenutext?/outfits_elegant_worker_waiter_m_desc_cac0081e-9eb0-4fbf-ba23-70c2815f0874.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_LEATHER"
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": [
+						"eAVV_LLAMA_WAITER_M06",
+						"eAVV_LLAMA_WAITER_M07",
+						"eAVV_LLAMA_WAITER_M11"
+					]
+				},
+				"m_eOutfitAICategory": {
+					"type": "EOutfitAICategory",
+					"value": "OAC_Fallback"
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["39bdd54dc333bbff"]
+				}
+			}
+		},
+		"39bdd54dc333bbff": {
+			"parent": "24af222c23ebdedc",
+			"name": "CHARSET_Llama_Worker_Waiter_M",
+			"factory": "[assembly:/_pro/characters/templates/llama/char_llama_workers.template?/charset_llama_worker_waiter_m.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/llama/char_llama_workers.template?/charset_llama_worker_waiter_m.entitytemplate].pc_entityblueprint"
+		},
+		"b1fcd9315717277c": {
+			"parent": "24af222c23ebdedc",
+			"name": "Prof_Elegant_Waiter",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_elegant_waiter.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_elegant_waiter.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["24af222c23ebdedc"]
+				}
+			}
+		},
+		"214aab752e8cf0e6": {
+			"parent": "24af222c23ebdedc",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["24af222c23ebdedc"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],

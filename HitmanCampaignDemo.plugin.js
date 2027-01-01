@@ -928,6 +928,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 								"a745ca17-3a7e-4c15-8219-6a5d6245ac7f",
 								"f0a52fef-608a-4fa8-9fd6-bd5c15506188",
 								"ac636da9-fd3a-4019-816a-6333e0c4298e",
+								"cac0081e-9eb0-4fbf-ba23-70c2815f0874",
 								"3c06f6f8-e682-42bb-b1fc-768d25f9eb4d"
 							]
 						},
