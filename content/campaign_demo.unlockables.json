@@ -177,6 +177,27 @@
 		},
 		"Rarity": "common"
 	},
+	"TOKEN_OUTFIT_HERO_SUPER_TARGETMAN": {
+		"Guid": "2a9d5e71-0b64-4c8f-b3e7-96f1a4d7c058",
+		"Type": "disguise",
+		"Subtype": "classic",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 4,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"IsConsumable": false,
+			"RepositoryId": "e4b6a0d2-7c35-4f18-9a6e-52d8c1f3b907",
+			"OrderIndex": 22
+		},
+		"Rarity": "common"
+	},
 	"STARTING_LOCATION_MODTOWN_DJ": {
 		"Guid": "a311a4e5-a93a-4a4a-be7f-ce007d413f68",
 		"Type": "access",

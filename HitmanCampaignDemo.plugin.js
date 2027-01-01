@@ -1895,7 +1895,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 	controller.masteryService.registerMasteryData({
 		LocationId: "LOCATION_PARENT_MODLANDIA",
 		GameVersions: ["h3"],
-		MaxLevel: 9,
+		MaxLevel: 10,
 		XpPerLevel: 4500,
 		HideProgression: false,
 		Drops: [
@@ -1930,6 +1930,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 			{
 				Id: "AGENCYPICKUP_MODTOWN_TOWER",
 				Level: 9
+			},
+			{
+				Id: "TOKEN_OUTFIT_HERO_SUPER_TARGETMAN",
+				Level: 10
 			}
 		]
 	})
