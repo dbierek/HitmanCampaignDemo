@@ -42,6 +42,7 @@
 		"[assembly:/_pro/hitman_campaign_demo/setpieces.template?/item_locker_unlocked.entitytemplate].pc_entitytype",
 		"[assembly:/_pro/hitman_campaign_demo/setpieces.template?/item_locker_unlocked.entitytemplate].pc_entityblueprint",
 		"[assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/maps/scene_modtown/scene_modtown.swf].pc_swf",
+		"[assembly:/animations/hitman_campaign_demo/47_motorcycle_ride.mjba].pc_mjba",
 		"[assembly:/_pro/characters/templates/hitman_campaign_demo/charset_agent47_super_sidekick.entitytemplate].pc_entityblueprint",
 		"[assembly:/_pro/characters/templates/hitman_campaign_demo/charset_agent47_super_sidekick.entitytemplate].pc_entitytemplate",
 		"[assembly:/_pro/characters/templates/hitman_campaign_demo/outfit_agent47_super_sidekick_heroa_v0.entitytemplate].pc_entityblueprint",

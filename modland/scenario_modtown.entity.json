@@ -14574,8 +14574,8 @@
 					"type": "ZCurve",
 					"value": {
 						"data": [
-							[0, -7.63, 0, 0, 0, 0, 0, -7.63],
-							[1, -7.63, 0, 0, 0, 0, 0, -7.63]
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
 						]
 					}
 				},
@@ -14601,8 +14601,8 @@
 					"type": "ZCurve",
 					"value": {
 						"data": [
-							[0, 14, 0, 0, 0, 0, 0, 14],
-							[1, 14, 0, 0, 0, 0, 0, 14]
+							[0, 0, 0, 0, 0, 0, 0, 0],
+							[1, 0, 0, 0, 0, 0, 0, 0]
 						]
 					}
 				},
@@ -14659,7 +14659,7 @@
 				"m_animationResourceID": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "0080FEB7742A15E1",
+						"id": "[assembly:/animations/hitman_campaign_demo/47_motorcycle_ride.mjba].pc_mjba",
 						"type": "normal"
 					}
 				}
