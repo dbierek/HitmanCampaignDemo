@@ -4572,8 +4572,8 @@
 		"cafe0e9c561d51ac": {
 			"parent": "cafe3f976b994c88",
 			"name": "Loop Act 1",
-			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entitytype",
-			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_phone_text.entitytemplate].pc_entityblueprint",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_mirror_macho.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_mirror_macho.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
@@ -4585,7 +4585,7 @@
 						},
 						"position": {
 							"x": 15,
-							"y": -6.4,
+							"y": -6.1,
 							"z": 0
 						}
 					}
@@ -23455,6 +23455,83 @@
 			},
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"]
+			}
+		},
+		"cafe85a6c104631c": {
+			"parent": "cafe09eabf908694",
+			"name": "Mirror",
+			"factory": "[assembly:/_pro/environment/templates/props/decorative/mirrors_a.template?/mirror_marrakesh_a_00.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/environment/templates/props/decorative/mirrors_a.template?/mirror_marrakesh_a_00.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 15,
+							"y": -4.24,
+							"z": 1.15
+						}
+					}
+				},
+				"Mirror": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee8e54db596be",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafee8e54db596be": {
+			"parent": "cafe85a6c104631c",
+			"name": "Mirror Reflection",
+			"factory": "[modules:/zmirrorentity.class].pc_entitytype",
+			"blueprint": "[modules:/zmirrorentity.class].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": -90,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 15,
+							"y": -4.28,
+							"z": 1.885
+						}
+					}
+				},
+				"m_vPortalSize": {
+					"type": "SVector3",
+					"value": {
+						"x": 0.66,
+						"y": 1.02,
+						"z": 1
+					}
+				},
+				"m_fDrawDistance": {
+					"type": "float32",
+					"value": 20
+				},
+				"m_bVisible": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
 			}
 		},
 		"cafe3e9f5efff475": {
