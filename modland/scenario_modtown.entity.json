@@ -14143,6 +14143,131 @@
 				}
 			}
 		},
+		"cafe40ccf8507d7d": {
+			"parent": "abcd7f3d8a81df6a",
+			"name": "At the DJ Booth",
+			"factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": -90
+						},
+						"position": {
+							"x": -6.87,
+							"y": 24.2,
+							"z": 0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "42a8637a-2c12-4a2e-bbd4-592f26544dda"
+				},
+				"m_bDefaultHeroSpawn": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bPreferredHeroSpawn": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnSpawn": {
+					"EnterSafeZoneNoAnim": ["cafecdba8f5f9e8f"]
+				}
+			}
+		},
+		"cafe7c0603d38e94": {
+			"parent": "abcd7f3d8a81df6a",
+			"name": "On the Tower",
+			"factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 29.5,
+							"y": -20,
+							"z": 19
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "9bf4ef85-36bc-4f75-bf7a-de5db72bef34"
+				},
+				"m_bDefaultHeroSpawn": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bPreferredHeroSpawn": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
+		"cafe6c113a6ae74f": {
+			"parent": "abcd7f3d8a81df6a",
+			"name": "In the Guardhouse",
+			"factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 180
+						},
+						"position": {
+							"x": 51.8,
+							"y": -32,
+							"z": 0
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "e49f8910-01e8-430a-8c14-01f3a11cdbce"
+				},
+				"m_bDefaultHeroSpawn": {
+					"type": "bool",
+					"value": false
+				},
+				"m_bPreferredHeroSpawn": {
+					"type": "bool",
+					"value": false
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			}
+		},
 		"cafeff22d3406ce0": {
 			"parent": "abcd7f3d8a81df6a",
 			"name": "Inside the House",
@@ -26267,6 +26392,42 @@
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
 					"value": "cafed3731ff6ee59",
+					"postInit": true
+				}
+			}
+		},
+		"cafe4c683122306f": {
+			"parent": "abcdfa9777639270",
+			"name": "Tower Stash",
+			"factory": "[assembly:/_pro/design/setpieces/setpieces_agencypickups.template?/setpiece_agencypickup_briefcase.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/setpieces/setpieces_agencypickups.template?/setpiece_agencypickup_briefcase.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 27.5,
+							"y": -25,
+							"z": 19
+						}
+					}
+				},
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "f9a519eb-22f4-443d-b0af-1a613247bdac"
+				},
+				"m_eRoomBehaviour": {
+					"type": "ZSpatialEntity.ERoomBehaviour",
+					"value": "ROOM_DYNAMIC"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
 					"postInit": true
 				}
 			}

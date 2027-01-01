@@ -44,7 +44,9 @@
 			"RequiredResources": [
 				"[assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity].entitytemplate"
 			],
-			"Entitlements": ["H1_LEGACY_STANDARD"]
+			"Entitlements": [
+				"H1_LEGACY_STANDARD"
+			]
 		}
 	},
 	"LOCATION_MODTOWN": {
@@ -76,7 +78,9 @@
 			"RequiredResources": [
 				"[assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity].entitytemplate"
 			],
-			"Entitlements": ["H1_LEGACY_EXPANSION"]
+			"Entitlements": [
+				"H1_LEGACY_EXPANSION"
+			]
 		}
 	},
 	"STARTING_LOCATION_OUTSIDE": {
@@ -170,6 +174,101 @@
 			"IsConsumable": false,
 			"RepositoryId": "b39a3c77-a41c-4c6a-901f-3df8a77d522f",
 			"OrderIndex": 21
+		},
+		"Rarity": "common"
+	},
+	"STARTING_LOCATION_MODTOWN_DJ": {
+		"Guid": "a311a4e5-a93a-4a4a-be7f-ce007d413f68",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "42a8637a-2c12-4a2e-bbd4-592f26544dda",
+			"Equip": [
+				"TOKEN_OUTFIT_FOX_WORKER_DJ"
+			],
+			"UnlockOrder": 6
+		}
+	},
+	"STARTING_LOCATION_MODTOWN_TOWER": {
+		"Guid": "6ab97d1b-10a8-46ee-807b-9d673f9868b6",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "9bf4ef85-36bc-4f75-bf7a-de5db72bef34",
+			"Equip": [],
+			"UnlockOrder": 7
+		}
+	},
+	"STARTING_LOCATION_MODTOWN_GUARDHOUSE": {
+		"Guid": "6cca4136-1ec7-4596-aa56-b24b6800e9b3",
+		"Type": "access",
+		"Subtype": "startinglocation",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "e49f8910-01e8-430a-8c14-01f3a11cdbce",
+			"Equip": [
+				"TOKEN_OUTFIT_MODTOWN_GUARD"
+			],
+			"UnlockOrder": 9
+		}
+	},
+	"AGENCYPICKUP_MODTOWN_TOWER": {
+		"Guid": "253dd6af-8e74-4d99-a238-15a3bcb377ab",
+		"Type": "agencypickup",
+		"Subtype": "large",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Location": "LOCATION_PARENT_MODLANDIA",
+			"RepositoryId": "f9a519eb-22f4-443d-b0af-1a613247bdac",
+			"UnlockOrder": 8
+		}
+	},
+	"TOKEN_OUTFIT_MODTOWN_GUARD": {
+		"Guid": "204d2d8e-fdaa-46eb-a85f-67a651a109f1",
+		"Type": "disguise",
+		"Subtype": "disguise",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 1,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"RepositoryId": "f0a52fef-608a-4fa8-9fd6-bd5c15506188",
+			"OrderIndex": 600
 		},
 		"Rarity": "common"
 	}

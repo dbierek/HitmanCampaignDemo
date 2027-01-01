@@ -305,7 +305,10 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 			Entrances: [
 				"0cd9e0da-774d-4dd5-adb2-a45d31416cad",
 				"a8a37fb5-9c42-4181-ab1e-034eade2e583",
-				"dbdc4087-4c09-4e32-b6f5-571c875f3900"
+				"dbdc4087-4c09-4e32-b6f5-571c875f3900",
+				"42a8637a-2c12-4a2e-bbd4-592f26544dda",
+				"9bf4ef85-36bc-4f75-bf7a-de5db72bef34",
+				"e49f8910-01e8-430a-8c14-01f3a11cdbce"
 			],
 			GameChangers: [],
 			GameChangerReferences: []
@@ -335,11 +338,14 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 	] = [
 		"0cd9e0da-774d-4dd5-adb2-a45d31416cad",
 		"a8a37fb5-9c42-4181-ab1e-034eade2e583",
-		"dbdc4087-4c09-4e32-b6f5-571c875f3900"
+		"dbdc4087-4c09-4e32-b6f5-571c875f3900",
+		"42a8637a-2c12-4a2e-bbd4-592f26544dda",
+		"9bf4ef85-36bc-4f75-bf7a-de5db72bef34",
+		"e49f8910-01e8-430a-8c14-01f3a11cdbce"
 	]
 	controller.configManager.configs["AgencyPickups"][
 		"assembly:/_pro/scenes/missions/hitman_campaign_demo/mission_modtown/scene_modtown.entity"
-	] = ["788279a8-bd71-4c9c-b257-ffd7ecbf2b19"]
+	] = ["788279a8-bd71-4c9c-b257-ffd7ecbf2b19", "f9a519eb-22f4-443d-b0af-1a613247bdac"]
 
 	const modtownChallenges = [
 		{
@@ -483,6 +489,57 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 											},
 											{
 												"$eq": ["$Value.KillItemRepositoryId", "356b016c-fdb3-47d3-913c-3973e6a5a8cf"]
+											}
+										]
+									},
+									Transition: "Success"
+								}
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"medium",
+						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				},
+				{
+					Id: "22f0f339-fc09-4f8b-b3e6-b7040f88a4e0",
+					Name: "UI_CHALLENGES_MODTOWN_CHANDELIER_NAME",
+					ImageName: "images/campaign_demo/modtown/challenges/chandelier.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_CHANDELIER_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_SIGNATUREKILL",
+					Icon: "challenge_category_assassination",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Scope: "session",
+						Context: {},
+						States: {
+							Start: {
+								Kill: {
+									Condition: {
+										"$and": [
+											{
+												"$eq": ["$Value.RepositoryId", "3ad08b0b-5338-4455-9d02-5a5ac08a2276"]
+											},
+											{
+												"$eq": ["$Value.SetPieceId", "0f10f4d2-e959-4505-9d2d-5d04ff39c6bf"]
 											}
 										]
 									},
@@ -826,6 +883,105 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 						"story",
 						"hard",
 						"assassination"
+					],
+					InclusionData: {
+						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
+					}
+				}
+			]
+		},
+		{
+			group: {
+				Name: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+				Image: "images/challenges/categories/discovery/tile.jpg",
+				Icon: "challenge_category_discovery",
+				CategoryId: "discovery",
+				Description: "UI_MENU_PAGE_CHALLENGE_CATEGORY_DESCRIPTION_EXPLORATION",
+				OrderIndex: 1,
+				Challenges: []
+			},
+			challenges: [
+				{
+					Id: "3e349975-6687-478f-a707-3b83f5c09ad7",
+					Name: "UI_CHALLENGES_MODTOWN_CHAMELEON_NAME",
+					ImageName: "images/challenges/profile_challenges/generic_location_47_chameleon.jpg",
+					Description: "UI_CHALLENGES_MODTOWN_CHAMELEON_DESC",
+					Rewards: {
+						MasteryXP: 4000
+					},
+					Drops: [],
+					IsPlayable: true,
+					IsLocked: false,
+					HideProgression: false,
+					CategoryName: "UI_MENU_PAGE_PROFILE_CHALLENGES_CATEGORY_EXPLORATION",
+					Icon: "challenge_category_discovery",
+					LocationId: "LOCATION_PARENT_MODLANDIA",
+					ParentLocationId: "LOCATION_PARENT_MODLANDIA",
+					Type: "contract",
+					DifficultyLevels: [],
+					OrderIndex: 10000,
+					XpModifier: {},
+					RuntimeType: "Hit",
+					Definition: {
+						Constants: {
+							EligibleDisguises: [
+								"a745ca17-3a7e-4c15-8219-6a5d6245ac7f",
+								"f0a52fef-608a-4fa8-9fd6-bd5c15506188",
+								"ac636da9-fd3a-4019-816a-6333e0c4298e",
+								"3c06f6f8-e682-42bb-b1fc-768d25f9eb4d"
+							]
+						},
+						Context: {
+							DisguiseEquipped: []
+						},
+						ContextListeners: {
+							DisguiseEquipped: {
+								count: "($.DisguiseEquipped).Count",
+								total: "($.EligibleDisguises).Count",
+								type: "challengecounter"
+							}
+						},
+						Scope: "profile",
+						States: {
+							Start: {
+								Disguise: [
+									{
+										Condition: {
+											"$any": {
+												"?": {
+													"$eq": ["$.#", "$Value"]
+												},
+												in: "$.EligibleDisguises"
+											}
+										},
+										Actions: {
+											"$pushunique": ["DisguiseEquipped", "$Value"]
+										}
+									},
+									{
+										Condition: {
+											"$all": {
+												"?": {
+													"$any": {
+														"?": {
+															"$eq": ["$.#", "$.##"]
+														},
+														in: "$.DisguiseEquipped"
+													}
+												},
+												in: "$.EligibleDisguises"
+											}
+										},
+										Transition: "Success"
+									}
+								]
+							}
+						}
+					},
+					Tags: [
+						"story",
+						"hard",
+						"discovery"
 					],
 					InclusionData: {
 						ContractIds: ["6b7459e0-7dd8-4ef4-9747-61458f9d7da9"]
@@ -1680,7 +1836,7 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 	controller.masteryService.registerMasteryData({
 		LocationId: "LOCATION_PARENT_MODLANDIA",
 		GameVersions: ["h3"],
-		MaxLevel: 5,
+		MaxLevel: 9,
 		XpPerLevel: 4500,
 		HideProgression: false,
 		Drops: [
@@ -1699,6 +1855,22 @@ module.exports = function hitmanCampaignDemoPlugin(controller) {
 			{
 				Id: "TOKEN_OUTFIT_HERO_SUPER_SIDEKICK",
 				Level: 5
+			},
+			{
+				Id: "STARTING_LOCATION_MODTOWN_DJ",
+				Level: 6
+			},
+			{
+				Id: "STARTING_LOCATION_MODTOWN_TOWER",
+				Level: 7
+			},
+			{
+				Id: "AGENCYPICKUP_MODTOWN_TOWER",
+				Level: 8
+			},
+			{
+				Id: "STARTING_LOCATION_MODTOWN_GUARDHOUSE",
+				Level: 9
 			}
 		]
 	})

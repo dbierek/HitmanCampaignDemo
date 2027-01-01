@@ -92,11 +92,35 @@
 			"UI_STARTING_LOCATION_MODTOWN_ALLEY_DESC": {
 				"english": "47 enters Modtown through the back alley, away from the guards."
 			},
+			"UI_STARTING_LOCATION_MODTOWN_DJ_NAME": {
+				"english": "DJ Booth"
+			},
+			"UI_STARTING_LOCATION_MODTOWN_DJ_DESC": {
+				"english": "47 takes over the music in front of the reception. The DJ gets to watch."
+			},
+			"UI_STARTING_LOCATION_MODTOWN_TOWER_NAME": {
+				"english": "On the Tower"
+			},
+			"UI_STARTING_LOCATION_MODTOWN_TOWER_DESC": {
+				"english": "47 looks out over Modtown from the roof of its tower."
+			},
+			"UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_NAME": {
+				"english": "In the Guardhouse"
+			},
+			"UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_DESC": {
+				"english": "47 works undercover as one of the guards."
+			},
 			"UI_AGENCYPICKUP_MODTOWN_RECEPTION_NAME": {
 				"english": "Behind the Reception"
 			},
 			"UI_AGENCYPICKUP_MODTOWN_RECEPTION_DESC": {
 				"english": "Your equipment, waiting on a table behind the reception."
+			},
+			"UI_AGENCYPICKUP_MODTOWN_TOWER_NAME": {
+				"english": "On the Tower"
+			},
+			"UI_AGENCYPICKUP_MODTOWN_TOWER_DESC": {
+				"english": "A large case on the roof of the tower. It has room for a sniper rifle."
 			},
 			"UI_TOKEN_OUTFIT_HERO_SUPER_SIDEKICK_NAME": {
 				"english": "Super Sidekick's Suit"
@@ -139,6 +163,12 @@
 			},
 			"UI_CHALLENGES_MODTOWN_HAMMER_TIME_NAME": {
 				"english": "Boxed In"
+			},
+			"UI_CHALLENGES_MODTOWN_CHANDELIER_NAME": {
+				"english": "Bring Down the House"
+			},
+			"UI_CHALLENGES_MODTOWN_CHANDELIER_DESC": {
+				"english": "Drop the chandelier on Super Targetman."
 			},
 			"UI_CHALLENGES_MODTOWN_SNIPER_ASSASSIN_NAME": {
 				"english": "Modtown: Sniper Assassin"
@@ -205,6 +235,12 @@
 			},
 			"UI_CHALLENGES_MODTOWN_VERSATILE_DESC": {
 				"english": "Complete the following Versatile challenges in Modtown:<li>Straight Shot</li><li>Tasteless, Traceless</li><li>Someone Could Hurt Themselves</li><li>Hold My Hair</li><li>Piano Man</li>"
+			},
+			"UI_CHALLENGES_MODTOWN_CHAMELEON_NAME": {
+				"english": "Chameleon"
+			},
+			"UI_CHALLENGES_MODTOWN_CHAMELEON_DESC": {
+				"english": "Wear every disguise in Modtown."
 			}
 		},
 		"localisedLines": {

@@ -91,7 +91,9 @@
 		"ItemHandsUse": "IH_ONEHANDED",
 		"ItemType": "eOther_GenericPickup",
 		"Name_LOC": "UI_MODTOWN_KILL_LIST_NAME",
-		"OnlineTraits": ["NONE"],
+		"OnlineTraits": [
+			"NONE"
+		],
 		"Runtime": "9110179256062930",
 		"Title": "Kill List"
 	},
@@ -107,11 +109,38 @@
 		"Name": "Back Alley Starting Location",
 		"Description": "UI_STARTING_LOCATION_MODTOWN_ALLEY_DESC"
 	},
+	"42a8637a-2c12-4a2e-bbd4-592f26544dda": {
+		"Image": "images/entrances/modtown/modtown_entrance_dj.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_DJ_NAME",
+		"Name": "DJ Booth Starting Location",
+		"Description": "UI_STARTING_LOCATION_MODTOWN_DJ_DESC"
+	},
+	"9bf4ef85-36bc-4f75-bf7a-de5db72bef34": {
+		"Image": "images/entrances/modtown/modtown_entrance_tower.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_TOWER_NAME",
+		"Name": "On the Tower Starting Location",
+		"Description": "UI_STARTING_LOCATION_MODTOWN_TOWER_DESC"
+	},
+	"e49f8910-01e8-430a-8c14-01f3a11cdbce": {
+		"Image": "images/entrances/modtown/modtown_entrance_guardhouse.jpg",
+		"Name_LOC": "UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_NAME",
+		"Name": "In the Guardhouse Starting Location",
+		"Description": "UI_STARTING_LOCATION_MODTOWN_GUARDHOUSE_DESC"
+	},
 	"788279a8-bd71-4c9c-b257-ffd7ecbf2b19": {
 		"Image": "images/campaign_demo/modtown/stash.jpg",
 		"Name_LOC": "UI_AGENCYPICKUP_MODTOWN_RECEPTION_NAME",
 		"Name": "CASE_VACATIONHOUSE",
 		"Description": "UI_AGENCYPICKUP_MODTOWN_RECEPTION_DESC",
+		"Contents": [
+			""
+		]
+	},
+	"f9a519eb-22f4-443d-b0af-1a613247bdac": {
+		"Image": "images/campaign_demo/modtown/stash_tower.jpg",
+		"Name_LOC": "UI_AGENCYPICKUP_MODTOWN_TOWER_NAME",
+		"Name": "CASE_VACATIONHOUSE",
+		"Description": "UI_AGENCYPICKUP_MODTOWN_TOWER_DESC",
 		"Contents": [
 			""
 		]
