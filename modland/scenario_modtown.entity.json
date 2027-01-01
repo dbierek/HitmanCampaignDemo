@@ -5735,7 +5735,7 @@
 					"type": "SMatrix43",
 					"value": {
 						"rotation": {
-							"x": 90,
+							"x": 0,
 							"y": 0,
 							"z": 60
 						},
