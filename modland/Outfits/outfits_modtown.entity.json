@@ -1067,6 +1067,171 @@
 					"postInit": true
 				}
 			}
+		},
+		"d1f8679412c94624": {
+			"parent": "fffffffffffffffe",
+			"name": "Edgy_Worker_DJ_M",
+			"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+			"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+			"properties": {
+				"m_sId": {
+					"type": "ZGuid",
+					"value": "ac636da9-fd3a-4019-816a-6333e0c4298e"
+				},
+				"m_pParentOutfit": {
+					"type": "SEntityTemplateReference",
+					"value": {
+						"ref": "6736fcbbd3e73209",
+						"externalScene": "[assembly:/_pro/scenes/bricks/globaldata.brick].pc_entitytype"
+					}
+				},
+				"m_eActorCCClass": {
+					"type": "EActorCCPreset",
+					"value": "ACCP_CivilianeMale"
+				},
+				"m_eActorType": {
+					"type": "EActorType",
+					"value": "eAT_Civilian"
+				},
+				"m_sCommonName": {
+					"type": "ZString",
+					"value": "Edgy_Worker_DJ_M"
+				},
+				"m_sTitle": {
+					"type": "ZString",
+					"value": "DJ"
+				},
+				"m_DamageMultipliers": {
+					"type": "SBodyPartDamageMultipliers",
+					"value": {
+						"m_fHeadDamageMultiplier": 3,
+						"m_fFaceDamageMultiplier": 3,
+						"m_fArmDamageMultiplier": 1,
+						"m_fLArmDamageScalar": 0,
+						"m_fRArmDamageScalar": 0,
+						"m_fHandDamageMultiplier": 0.5,
+						"m_fLHandDamageScalar": 0,
+						"m_fRHandDamageScalar": 0,
+						"m_fLegDamageMultiplier": 0.6000000238418579,
+						"m_fLLegDamageScalar": 0,
+						"m_fRLegDamageScalar": 0,
+						"m_fTorsoDamageMultiplier": 1,
+						"m_bApplyLeftRightScalars": false
+					}
+				},
+				"m_eOutfitType": {
+					"type": "EOutfitType",
+					"value": "eOT_Worker"
+				},
+				"m_bHeroDisguiseAvailable": {
+					"type": "bool",
+					"value": true
+				},
+				"m_rNameTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_edgy.sweetmenutext?/outfits_edgy_worker_dj_m_name_121ebc52-4e5f-4e81-812f-f687e09825bc.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_rDescriptionTextResource": {
+					"type": "ZRuntimeResourceID",
+					"value": {
+						"id": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_npcs_edgy.sweetmenutext?/outfits_edgy_worker_dj_m_desc_121ebc52-4e5f-4e81-812f-f687e09825bc.sweetline].pc_sweetline",
+						"type": "normal"
+					}
+				},
+				"m_eSoundFootwearType": {
+					"type": "EHM5SoundFootwearType",
+					"value": "EFWT_SNEAKERS"
+				},
+				"m_rDefaultVoiceVariations": {
+					"type": "TArray<EActorVoiceVariation>",
+					"value": ["eAVV_FOX_DJ_M07", "eAVV_FOX_DJ_M11"]
+				},
+				"m_eOutfitAICategory": {
+					"type": "EOutfitAICategory",
+					"value": "OAC_DJ"
+				},
+				"m_bIsFemale": {
+					"type": "bool",
+					"value": false
+				},
+				"m_aCharSets": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["b20b5344d9fbd660"]
+				}
+			}
+		},
+		"40c14ed952d216fe": {
+			"parent": "d1f8679412c94624",
+			"name": "Keyword_Prof_Class_Default",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordgenericprofessionclasses.template?/keyword_prof_class_default.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d1f8679412c94624"],
+					"postInit": true
+				}
+			}
+		},
+		"c35b440af8a308bb": {
+			"parent": "d1f8679412c94624",
+			"name": "Prof_Edgy_Worker",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_edgy_worker.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_edgy_worker.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d1f8679412c94624"],
+					"postInit": true
+				}
+			}
+		},
+		"b20b5344d9fbd660": {
+			"parent": "d1f8679412c94624",
+			"name": "CHARSET_Fox_Worker_DJ_M",
+			"factory": "[assembly:/_pro/characters/templates/fox/char_fox_workers.template?/charset_fox_worker_dj_m.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/characters/templates/fox/char_fox_workers.template?/charset_fox_worker_dj_m.entitytemplate].pc_entityblueprint"
+		},
+		"d53ee2d042bc17b4": {
+			"parent": "d1f8679412c94624",
+			"name": "Prof_Edgy",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_edgy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_edgy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d1f8679412c94624"],
+					"postInit": true
+				}
+			}
+		},
+		"bbd672965f56f000": {
+			"parent": "d1f8679412c94624",
+			"name": "Prof_Edgy_Worker_DJ",
+			"factory": "[assembly:/_pro/design/actor/profession.template?/prof_edgy_worker_dj.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_edgy_worker_dj.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d1f8679412c94624"],
+					"postInit": true
+				}
+			}
+		},
+		"16d2aa9a0718beb2": {
+			"parent": "d1f8679412c94624",
+			"name": "KeywordEntity_FOLEY_OUTFIT_ENGINEER",
+			"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_engineer.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_engineer.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aHolders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["d1f8679412c94624"]
+				}
+			}
 		}
 	},
 	"propertyOverrides": [],
