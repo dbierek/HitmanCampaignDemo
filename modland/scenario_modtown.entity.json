@@ -11172,7 +11172,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 180
+							"z": 60
 						},
 						"position": {
 							"x": 44.2,
@@ -11232,7 +11232,7 @@
 						"rotation": {
 							"x": 0,
 							"y": 0,
-							"z": 0
+							"z": 120
 						},
 						"position": {
 							"x": 44.2,
@@ -11338,6 +11338,496 @@
 			"subsets": {
 				"AudioEmitters": ["fffffffffffffffe"],
 				"Replicable": ["fffffffffffffffe"]
+			}
+		},
+		"cafe21d50f55b4a8": {
+			"parent": "cafe3c100734b6b9",
+			"name": "Guard 01 Path",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe129048ab7110"],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe129048ab7110": {
+			"parent": "cafe21d50f55b4a8",
+			"name": "Guard 01 Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe57648d1f011a",
+					"postInit": true
+				}
+			}
+		},
+		"cafe560ecf5b6331": {
+			"parent": "cafe21d50f55b4a8",
+			"name": "Guard 01 Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe21d50f55b4a8",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": ["cafedc542626f0f0"]
+				}
+			}
+		},
+		"cafedc542626f0f0": {
+			"parent": "cafe21d50f55b4a8",
+			"name": "Guard 01 Act 1",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 10.1,
+							"y": 1.5,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe129048ab7110",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": ["cafedc542626f0f0"]
+				}
+			}
+		},
+		"cafe2544daf5f54e": {
+			"parent": "cafe3c100734b6b9",
+			"name": "Guard 02 Path",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe4eb98eaf1984"],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe4eb98eaf1984": {
+			"parent": "cafe2544daf5f54e",
+			"name": "Guard 02 Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed2f798aafae7",
+					"postInit": true
+				}
+			}
+		},
+		"cafe43575cb2fffa": {
+			"parent": "cafe2544daf5f54e",
+			"name": "Guard 02 Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2544daf5f54e",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": ["cafe95f5692b1112"]
+				}
+			}
+		},
+		"cafe95f5692b1112": {
+			"parent": "cafe2544daf5f54e",
+			"name": "Guard 02 Act 1",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 90
+						},
+						"position": {
+							"x": 10.1,
+							"y": -1.5,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe4eb98eaf1984",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": ["cafe95f5692b1112"]
+				}
+			}
+		},
+		"cafefcd20569a3d6": {
+			"parent": "cafe3c100734b6b9",
+			"name": "Guard 03 Path",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafe2781c929dbdc"],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafe2781c929dbdc": {
+			"parent": "cafefcd20569a3d6",
+			"name": "Guard 03 Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafed8f0e5420a26",
+					"postInit": true
+				}
+			}
+		},
+		"cafe5a3d11167563": {
+			"parent": "cafefcd20569a3d6",
+			"name": "Guard 03 Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafefcd20569a3d6",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": ["cafe6143e5c91252"]
+				}
+			}
+		},
+		"cafe6143e5c91252": {
+			"parent": "cafefcd20569a3d6",
+			"name": "Guard 03 Act 1",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 60
+						},
+						"position": {
+							"x": 44.2,
+							"y": -27.9,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe2781c929dbdc",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": ["cafe6143e5c91252"]
+				}
+			}
+		},
+		"cafec1a98e8fc639": {
+			"parent": "cafe3c100734b6b9",
+			"name": "Guard 04 Path",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafef6809f0d582d"],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafef6809f0d582d": {
+			"parent": "cafec1a98e8fc639",
+			"name": "Guard 04 Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafee83d562d2bb9",
+					"postInit": true
+				}
+			}
+		},
+		"cafeab3b5be5cfd7": {
+			"parent": "cafec1a98e8fc639",
+			"name": "Guard 04 Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec1a98e8fc639",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": ["cafeb9e7f69ddc0e"]
+				}
+			}
+		},
+		"cafeb9e7f69ddc0e": {
+			"parent": "cafec1a98e8fc639",
+			"name": "Guard 04 Act 1",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 120
+						},
+						"position": {
+							"x": 44.2,
+							"y": -32.1,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafef6809f0d582d",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": ["cafeb9e7f69ddc0e"]
+				}
+			}
+		},
+		"cafe17ec85363137": {
+			"parent": "cafe3c100734b6b9",
+			"name": "Guard 05 Path",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituation.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_aRoles": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["cafec1259cd49a65"],
+					"postInit": true
+				},
+				"m_bTerminateOnDone": {
+					"type": "bool",
+					"value": false
+				}
+			}
+		},
+		"cafec1259cd49a65": {
+			"parent": "cafe17ec85363137",
+			"name": "Guard 05 Role",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/role.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rActorProvider": {
+					"type": "SEntityTemplateReference",
+					"value": "cafeb5fa9315ce48",
+					"postInit": true
+				}
+			}
+		},
+		"cafef4ef69f80607": {
+			"parent": "cafe17ec85363137",
+			"name": "Guard 05 Proxy",
+			"factory": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/dramasystem2.template?/dramasituationproxy.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_rOriginalDrama": {
+					"type": "SEntityTemplateReference",
+					"value": "cafe17ec85363137",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnStart": {
+					"Start": ["cafebf6e3b8c988f"]
+				}
+			}
+		},
+		"cafebf6e3b8c988f": {
+			"parent": "cafe17ec85363137",
+			"name": "Guard 05 Act 1",
+			"factory": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entitytype",
+			"blueprint": "[assembly:/_pro/design/actor/acts/mr.template?/act_mr_stand_armsback.entitytemplate].pc_entityblueprint",
+			"properties": {
+				"m_mTransform": {
+					"type": "SMatrix43",
+					"value": {
+						"rotation": {
+							"x": 0,
+							"y": 0,
+							"z": 0
+						},
+						"position": {
+							"x": 60.6,
+							"y": -26,
+							"z": 0
+						}
+					}
+				},
+				"m_MovementType": {
+					"type": "ZActBehaviorEntity.EMovementType",
+					"value": "MT_WALK"
+				},
+				"m_AlignRotation": {
+					"type": "ZActBehaviorEntity.ERotationAlignment",
+					"value": "RA_EXACT"
+				},
+				"m_fActTimeout": {
+					"type": "float32",
+					"value": -1
+				},
+				"m_pActor": {
+					"type": "SEntityTemplateReference",
+					"value": "cafec1259cd49a65",
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "fffffffffffffffe",
+					"postInit": true
+				}
+			},
+			"events": {
+				"OnActTimeout": {
+					"Start": ["cafebf6e3b8c988f"]
+				}
 			}
 		},
 		"cafe3e6c298e6b32": {
