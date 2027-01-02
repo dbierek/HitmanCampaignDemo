@@ -3,4 +3,4 @@ This mod is a Hitman Campaign Demo mod.
 
 ---
 
-`HitmanModder.HitmanCampaignDemo` v1.0.0, by Hitman Modder. This README was automatically generated from the mod's manifest.
+`HitmanModder.HitmanCampaignDemo` v1.0.1, by Hitman Modder. This README was automatically generated from the mod's manifest.
